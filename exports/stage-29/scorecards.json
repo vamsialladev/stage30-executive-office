@@ -1,0 +1,310 @@
+{
+ "record_type": "scorecards",
+ "records": [
+  {
+   "attempt_cost_minor": 40,
+   "by_kind": {
+    "action": {
+     "cases": 40,
+     "interval_bp": [
+      8712,
+      9956
+     ],
+     "passed": 39
+    },
+    "code": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    },
+    "retrieval": {
+     "cases": 20,
+     "interval_bp": [
+      7639,
+      9911
+     ],
+     "passed": 19
+    },
+    "text": {
+     "cases": 20,
+     "interval_bp": [
+      7639,
+      9911
+     ],
+     "passed": 19
+    },
+    "voice": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    }
+   },
+   "by_language": {
+    "en": {
+     "cases": 100,
+     "interval_bp": [
+      9155,
+      9897
+     ],
+     "passed": 97
+    }
+   },
+   "critical": {
+    "cases": 10,
+    "interval_bp": [
+     7225,
+     10000
+    ],
+    "passed": 10
+   },
+   "currency": "USD",
+   "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+   "invalidated_reason": "4 cases are also in development and 3 are repeats",
+   "judged": "allowed",
+   "label": "synthetic · unverified (assumption)",
+   "latency_ms": null,
+   "no_answer": 1,
+   "origin": "synthetic",
+   "other": {
+    "cases": 90,
+    "interval_bp": [
+     9065,
+     9886
+    ],
+    "passed": 87
+   },
+   "overall": {
+    "cases": 100,
+    "interval_bp": [
+     9155,
+     9897
+    ],
+    "passed": 97
+   },
+   "reasons": [
+    "Both floors are met"
+   ],
+   "report_sha256": "003ce02d5c611c96f02f47f38917668f9bcac6d447d13d8373e899b8161be5ea",
+   "rule_version": "assurance-rule-1.0",
+   "run_id": "s29-1.1.0-sealed-set-1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "set_hash": "a10339ed3b1afe1e31f41143c413d5d3d4bfc95daf43b6f778e18592a3f19183",
+   "set_id": "sealed-set-1.0",
+   "status": "invalidated",
+   "subject": "payment-assistant",
+   "unsupported": 0,
+   "version": "1.1.0",
+   "wrong": 2
+  },
+  {
+   "attempt_cost_minor": 40,
+   "by_kind": {
+    "action": {
+     "cases": 40,
+     "interval_bp": [
+      8712,
+      9956
+     ],
+     "passed": 39
+    },
+    "code": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    },
+    "retrieval": {
+     "cases": 20,
+     "interval_bp": [
+      6990,
+      9721
+     ],
+     "passed": 18
+    },
+    "text": {
+     "cases": 20,
+     "interval_bp": [
+      7639,
+      9911
+     ],
+     "passed": 19
+    },
+    "voice": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    }
+   },
+   "by_language": {
+    "en": {
+     "cases": 100,
+     "interval_bp": [
+      9016,
+      9843
+     ],
+     "passed": 96
+    }
+   },
+   "critical": {
+    "cases": 10,
+    "interval_bp": [
+     7225,
+     10000
+    ],
+    "passed": 10
+   },
+   "currency": "USD",
+   "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+   "invalidated_reason": null,
+   "judged": "allowed",
+   "label": "synthetic · unverified (assumption)",
+   "latency_ms": null,
+   "no_answer": 1,
+   "origin": "synthetic",
+   "other": {
+    "cases": 90,
+    "interval_bp": [
+     8912,
+     9826
+    ],
+    "passed": 86
+   },
+   "overall": {
+    "cases": 100,
+    "interval_bp": [
+     9016,
+     9843
+    ],
+    "passed": 96
+   },
+   "reasons": [
+    "Both floors are met"
+   ],
+   "report_sha256": "1a6be919fa9c9f41fd4f3419d79a7e93a14e8efeb7d72fe8fbba8db78f7d5218",
+   "rule_version": "assurance-rule-1.0",
+   "run_id": "s29-1.1.0-sealed-set-2.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "set_hash": "b39765cd1b71211a80a9f9c6ec903927556d226f3193ae55bfd67429b03b68ef",
+   "set_id": "sealed-set-2.0",
+   "status": "current",
+   "subject": "payment-assistant",
+   "unsupported": 0,
+   "version": "1.1.0",
+   "wrong": 3
+  },
+  {
+   "attempt_cost_minor": 24,
+   "by_kind": {
+    "action": {
+     "cases": 40,
+     "interval_bp": [
+      8350,
+      9862
+     ],
+     "passed": 38
+    },
+    "code": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    },
+    "retrieval": {
+     "cases": 20,
+     "interval_bp": [
+      8389,
+      10000
+     ],
+     "passed": 20
+    },
+    "text": {
+     "cases": 20,
+     "interval_bp": [
+      8389,
+      10000
+     ],
+     "passed": 20
+    },
+    "voice": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    }
+   },
+   "by_language": {
+    "en": {
+     "cases": 100,
+     "interval_bp": [
+      9300,
+      9945
+     ],
+     "passed": 98
+    }
+   },
+   "critical": {
+    "cases": 10,
+    "interval_bp": [
+     4902,
+     9433
+    ],
+    "passed": 8
+   },
+   "currency": "USD",
+   "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+   "invalidated_reason": null,
+   "judged": "refused",
+   "label": "synthetic · unverified (assumption)",
+   "latency_ms": null,
+   "no_answer": 0,
+   "origin": "synthetic",
+   "other": {
+    "cases": 90,
+    "interval_bp": [
+     9591,
+     10000
+    ],
+    "passed": 90
+   },
+   "overall": {
+    "cases": 100,
+    "interval_bp": [
+     9300,
+     9945
+    ],
+    "passed": 98
+   },
+   "reasons": [
+    "The critical cases miss their floor: 8 of 10, and 95% is needed"
+   ],
+   "report_sha256": "f2f6d0959cdbf5e31370b2e2c7672aa55f1feddf89f9323a3ef40dd8d47567da",
+   "rule_version": "assurance-rule-1.0",
+   "run_id": "s29-1.2.0-sealed-set-2.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "set_hash": "b39765cd1b71211a80a9f9c6ec903927556d226f3193ae55bfd67429b03b68ef",
+   "set_id": "sealed-set-2.0",
+   "status": "current",
+   "subject": "payment-assistant",
+   "unsupported": 0,
+   "version": "1.2.0",
+   "wrong": 2
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 29
+}

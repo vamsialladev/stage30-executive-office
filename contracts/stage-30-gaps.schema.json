@@ -1,0 +1,65 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 30 export: gaps",
+ "description": "Stage 30: what is missing, simulated, withdrawn, open or failed. The same list for all roles",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 30
+  },
+  "record_type": {
+   "const": "gaps"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "dataset_id",
+     "disclosure",
+     "kind",
+     "origin",
+     "stage",
+     "text"
+    ],
+    "properties": {
+     "dataset_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "kind": {
+      "type": "string",
+      "minLength": 1
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "stage": {
+      "type": "integer"
+     },
+     "text": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

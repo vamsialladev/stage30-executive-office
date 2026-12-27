@@ -1,0 +1,29 @@
+{
+ "fixture": true,
+ "schema_version": "1.0",
+ "scenario_id": "SCN-FY27-BASE",
+ "period": "FY2027",
+ "currency": "USD",
+ "origin": "synthetic",
+ "status": "unverified",
+ "note": "assumption",
+ "replace_with_stage": 26,
+ "about": "SIMULATED ONLY. A stand-in until Stage 26 is merged. Typed by hand after the open pull request of Stage 26. Nothing here was measured in this repository.",
+ "record_type": "parity_results",
+ "records": [
+  {
+   "result_id": "PAR-260001",
+   "what": "Batch of 120 records, new service against old",
+   "records": 120,
+   "records_that_differ": 0,
+   "differences": [],
+   "planted": false,
+   "evidence_id": "EV-260001",
+   "status": "unverified",
+   "note": "assumption",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "tenant": "t-etec"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "note": "The one dictionary of operations events. A type that a division may not use, or a payload without its required fields, is refused.",
+ "types": {
+  "appeal_opened": {
+   "divisions": [
+    "t-fins"
+   ],
+   "required": [
+    "claim",
+    "claimed_minor",
+    "reason"
+   ],
+   "means": "A customer disputes a refund that was already paid"
+  },
+  "appeal_upheld": {
+   "divisions": [
+    "t-fins"
+   ],
+   "required": [
+    "reason"
+   ],
+   "means": "An independent reviewer keeps the first result"
+  },
+  "correction_ruled": {
+   "divisions": [
+    "t-fins"
+   ],
+   "required": [
+    "corrected_minor",
+    "reason"
+   ],
+   "means": "An independent reviewer sets the right amount"
+  },
+  "payment_approved": {
+   "divisions": [
+    "t-fins"
+   ],
+   "required": [
+    "payload_hash",
+    "role",
+    "difference_minor"
+   ],
+   "means": "A person approves paying the exact difference"
+  },
+  "payment_started": {
+   "divisions": [
+    "t-fins"
+   ],
+   "required": [
+    "payload_hash",
+    "correction_key"
+   ],
+   "means": "The intent is on record before the provider is asked"
+  },
+  "correction_posted": {
+   "divisions": [
+    "t-fins"
+   ],
+   "required": [
+    "receipt_id",
+    "entries",
+    "balance_minor"
+   ],
+   "means": "Reversal and corrected entry posted, first entry untouched"
+  },
+  "data_refreshed": {
+   "divisions": [
+    "t-fins",
+    "t-hosp",
+    "t-etec"
+   ],
+   "required": [
+    "as_of",
+    "source_hash"
+   ],
+   "means": "The records behind a case were read again"
+  },
+  "credit_checked": {
+   "divisions": [
+    "t-hosp"
+   ],
+   "required": [
+    "cause",
+    "action"
+   ],
+   "means": "The posting steps were walked to the first broken one"
+  },
+  "replay_requested": {
+   "divisions": [
+    "t-hosp"
+   ],
+   "required": [
+    "points",
+    "days_since_stay"
+   ],
+   "means": "An analyst asks to post a missing credit"
+  },
+  "replay_approved": {
+   "divisions": [
+    "t-hosp"
+   ],
+   "required": [
+    "points"
+   ],
+   "means": "A manager lets the credit be posted, once"
+  },
+  "invoice_checked": {
+   "divisions": [
+    "t-etec"
+   ],
+   "required": [
+    "result",
+    "flags"
+   ],
+   "means": "Invoice compared with order and receipt"
+  },
+  "exception_decided": {
+   "divisions": [
+    "t-etec"
+   ],
+   "required": [
+    "outcome",
+    "reason"
+   ],
+   "means": "A person rules on a flagged invoice"
+  },
+  "stock_allocated": {
+   "divisions": [
+    "t-como"
+   ],
+   "required": [
+    "method",
+    "units"
+   ],
+   "means": "Scarce stock shared between stores"
+  }
+ }
+}

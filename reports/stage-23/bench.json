@@ -1,0 +1,42 @@
+{
+ "api": {
+  "challenge": {
+   "errors": 0,
+   "n": 300,
+   "p50_ms": 98.57,
+   "p95_ms": 120.44,
+   "requests_per_second": 191
+  },
+  "concurrent_clients": 20,
+  "read_case": {
+   "errors": 0,
+   "n": 300,
+   "p50_ms": 104.47,
+   "p95_ms": 170.34,
+   "requests_per_second": 182
+  }
+ },
+ "command": "python -m meridian bench",
+ "label": "synthetic · measured",
+ "limits": "One laptop, one process, SQLite, 424 payments. It says nothing about a hosted service.",
+ "machine": {
+  "cpus": 8,
+  "python": "3.12.10",
+  "system": "Windows"
+ },
+ "matching": {
+  "baseline": {
+   "n": 20,
+   "p50_ms": 11.91,
+   "p95_ms": 17.99,
+   "payments_per_second_at_p50": 35602
+  },
+  "candidate": {
+   "n": 20,
+   "p50_ms": 17.61,
+   "p95_ms": 29.22,
+   "payments_per_second_at_p50": 24074
+  },
+  "payments": 424
+ }
+}

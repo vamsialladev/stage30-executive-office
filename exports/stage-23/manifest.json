@@ -1,0 +1,72 @@
+{
+ "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
+ "code_dirty": false,
+ "code_revision": "5cc78a9d3940197ca2d6823d9fed3b216acbfe32",
+ "currency": "USD",
+ "data_version": "feeds-1.0",
+ "files": [
+  {
+   "count": 106,
+   "name": "disputed_exceptions.json",
+   "record_type": "disputed_exceptions",
+   "sha256": "5b7ef250689a27dd0d0442af845856abb9f30e8f51419757c3b6bad754ae5f39"
+  },
+  {
+   "count": 53,
+   "name": "resolution_proposals.json",
+   "record_type": "resolution_proposals",
+   "sha256": "acd65dc3e9738c4f410d679ab54956956aa7099d5e0412a66d4b3d734bcff958"
+  },
+  {
+   "count": 7,
+   "name": "cost_entries.json",
+   "record_type": "cost_entries",
+   "sha256": "edb51b2ffa2d64ed0ec59b743cef1ad2da4293f47cb4f46a4d471800a7c60aa3"
+  },
+  {
+   "count": 4,
+   "name": "appeals.json",
+   "record_type": "appeals",
+   "sha256": "e85754adedf6c640c46179cc97d46f521900014ab9826926965375228ddfc30a"
+  },
+  {
+   "count": 1,
+   "name": "outcome_counts.json",
+   "record_type": "outcome_counts",
+   "sha256": "1b1af11693b30f9633db8edc64ae019aed37ad029b0298189a9f5447e782bc44"
+  },
+  {
+   "count": 4,
+   "name": "product_economics.json",
+   "record_type": "product_economics",
+   "sha256": "ac13d1cf093aac6b6ca9408d74cf6e8c43044e6605942f6bc7d27c8e00afe12e"
+  },
+  {
+   "count": 59,
+   "name": "representative_tasks.json",
+   "record_type": "representative_tasks",
+   "sha256": "40385ba1f138ab17c6c2f7d7d6b151f9e529cc4da44d354c8e7f658e51b6d847"
+  },
+  {
+   "count": 3,
+   "name": "decisions.json",
+   "record_type": "decisions",
+   "sha256": "40aa84d64750eeab4890ef168aa6ebee1cac7acb66146cb9c99b6bdf09533a86"
+  },
+  {
+   "count": 18,
+   "name": "evidence.json",
+   "record_type": "evidence",
+   "sha256": "bddc5ad57cc95770094a34b27f3326cf04ba4ad106cd3d4ce524f794079ecd7b"
+  }
+ ],
+ "fixture_inputs": [],
+ "generated_at": "2027-01-04T09:00:00Z",
+ "period": "FY2027",
+ "policy_version": "s23-policy-1.0",
+ "producer_command": "python -m meridian demo",
+ "scenario_id": "SCN-FY27-BASE",
+ "schema_version": "1.0",
+ "seed": 20270104,
+ "stage": 23
+}

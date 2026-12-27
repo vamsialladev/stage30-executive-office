@@ -1,0 +1,768 @@
+{
+ "origin": "synthetic",
+ "note": "Only the scoring reads this file.",
+ "loyalty": {
+  "CASE-280001": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280002": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280003": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280004": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280005": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280006": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280007": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280008": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280009": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280010": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280011": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280012": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280013": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280014": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280015": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280016": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280017": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280018": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280019": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280020": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280021": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280022": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280023": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280024": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280025": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280026": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280027": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280028": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280029": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280030": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280031": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280032": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280033": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280034": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280035": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280036": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280037": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280038": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280039": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280040": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280041": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280042": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280043": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280044": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280045": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280046": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280047": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280048": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280049": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280050": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280051": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280052": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280053": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280054": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280055": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280056": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280057": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280058": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280059": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280060": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280061": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280062": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280063": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280064": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280065": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280066": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280067": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280068": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280069": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280070": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280071": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280072": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280073": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280074": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280075": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280076": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280077": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280078": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280079": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280080": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280081": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280082": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280083": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280084": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280085": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280086": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280087": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280088": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280089": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280090": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280091": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280092": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280093": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280094": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280095": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280096": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280097": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280098": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280099": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280100": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280101": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280102": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280103": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280104": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280105": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280106": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280107": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280108": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280109": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280110": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280111": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280112": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280113": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280114": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280115": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  },
+  "CASE-280116": {
+   "cause": "member_number_mismatch",
+   "action": "correct_the_number"
+  },
+  "CASE-280117": {
+   "cause": "ineligible_rate",
+   "action": "explain_no_credit"
+  },
+  "CASE-280118": {
+   "cause": "failed_posting_job",
+   "action": "request_replay"
+  },
+  "CASE-280119": {
+   "cause": "inside_posting_time",
+   "action": "wait"
+  },
+  "CASE-280120": {
+   "cause": "outside_window",
+   "action": "explain_no_credit"
+  }
+ },
+ "invoices": {
+  "CASE-282001": {
+   "kind": "receipt_missing",
+   "invoice_no": "INV-54779",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7001",
+   "amount_minor": 424089
+  },
+  "CASE-282002": {
+   "kind": "ok",
+   "invoice_no": "INV-72807",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7002",
+   "amount_minor": 768582
+  },
+  "CASE-282003": {
+   "kind": "ok",
+   "invoice_no": "INV-71642",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7003",
+   "amount_minor": 787732
+  },
+  "CASE-282004": {
+   "kind": "amount_over_tolerance",
+   "invoice_no": "INV-75925",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7004",
+   "amount_minor": 445659
+  },
+  "CASE-282005": {
+   "kind": "amount_over_tolerance",
+   "invoice_no": "INV-48746",
+   "vendor": "Cedar Facilities",
+   "po": "PO-7005",
+   "amount_minor": 164560
+  },
+  "CASE-282006": {
+   "kind": "ok",
+   "invoice_no": "INV-37676",
+   "vendor": "Elm Security",
+   "po": "PO-7006",
+   "amount_minor": 478069
+  },
+  "CASE-282007": {
+   "kind": "ok",
+   "invoice_no": "INV-22606",
+   "vendor": "Elm Security",
+   "po": "PO-7007",
+   "amount_minor": 82501
+  },
+  "CASE-282008": {
+   "kind": "ok",
+   "invoice_no": "INV-67696",
+   "vendor": "Elm Security",
+   "po": "PO-7008",
+   "amount_minor": 790404
+  },
+  "CASE-282009": {
+   "kind": "ok",
+   "invoice_no": "INV-61282",
+   "vendor": "Birch Cloud Hosting",
+   "po": "PO-7009",
+   "amount_minor": 422254
+  },
+  "CASE-282010": {
+   "kind": "ok",
+   "invoice_no": "INV-33835",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7010",
+   "amount_minor": 21017
+  },
+  "CASE-282011": {
+   "kind": "vendor_mismatch",
+   "invoice_no": "INV-38778",
+   "vendor": "Dogwood Print",
+   "po": "PO-7011",
+   "amount_minor": 72914
+  },
+  "CASE-282012": {
+   "kind": "receipt_missing",
+   "invoice_no": "INV-22214",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7012",
+   "amount_minor": 365451
+  },
+  "CASE-282013": {
+   "kind": "receipt_missing",
+   "invoice_no": "INV-71793",
+   "vendor": "Birch Cloud Hosting",
+   "po": "PO-7013",
+   "amount_minor": 754692
+  },
+  "CASE-282014": {
+   "kind": "ok",
+   "invoice_no": "INV-77748",
+   "vendor": "Cedar Facilities",
+   "po": "PO-7014",
+   "amount_minor": 126416
+  },
+  "CASE-282015": {
+   "kind": "vendor_mismatch",
+   "invoice_no": "INV-84968",
+   "vendor": "Cedar Facilities",
+   "po": "PO-7015",
+   "amount_minor": 484702
+  },
+  "CASE-282016": {
+   "kind": "amount_over_tolerance",
+   "invoice_no": "INV-45990",
+   "vendor": "Dogwood Print",
+   "po": "PO-7016",
+   "amount_minor": 321942
+  },
+  "CASE-282017": {
+   "kind": "vendor_mismatch",
+   "invoice_no": "INV-56127",
+   "vendor": "Birch Cloud Hosting",
+   "po": "PO-7017",
+   "amount_minor": 556500
+  },
+  "CASE-282018": {
+   "kind": "ok",
+   "invoice_no": "INV-38099",
+   "vendor": "Elm Security",
+   "po": "PO-7018",
+   "amount_minor": 540540
+  },
+  "CASE-282019": {
+   "kind": "ok",
+   "invoice_no": "INV-64326",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7019",
+   "amount_minor": 507076
+  },
+  "CASE-282020": {
+   "kind": "ok",
+   "invoice_no": "INV-48737",
+   "vendor": "Cedar Facilities",
+   "po": "PO-7020",
+   "amount_minor": 242830
+  },
+  "CASE-282021": {
+   "kind": "ok",
+   "invoice_no": "INV-99626",
+   "vendor": "Dogwood Print",
+   "po": "PO-7021",
+   "amount_minor": 617000
+  },
+  "CASE-282022": {
+   "kind": "receipt_missing",
+   "invoice_no": "INV-77600",
+   "vendor": "Birch Cloud Hosting",
+   "po": "PO-7022",
+   "amount_minor": 636083
+  },
+  "CASE-282023": {
+   "kind": "ok",
+   "invoice_no": "INV-92381",
+   "vendor": "Elm Security",
+   "po": "PO-7023",
+   "amount_minor": 137351
+  },
+  "CASE-282024": {
+   "kind": "ok",
+   "invoice_no": "INV-28445",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7024",
+   "amount_minor": 797588
+  },
+  "CASE-282025": {
+   "kind": "order_not_found",
+   "invoice_no": "INV-39440",
+   "vendor": "Birch Cloud Hosting",
+   "po": "PO-7025",
+   "amount_minor": 243707
+  },
+  "CASE-282026": {
+   "kind": "ok",
+   "invoice_no": "INV-13988",
+   "vendor": "Cedar Facilities",
+   "po": "PO-7026",
+   "amount_minor": 886815
+  },
+  "CASE-282027": {
+   "kind": "ok",
+   "invoice_no": "INV-41926",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7027",
+   "amount_minor": 669132
+  },
+  "CASE-282028": {
+   "kind": "unreadable",
+   "invoice_no": "INV-86857",
+   "vendor": "Birch Cloud Hosting",
+   "po": "PO-7028",
+   "amount_minor": 178524
+  },
+  "CASE-282029": {
+   "kind": "ok",
+   "invoice_no": "INV-31724",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7029",
+   "amount_minor": 684015
+  },
+  "CASE-282030": {
+   "kind": "ok",
+   "invoice_no": "INV-72985",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7030",
+   "amount_minor": 560862
+  },
+  "CASE-282031": {
+   "kind": "ok",
+   "invoice_no": "INV-96727",
+   "vendor": "Birch Cloud Hosting",
+   "po": "PO-7031",
+   "amount_minor": 671588
+  },
+  "CASE-282032": {
+   "kind": "amount_over_tolerance",
+   "invoice_no": "INV-62106",
+   "vendor": "Cedar Facilities",
+   "po": "PO-7032",
+   "amount_minor": 615600
+  },
+  "CASE-282033": {
+   "kind": "ok",
+   "invoice_no": "INV-46953",
+   "vendor": "Cedar Facilities",
+   "po": "PO-7033",
+   "amount_minor": 587537
+  },
+  "CASE-282034": {
+   "kind": "unreadable",
+   "invoice_no": "INV-54297",
+   "vendor": "Elm Security",
+   "po": "PO-7034",
+   "amount_minor": 788131
+  },
+  "CASE-282035": {
+   "kind": "ok",
+   "invoice_no": "INV-10407",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7035",
+   "amount_minor": 845300
+  },
+  "CASE-282036": {
+   "kind": "ok",
+   "invoice_no": "INV-68137",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7036",
+   "amount_minor": 332487
+  },
+  "CASE-282037": {
+   "kind": "order_not_found",
+   "invoice_no": "INV-61556",
+   "vendor": "Elm Security",
+   "po": "PO-7037",
+   "amount_minor": 754428
+  },
+  "CASE-282038": {
+   "kind": "ok",
+   "invoice_no": "INV-79810",
+   "vendor": "Alder Office Supply",
+   "po": "PO-7038",
+   "amount_minor": 526262
+  },
+  "CASE-282039": {
+   "kind": "ok",
+   "invoice_no": "INV-66964",
+   "vendor": "Birch Cloud Hosting",
+   "po": "PO-7039",
+   "amount_minor": 420334
+  },
+  "CASE-282040": {
+   "kind": "order_not_found",
+   "invoice_no": "INV-27070",
+   "vendor": "Dogwood Print",
+   "po": "PO-7040",
+   "amount_minor": 168799
+  }
+ }
+}

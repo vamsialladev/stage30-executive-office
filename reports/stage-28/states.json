@@ -1,0 +1,30 @@
+{
+ "label": "synthetic · measured",
+ "states": {
+  "t-como": {
+   "allocated": 6
+  },
+  "t-etec": {
+   "matched": 24,
+   "needs_a_person": 10,
+   "sent_back": 6
+  },
+  "t-fins": {
+   "corrected": 1
+  },
+  "t-hosp": {
+   "ask_a_person": 6,
+   "correct_the_number": 24,
+   "credited": 16,
+   "explain_no_credit": 49,
+   "replay_requested": 1,
+   "request_replay": 2,
+   "wait": 22
+  }
+ },
+ "work": {
+  "credits_posted": 16,
+  "credits_waiting": 3,
+  "invoices_waiting": 10
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-22",
+ "command": "python -m meridian bench, alternating the two code versions on one machine",
+ "runs": [
+  {
+   "order": 1,
+   "code": "this change (v1.1 + twin control)",
+   "matching_p50_ms": {
+    "baseline": 9.81,
+    "candidate": 15.45
+   },
+   "read_case_ms": {
+    "p50": 83.79,
+    "p95": 287.73
+   },
+   "challenge_ms": {
+    "p50": 85.43,
+    "p95": 105.99
+   }
+  },
+  {
+   "order": 2,
+   "code": "committed revision 9e15ca7",
+   "matching_p50_ms": {
+    "baseline": 12.94,
+    "candidate": 24.51
+   },
+   "read_case_ms": {
+    "p50": 77.08,
+    "p95": 129.24
+   },
+   "challenge_ms": {
+    "p95": 130.03
+   }
+  },
+  {
+   "order": 3,
+   "code": "this change (v1.1 + twin control)",
+   "matching_p50_ms": {
+    "baseline": 11.91,
+    "candidate": 17.61
+   },
+   "read_case_ms": {
+    "p50": 104.47,
+    "p95": 170.34
+   },
+   "challenge_ms": {
+    "p50": 98.57,
+    "p95": 120.44
+   }
+  },
+  {
+   "order": 4,
+   "code": "committed revision 9e15ca7",
+   "matching_p50_ms": {
+    "baseline": 17.78,
+    "candidate": 28.59
+   },
+   "read_case_ms": {
+    "p50": 105.64,
+    "p95": 476.48
+   },
+   "challenge_ms": {
+    "p95": 112.47
+   }
+  }
+ ],
+ "label": "measured on one laptop",
+ "finding": "Both versions vary widely run to run (read-case p95 129 to 476 ms for the committed code). The slowdown against the committed bench.json is the computer's load at the time, not matcher v1.1.",
+ "limits": "Four runs, one machine, other programs running. Not a capacity test."
+}

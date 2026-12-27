@@ -1,0 +1,23 @@
+{
+ "scenario": "02",
+ "stage": 21,
+ "name": "funding cut",
+ "precondition": "Fifty proposals are ranked and $50,000,000 is planned.",
+ "changed_input": {
+  "portfolio_ceiling_minor": 3500000000
+ },
+ "expected": {
+  "funded": 30,
+  "inside_the_ceiling": true,
+  "blocked": [
+   "P-06"
+  ],
+  "cancelled": [
+   "P-08"
+  ],
+  "deferred_by_the_cut": 5,
+  "place_of_the_blocked_one": 3
+ },
+ "customer_impact": "The old call-centre bot stays as it is. The new forecast of stock comes later.",
+ "recovery": "Tell each team why it lost. Look at the platform and the forecast together when money for both is free."
+}

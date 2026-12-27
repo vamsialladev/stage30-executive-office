@@ -1,0 +1,174 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 27 export: feasibility_report",
+ "description": "Producer: Stage 27.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 27
+  },
+  "record_type": {
+   "const": "feasibility_report"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "budget_minor",
+     "case",
+     "choice",
+     "currency",
+     "disclosure",
+     "floor_source",
+     "floors_bp",
+     "label",
+     "least_budget_minor",
+     "one_time_minor",
+     "options",
+     "origin",
+     "scenario_id",
+     "short_by_minor",
+     "works"
+    ],
+    "properties": {
+     "budget_minor": {
+      "type": "integer"
+     },
+     "case": {
+      "type": "string",
+      "minLength": 1
+     },
+     "choice": {
+      "type": [
+       "null",
+       "string"
+      ],
+      "minLength": 1
+     },
+     "currency": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "floor_source": {
+      "type": "string",
+      "minLength": 1
+     },
+     "floors_bp": {
+      "type": "object",
+      "required": [
+       "critical",
+       "overall"
+      ],
+      "properties": {
+       "critical": {
+        "type": "integer"
+       },
+       "overall": {
+        "type": "integer"
+       }
+      },
+      "additionalProperties": false
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1
+     },
+     "least_budget_minor": {
+      "type": "integer"
+     },
+     "one_time_minor": {
+      "type": "integer"
+     },
+     "options": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "critical_bp",
+        "fits",
+        "good_enough",
+        "misses",
+        "name",
+        "option",
+        "over_minor",
+        "overall_bp",
+        "total_minor"
+       ],
+       "properties": {
+        "critical_bp": {
+         "type": "integer"
+        },
+        "fits": {
+         "type": "boolean"
+        },
+        "good_enough": {
+         "type": "boolean"
+        },
+        "misses": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "minLength": 1
+         }
+        },
+        "name": {
+         "type": "string",
+         "minLength": 1
+        },
+        "option": {
+         "type": "string",
+         "minLength": 1
+        },
+        "over_minor": {
+         "type": "integer"
+        },
+        "overall_bp": {
+         "type": "integer"
+        },
+        "total_minor": {
+         "type": "integer"
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "short_by_minor": {
+      "type": "integer"
+     },
+     "works": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

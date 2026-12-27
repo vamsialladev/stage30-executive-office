@@ -1,0 +1,336 @@
+{
+ "record_type": "inventory",
+ "records": [
+  {
+   "asset_id": "AST-220001",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [
+    "AST-220002",
+    "AST-220003",
+    "AST-220004",
+    "AST-220005"
+   ],
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "kind": "system",
+   "name": "Payment dispute assistant",
+   "origin": "synthetic",
+   "owner": "Payments operations manager",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "fixture",
+   "status": "active",
+   "tier": "elevated",
+   "use": "Helps analysts with disputes",
+   "version": null
+  },
+  {
+   "asset_id": "AST-220002",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [
+    "AST-220003"
+   ],
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "kind": "model",
+   "name": "Dispute reason model (simulated)",
+   "origin": "synthetic",
+   "owner": "Engineering lead",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "fixture",
+   "status": "active",
+   "tier": "elevated",
+   "use": "Suggests a reason from a note",
+   "version": null
+  },
+  {
+   "asset_id": "AST-220003",
+   "changes": 1,
+   "contract": {
+    "deletion": "By record, checked afterwards",
+    "fields": [
+     "case_id",
+     "note",
+     "reason"
+    ],
+    "licence": "Own data, written by customers and staff",
+    "permitted_use": "Handling the dispute",
+    "personal_data": true,
+    "record_of_truth": "The dispute case log",
+    "retention_days": 730
+   },
+   "depends_on": [],
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "kind": "dataset",
+   "name": "Dispute notes",
+   "origin": "synthetic",
+   "owner": "Customer resolution lead",
+   "right_to_use": {
+    "basis": "The privacy lead confirmed that suggesting a reason to an analyst is part of dispute handling, in writing (simulated)",
+    "right_id": "RGT-220003",
+    "status": "current",
+    "until": "2027-06-30T00:00:00Z"
+   },
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "fixture",
+   "status": "active",
+   "tier": "elevated",
+   "use": "Notes that customers and analysts wrote",
+   "version": null
+  },
+  {
+   "asset_id": "AST-220004",
+   "changes": 1,
+   "contract": {
+    "deletion": "By period",
+    "fields": [
+     "case_id",
+     "amount",
+     "date"
+    ],
+    "licence": "Own data",
+    "permitted_use": "Reconciliation and disputes",
+    "personal_data": false,
+    "record_of_truth": "Stage 23 exports",
+    "retention_days": 2555
+   },
+   "depends_on": [],
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "kind": "dataset",
+   "name": "Matched payments",
+   "origin": "synthetic",
+   "owner": "Ledger data lead",
+   "right_to_use": {
+    "basis": "The data owner agreed to use in dispute tools, in writing (simulated)",
+    "right_id": "RGT-220001",
+    "status": "current",
+    "until": "2027-12-31T00:00:00Z"
+   },
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "fixture",
+   "status": "active",
+   "tier": "moderate",
+   "use": "Which payment a dispute is about",
+   "version": null
+  },
+  {
+   "asset_id": "AST-220005",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [],
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "kind": "vendor",
+   "name": "Cloud host (fictional)",
+   "origin": "synthetic",
+   "owner": "Third-party risk manager",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "fixture",
+   "status": "active",
+   "tier": "elevated",
+   "use": "Runs the assistant",
+   "version": null
+  },
+  {
+   "asset_id": "AST-220006",
+   "changes": 2,
+   "contract": null,
+   "depends_on": [],
+   "geography": [
+    "US"
+   ],
+   "kind": "system",
+   "name": "Legacy FAQ bot",
+   "origin": "synthetic",
+   "owner": "Payments operations manager",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "fixture",
+   "status": "retired",
+   "tier": "moderate",
+   "use": "Answered common questions before 2026",
+   "version": null
+  },
+  {
+   "asset_id": "AST-220007",
+   "changes": 2,
+   "contract": null,
+   "depends_on": [],
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "kind": "system",
+   "name": "Customer help page",
+   "origin": "synthetic",
+   "owner": "Payments operations manager",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "fixture",
+   "status": "active",
+   "tier": "moderate",
+   "use": "Sends visitors to the FAQ bot",
+   "version": null
+  },
+  {
+   "asset_id": "AST-220101",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [],
+   "geography": [
+    "US"
+   ],
+   "kind": "dataset",
+   "name": "Stage 23 export",
+   "origin": "synthetic",
+   "owner": "Stage 23 team (simulated)",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "exports/stage-23",
+   "status": "active",
+   "tier": "moderate",
+   "use": "Read by other stages",
+   "version": "feeds-1.0"
+  },
+  {
+   "asset_id": "AST-220102",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [],
+   "geography": [
+    "US"
+   ],
+   "kind": "dataset",
+   "name": "Stage 24 export",
+   "origin": "synthetic",
+   "owner": "Stage 24 team (simulated)",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "exports/stage-24",
+   "status": "active",
+   "tier": "moderate",
+   "use": "Read by other stages",
+   "version": "disputes-1.0"
+  },
+  {
+   "asset_id": "AST-220103",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [],
+   "geography": [
+    "US"
+   ],
+   "kind": "dataset",
+   "name": "Stage 28 export",
+   "origin": "synthetic",
+   "owner": "Stage 28 team (simulated)",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "exports/stage-28",
+   "status": "active",
+   "tier": "moderate",
+   "use": "Read by other stages",
+   "version": "ops-1.0"
+  },
+  {
+   "asset_id": "AST-220201",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [],
+   "geography": [
+    "US"
+   ],
+   "kind": "system",
+   "name": "Dispute refund agent",
+   "origin": "synthetic",
+   "owner": "u-operator-1 (simulated)",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "exports/stage-24",
+   "status": "active",
+   "tier": "elevated",
+   "use": "Works a payment dispute up to a refund that a person approves",
+   "version": "1.0.0"
+  },
+  {
+   "asset_id": "AST-220202",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [],
+   "geography": [
+    "US"
+   ],
+   "kind": "system",
+   "name": "Loyalty reader",
+   "origin": "synthetic",
+   "owner": "u-hosp-2 (simulated)",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "exports/stage-24",
+   "status": "active",
+   "tier": "elevated",
+   "use": "Reads a loyalty or booking dispute and sums it up for a person",
+   "version": "1.2.0"
+  },
+  {
+   "asset_id": "AST-220203",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [],
+   "geography": [
+    "US"
+   ],
+   "kind": "system",
+   "name": "Legacy refund batch",
+   "origin": "synthetic",
+   "owner": "u-operator-1 (simulated)",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "exports/stage-24",
+   "status": "retired",
+   "tier": "elevated",
+   "use": "Sent a nightly refund file before the dispute agent existed",
+   "version": "0.9.4"
+  },
+  {
+   "asset_id": "AST-220302",
+   "changes": 1,
+   "contract": null,
+   "depends_on": [
+    "AST-220004"
+   ],
+   "geography": [
+    "US"
+   ],
+   "kind": "system",
+   "name": "Payment date finder",
+   "origin": "synthetic",
+   "owner": "Payments operations manager",
+   "right_to_use": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "source": "CASE-221002",
+   "status": "active",
+   "tier": "moderate",
+   "use": "Finds the date of a payment",
+   "version": null
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 22
+}

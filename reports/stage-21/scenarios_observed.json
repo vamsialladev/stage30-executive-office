@@ -1,0 +1,69 @@
+{
+ "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+ "passed": 3,
+ "results": [
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "None. The hotels that use the assistant keep it.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/01.json",
+   "label": "synthetic · measured",
+   "name": "return below the plan",
+   "observed": {
+    "expansion": "stop",
+    "forecast_to_date_minor": 77000000,
+    "roi_bp": -4400,
+    "same_document_again": "InvalidState",
+    "verified_minor": 21000000
+   },
+   "passed": true,
+   "recovery": "Do not expand. Ask the benefit owner which spending really stopped, and look again after the next quarter.",
+   "scenario": "01"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "The old call-centre bot stays as it is. The new forecast of stock comes later.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/02.json",
+   "label": "synthetic · measured",
+   "name": "funding cut",
+   "observed": {
+    "blocked": [
+     "P-06"
+    ],
+    "cancelled": [
+     "P-08"
+    ],
+    "deferred_by_the_cut": 5,
+    "funded": 30,
+    "inside_the_ceiling": true,
+    "place_of_the_blocked_one": 3
+   },
+   "passed": true,
+   "recovery": "Tell each team why it lost. Look at the platform and the forecast together when money for both is free.",
+   "scenario": "02"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "None at once. Staff go on as before.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/03.json",
+   "label": "synthetic · measured",
+   "name": "people do not use it",
+   "observed": {
+    "ask_first": "Housekeeping",
+    "benefit_owner": "Hospitality finance partner (simulated)",
+    "expansion": "stop",
+    "hours": 220000,
+    "modelled_cash_minor": 154000000,
+    "roi_bp": -7200,
+    "why": "Few shared devices on each floor"
+   },
+   "passed": true,
+   "recovery": "Stop the expansion. Ask the department with the lowest use what is in the way, fix that, and measure again.",
+   "scenario": "03"
+  }
+ ],
+ "stage": 21,
+ "total": 3
+}

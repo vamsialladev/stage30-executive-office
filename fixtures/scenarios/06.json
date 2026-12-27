@@ -1,0 +1,19 @@
+{
+ "scenario": "06",
+ "stage": 22,
+ "name": "retention change",
+ "precondition": "Notes are kept for 730 days. The new limit is 365.",
+ "changed_input": {
+  "retention_days": 365
+ },
+ "expected": {
+  "too_old_before": 0,
+  "too_old_after": 6,
+  "deleted": 6,
+  "left_too_old": 0,
+  "kept": 9,
+  "approval_still_covers_it": false
+ },
+ "customer_impact": "Old notes are deleted, and a customer who asks gets that answer.",
+ "recovery": "Delete the rows, count what is left, and review the release again."
+}

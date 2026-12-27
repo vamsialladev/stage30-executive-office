@@ -1,0 +1,91 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 27 export: unit_costs",
+ "description": "Producer: Stage 27.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 27
+  },
+  "record_type": {
+   "const": "unit_costs"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "cost_per_success_minor_x100",
+     "currency",
+     "disclosure",
+     "label",
+     "name",
+     "option",
+     "origin",
+     "scenario_id",
+     "successes",
+     "tasks",
+     "total_minor",
+     "why_undefined"
+    ],
+    "properties": {
+     "cost_per_success_minor_x100": {
+      "type": "integer"
+     },
+     "currency": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "option": {
+      "type": "string",
+      "minLength": 1
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "successes": {
+      "type": "integer"
+     },
+     "tasks": {
+      "type": "integer"
+     },
+     "total_minor": {
+      "type": "integer"
+     },
+     "why_undefined": {
+      "type": "null"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

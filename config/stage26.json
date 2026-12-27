@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "tenant": "t-etec",
+  "data_owner_tenant": "t-como",
+  "data_version": "loyalty-1.0",
+  "rules_version": "1.0",
+  "program": "Meridian Circle, the points program of Meridian General, a fictional chain of general stores",
+  "inputs": {
+    "origin": "synthetic",
+    "status": "unverified",
+    "note": "assumption",
+    "annual_cost_per_engineer_minor": 19000000,
+    "weeks_a_year": 52,
+    "weeks": {"parity_tests": 10, "wave_1": 32, "wave_2": 48},
+    "effort_range_pct": [-20, 0, 20],
+    "payback_years": [2, 3, 5],
+    "reason": "Engineer-weeks and yearly cost are those of the Stage 25 plan. The range is ours. No running cost of the old service is known, so none is assumed."
+  },
+  "wave_objectives": {"OBJ-03": "parity_tests", "OBJ-05": "wave_1", "OBJ-06": "wave_2"},
+  "wave_1_members": ["MC-000002", "MC-000005"],
+  "critical_tests": ["batch_120.csv", "expected_120.csv", "hand_worked.csv", "hand_worked_expected.csv", "planted_faults.json", "expiry_cases.csv", "saved/SHA256SUMS"],
+  "release": {
+    "recommender_role": "platform_lead",
+    "approver_role": "cto",
+    "appeal_role": "loyalty_owner"
+  },
+  "retirement_criteria": {
+    "every_member_moved": "Every member is on the new service",
+    "parity_held_a_quarter_end": "Parity held for a full quarter-end",
+    "every_reader_moved": "Every reader of the old files is listed and moved",
+    "nothing_open": "No open difference and no waiting reversal",
+    "rollback_tried": "The way back to the old service was tried (so far in a drill)",
+    "archive_restored": "The archive was restored and gave the saved answers (so far in a drill)"
+  },
+  "developer_study": {
+    "arms": ["with_ai", "without_ai"],
+    "tasks_done": [],
+    "claim_when_missing": "unverified"
+  }
+}

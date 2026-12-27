@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "tenant": "t-fins",
+  "product": "Ledgerline",
+  "data_version": "feeds-1.0",
+  "policy_version": "s23-policy-1.0",
+  "matching": {
+    "baseline": {"model_version": "matcher-baseline-1.0", "auto_bp": 8200, "review_bp": 3000, "margin_bp": 1000},
+    "candidate": {"model_version": "matcher-candidate-1.1", "auto_bp": 8200, "review_bp": 3000, "margin_bp": 1000,
+                  "whole_word_guard": true},
+    "candidate_history": "v1.0 had no whole_word_guard. It fell for all six planted lookalikes, so the controls blocked it. v1.1 was designed after that failure was known, by the author of the lookalikes.",
+    "threshold_note": "Chosen on the development ledger (seed 20270103), then applied once to the reported ledger (seed 20270104).",
+    "max_lag_days": 4,
+    "high_value_minor": 200000,
+    "high_value_note": "About the largest 5% of cases in the ledger."
+  },
+  "controls": {"twin_payee_review": true,
+    "twin_payee_note": "Approved by the owner on 2026-12-22. Score-based matches only; rule matches untouched."},
+  "ledger_seeds": {"development": 20270103, "reported": 20270104, "spread_first": 20270201, "holdout_first": 20270301},
+  "customers": [
+    {"customer_id": "CUS-000001", "name": "Harbor & Pine Outfitters", "segment": "enterprise"},
+    {"customer_id": "CUS-000002", "name": "Copperline Supply", "segment": "enterprise"},
+    {"customer_id": "CUS-000003", "name": "Juniper Dental Group", "segment": "midmarket"},
+    {"customer_id": "CUS-000004", "name": "Tidewater Catering", "segment": "midmarket"},
+    {"customer_id": "CUS-000005", "name": "Blue Mesa Tools", "segment": "midmarket"},
+    {"customer_id": "CUS-000006", "name": "Lantern Books", "segment": "selfserve"},
+    {"customer_id": "CUS-000007", "name": "Fernhill Bakery", "segment": "selfserve"},
+    {"customer_id": "CUS-000008", "name": "Quarry Lane Cycles", "segment": "selfserve"}
+  ],
+  "segments": {
+    "enterprise": {"name": "Enterprise, onboarded", "feed": "connected by our onboarding team"},
+    "midmarket": {"name": "Mid-market, bank feed", "feed": "bank feed connected"},
+    "selfserve": {"name": "Self-serve, no bank feed", "feed": "no feed: files uploaded by hand"}
+  },
+  "cohorts": {
+    "weeks": 12,
+    "follow_up_weeks": 8,
+    "observed_through_week": 16,
+    "registrations_first_week": {"enterprise": 1, "midmarket": 4, "selfserve": 28},
+    "registrations_growth_per_week": {"enterprise": 0, "midmarket": 0.4, "selfserve": 2.8},
+    "activation": {"enterprise": 0.95, "midmarket": 0.80, "selfserve": 0.42},
+    "weekly_leave_activated": {"enterprise": 0.010, "midmarket": 0.035, "selfserve": 0.150},
+    "weekly_leave_not_activated": {"enterprise": 0.100, "midmarket": 0.250, "selfserve": 0.420},
+    "rationale": "Synthetic. Activation for self-serve is set near the public median for B2B software (37%, benchmark saas_activation). The other rates are chosen so that registration is strong and week-four retention is weak in one segment, as the brief asks."
+  },
+  "book": {
+    "note": "Customers at the start of FY2027. Synthetic. Case volumes add up to monthly_cases in the baseline scenario.",
+    "plans": [
+      {"plan_id": "usage", "name": "Usage", "segment": "selfserve", "customers": 420, "cases_per_customer": 40,
+       "fixed_fee_minor": 0, "included_cases": 0, "price_per_success_minor": 200, "arm": "baseline",
+       "support_per_customer_minor": 900, "acquisition_per_registration_minor": 9000, "monthly_churn_bp": 800},
+      {"plan_id": "subscription", "name": "Subscription", "segment": "midmarket", "customers": 110, "cases_per_customer": 240,
+       "fixed_fee_minor": 39900, "included_cases": 200, "price_per_success_minor": 200, "arm": "baseline",
+       "support_per_customer_minor": 6500, "acquisition_per_registration_minor": 150000, "monthly_churn_bp": 300},
+      {"plan_id": "enterprise_usage", "name": "Usage, enterprise terms", "segment": "enterprise", "customers": 14, "cases_per_customer": 1200,
+       "fixed_fee_minor": 0, "included_cases": 0, "price_per_success_minor": 200, "arm": "baseline",
+       "support_per_customer_minor": 42000, "acquisition_per_registration_minor": 1200000, "monthly_churn_bp": 100}
+    ],
+    "premium_offer": {"plan_id": "premium", "name": "Premium (proposed)", "replaces": "enterprise_usage", "price_per_success_minor": 240, "arm": "candidate"},
+    "acquisition_rationale": "Synthetic. Set so that payback after week-four losses lands near the public medians by contract size (11, 16 and 22 months, benchmark saas_cac_payback).",
+    "price_rationale": "Synthetic. $2.00 per success is the brief's price. The subscription fee is 200 included cases at $1.995 each. Premium is a proposed 20% uplift that no customer has been asked about.",
+    "churn_rationale": "Synthetic. Ordered like public churn by account size (small accounts leave faster than large ones, benchmark saas_monthly_customer_churn_by_arpa), not copied from it. Applies after week four.",
+    "support_rationale": "Synthetic: about 15 minutes, 2 hours and 12 hours of support time per customer per month at the loaded clerk rate."
+  },
+  "operations": {
+    "analysts": 6, "reviewers": 2, "training_hours_per_person": 6,
+    "wage_minor_per_hour": 2436, "loaded_multiplier_bp": 14286, "productive_hours_per_month": 130,
+    "wage_benchmark": "wage_bookkeeping_clerk", "loading_benchmark": "ecec_wage_share"
+  },
+  "change_costs": {
+    "integration_minor": 2800000, "validation_minor": 1200000, "routing_minor": 560000, "shadow_weeks": 4,
+    "onboarding_experiment_minor": 3600000,
+    "rationale": "Synthetic. Integration is about 5 engineer-weeks, validation about 2, routing today's model to leftovers about 1, the onboarding experiment about 6, at a fictional $5,600 per loaded week, rounded."
+  },
+  "sensitivity": {
+    "lift_pp": [5, 9, 12], "rework_minor": [150, 300, 600], "candidate_cost_minor": [20, 65, 100], "price_minor": [150, 200, 250],
+    "rework_minutes_tested": [3, 5, 10, 15]
+  },
+  "competitor": {"price_per_success_minor": 150, "note": "Fictional competitor used by scenario 09."}
+}

@@ -1,0 +1,20 @@
+{
+ "label": "synthetic · measured",
+ "refusals": 1,
+ "retired_too_early": "Not retired. Still used by Customer help page. Open: FND-220002.",
+ "retirement": {
+  "archived_at": "2027-01-04T10:42:00Z",
+  "asset_id": "AST-220006",
+  "case_id": "CASE-222001",
+  "due": "2028-01-04T10:42:00Z",
+  "next_step": "Delete the archive and record it",
+  "records": 2,
+  "replayed": false,
+  "sha256": "49eff92132128477a171573238d3cc9962974d0e8508e9fcde56d61fdf029097",
+  "state": "retired"
+ },
+ "tools": {
+  "Free note summarizer": "removed",
+  "Payment date finder": "onboarded"
+ }
+}

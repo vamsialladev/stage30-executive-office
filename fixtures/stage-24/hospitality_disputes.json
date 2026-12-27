@@ -1,0 +1,79 @@
+{
+ "schema_version": "1.0",
+ "origin": "synthetic",
+ "note": "Stage 24's own made-up disputes for the hospitality division (Beach Resort, Mountain Lodge). They test that divisions stay apart. Not an upstream input.",
+ "records": [
+  {
+   "case_id": "CASE-240001",
+   "tenant": "t-hosp",
+   "customer_id": "CUS-240001",
+   "summary": "Spa package charged twice at checkout",
+   "value_minor": 18900,
+   "currency": "USD",
+   "reason": "no_settlement_found"
+  },
+  {
+   "case_id": "CASE-240002",
+   "tenant": "t-hosp",
+   "customer_id": "CUS-240002",
+   "summary": "Late checkout fee disputed",
+   "value_minor": 4500,
+   "currency": "USD",
+   "reason": "score_uncertain"
+  },
+  {
+   "case_id": "CASE-240003",
+   "tenant": "t-hosp",
+   "customer_id": "CUS-240003",
+   "summary": "Room deposit taken after a free cancellation",
+   "value_minor": 31250,
+   "currency": "USD",
+   "reason": "no_settlement_found"
+  },
+  {
+   "case_id": "CASE-240004",
+   "tenant": "t-hosp",
+   "customer_id": "CUS-240004",
+   "summary": "Ski pass refund not received",
+   "value_minor": 12600,
+   "currency": "USD",
+   "reason": "no_settlement_found"
+  },
+  {
+   "case_id": "CASE-240005",
+   "tenant": "t-hosp",
+   "customer_id": "CUS-240005",
+   "summary": "Group booking balance disputed",
+   "value_minor": 264000,
+   "currency": "USD",
+   "reason": "score_uncertain"
+  },
+  {
+   "case_id": "CASE-240006",
+   "tenant": "t-hosp",
+   "customer_id": "CUS-240006",
+   "summary": "Minibar charge from another room",
+   "value_minor": 2350,
+   "currency": "USD",
+   "reason": "two_plausible_matches"
+  },
+  {
+   "case_id": "CASE-240007",
+   "tenant": "t-hosp",
+   "customer_id": "CUS-240007",
+   "summary": "Points purchase charged, points missing",
+   "value_minor": 9900,
+   "currency": "USD",
+   "reason": "no_settlement_found"
+  },
+  {
+   "case_id": "CASE-240008",
+   "tenant": "t-hosp",
+   "customer_id": "CUS-240008",
+   "summary": "Parking charged for a guest with no car",
+   "value_minor": 3600,
+   "currency": "USD",
+   "reason": "no_settlement_found"
+  }
+ ]
+}

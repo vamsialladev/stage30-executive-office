@@ -1,0 +1,111 @@
+{
+ "record_type": "portfolio_summary",
+ "records": [
+  {
+   "asked_minor": 7155000000,
+   "case": "before the cut",
+   "ceiling_minor": 5000000000,
+   "count": {
+    "blocked": 0,
+    "cancelled": 0,
+    "deferred": 13,
+    "funded": 37
+   },
+   "currency": "USD",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "funded_minor": 5000000000,
+   "label": "synthetic · projected",
+   "left_minor": 0,
+   "loses": [],
+   "net_minor": 2197780000,
+   "npv_minor": 3331315348,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-GROUP",
+   "serving_entry_ids": [
+    "FIN-270001",
+    "FIN-270002",
+    "FIN-270003",
+    "FIN-270004",
+    "FIN-270005"
+   ],
+   "with_price_rise": false
+  },
+  {
+   "asked_minor": 7155000000,
+   "case": "after the cut",
+   "ceiling_minor": 3500000000,
+   "count": {
+    "blocked": 1,
+    "cancelled": 1,
+    "deferred": 18,
+    "funded": 30
+   },
+   "currency": "USD",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "funded_minor": 3495000000,
+   "label": "synthetic · projected",
+   "left_minor": 5000000,
+   "loses": [
+    "P-06",
+    "P-13",
+    "P-08",
+    "P-15",
+    "P-07",
+    "P-31",
+    "P-39"
+   ],
+   "net_minor": 1527680000,
+   "npv_minor": 2296109133,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-V0AE1F704",
+   "serving_entry_ids": [
+    "FIN-270001",
+    "FIN-270002",
+    "FIN-270003",
+    "FIN-270004",
+    "FIN-270005"
+   ],
+   "with_price_rise": false
+  },
+  {
+   "asked_minor": 7155000000,
+   "case": "after the cut, prices up 75%",
+   "ceiling_minor": 3500000000,
+   "count": {
+    "blocked": 1,
+    "cancelled": 1,
+    "deferred": 18,
+    "funded": 30
+   },
+   "currency": "USD",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "funded_minor": 3495000000,
+   "label": "synthetic · projected",
+   "left_minor": 5000000,
+   "loses": [
+    "P-06",
+    "P-13",
+    "P-08",
+    "P-15",
+    "P-07",
+    "P-31",
+    "P-39"
+   ],
+   "net_minor": 1510670000,
+   "npv_minor": 2231627850,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-V6878FBED",
+   "serving_entry_ids": [
+    "FIN-270001",
+    "FIN-270002",
+    "FIN-270003",
+    "FIN-270004",
+    "FIN-270005",
+    "FIN-270006"
+   ],
+   "with_price_rise": true
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 21
+}

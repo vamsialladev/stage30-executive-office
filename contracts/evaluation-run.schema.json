@@ -1,0 +1,87 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Evaluation run",
+ "description": "Invalidated runs are kept, with a reason.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "run_id",
+  "code_revision",
+  "dataset_version",
+  "split",
+  "model",
+  "configuration",
+  "attempts",
+  "errors",
+  "cost",
+  "latency_p50",
+  "latency_p95",
+  "environment",
+  "status"
+ ],
+ "properties": {
+  "run_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "code_revision": {
+   "type": "string",
+   "minLength": 1
+  },
+  "dataset_version": {
+   "type": "string",
+   "minLength": 1
+  },
+  "split": {
+   "type": "string",
+   "minLength": 1
+  },
+  "model": {
+   "type": "string",
+   "minLength": 1
+  },
+  "configuration": {
+   "type": "object"
+  },
+  "attempts": {
+   "type": "integer"
+  },
+  "errors": {
+   "type": "integer"
+  },
+  "cost": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "latency_p50": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "latency_p95": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "environment": {
+   "type": "string",
+   "minLength": 1
+  },
+  "status": {
+   "enum": [
+    "current",
+    "invalidated"
+   ]
+  },
+  "invalidated_reason": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ }
+}

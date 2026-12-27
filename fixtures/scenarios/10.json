@@ -1,0 +1,10 @@
+{
+  "scenario": "10", "stage": 24, "name": "provider outage",
+  "precondition": "Three refunds are approved and the provider answers.",
+  "changed_input": {"outage_hours": 24, "crash_after_provider_paid": true, "hours_since_first_approval": 14},
+  "expected": {"refund_during_outage": "WritesPaused", "read_during_outage": "fallback: imported records",
+               "recovered_from_receipt": 1, "sent_again": 1, "manual_exceptions": 1, "exception_codes": ["approval_expired"],
+               "duplicate_effects": 0, "ledger_equals_receipts": true},
+  "customer_impact": "One refund arrives a day late. One waits for a new approval. Nobody is paid twice.",
+  "recovery": "Look for receipts first, record what was already paid, then send again only what is still approved."
+}

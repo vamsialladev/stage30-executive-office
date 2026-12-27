@@ -1,0 +1,142 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 25 export: evidence",
+ "description": "Producer: Stage 25. Same shape as Stages 23 and 24.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 25
+  },
+  "record_type": {
+   "const": "evidence"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "evidence_id",
+     "source",
+     "method",
+     "numerator",
+     "denominator",
+     "unit",
+     "limitations",
+     "date",
+     "permission",
+     "artifact",
+     "origin",
+     "status",
+     "data_version",
+     "policy_version",
+     "code_version",
+     "model_version",
+     "expires_at",
+     "validity"
+    ],
+    "properties": {
+     "evidence_id": {
+      "type": "string",
+      "pattern": "^EV-[0-9]{6}$"
+     },
+     "source": {
+      "type": "string",
+      "minLength": 1
+     },
+     "method": {
+      "type": "string",
+      "minLength": 1
+     },
+     "numerator": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "denominator": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1
+     },
+     "limitations": {
+      "type": "string",
+      "minLength": 1
+     },
+     "date": {
+      "type": "string",
+      "minLength": 1
+     },
+     "permission": {
+      "type": "string",
+      "minLength": 1
+     },
+     "artifact": {
+      "type": "string",
+      "minLength": 1
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     },
+     "status": {
+      "const": "projected"
+     },
+     "data_version": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "policy_version": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "code_version": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "model_version": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "expires_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+     },
+     "validity": {
+      "enum": [
+       "current",
+       "invalidated",
+       "withdrawn"
+      ]
+     }
+    }
+   },
+   "minItems": 1
+  }
+ }
+}

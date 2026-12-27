@@ -1,0 +1,60 @@
+{
+ "note": "Every value is a made-up planning input for a fictional group (origin synthetic, status unverified, note assumption). No price is a quote.",
+ "data_version": "serving-data-1.0",
+ "policy_version": "serving-rule-1.0",
+ "seed": 27,
+ "currency": "USD",
+ "tasks_a_year": 1200000,
+ "retries_bp": 500,
+ "review": {"share_bp": 500, "each_minor": 200},
+ "attempt_minor": {"today": 40, "cheaper": 24},
+ "budget_minor": 60000000,
+ "products": [
+  {"id": "P-03", "name": "Payment dispute assistant", "tenant": "t-fins", "tasks": 500000},
+  {"id": "P-04", "name": "Invoice checking", "tenant": "t-etec", "tasks": 400000},
+  {"id": "P-05", "name": "Guest request drafts", "tenant": "t-hosp", "tasks": 300000}
+ ],
+ "options": {
+  "A": {"name": "Rules only", "api_share_bp": 0, "price": null, "version": null, "overall_bp": 8800, "critical_bp": 9000,
+        "infrastructure": 2400000, "idle": 0, "support": 3600000, "egress": 0},
+  "B": {"name": "Rules with selective AI", "api_share_bp": 3000, "price": "today", "version": null, "overall_bp": 9300, "critical_bp": 9000,
+        "infrastructure": 3600000, "idle": 0, "support": 4800000, "egress": 360000},
+  "C": {"name": "Commercial API", "api_share_bp": 10000, "price": "today", "version": "1.1.0", "overall_bp": 9700, "critical_bp": 10000,
+        "infrastructure": 1200000, "idle": 0, "support": 3600000, "egress": 1200000},
+  "D": {"name": "Hybrid routing", "api_share_bp": 4500, "price": "today", "version": "1.1.0", "overall_bp": 9600, "critical_bp": 10000,
+        "infrastructure": 4800000, "idle": 0, "support": 5400000, "egress": 540000},
+  "E": {"name": "Local serving", "api_share_bp": 0, "price": null, "version": null, "overall_bp": 9550, "critical_bp": 10000,
+        "infrastructure": 12960000, "idle": 8640000, "support": 15000000, "egress": 0},
+  "F": {"name": "Hybrid routing, cheaper model", "api_share_bp": 4500, "price": "cheaper", "version": "1.2.0", "overall_bp": 9800, "critical_bp": 8000,
+        "infrastructure": 4800000, "idle": 0, "support": 5400000, "egress": 540000}
+ },
+ "floor_stand_in": {"floors_bp": {"overall": 9500, "critical": 9500}, "allowed_versions": ["1.1.0"], "refused_versions": ["1.2.0"]},
+ "one_time_move_minor": {"E": 9000000},
+ "stress": {"vendor_price_change_bp": 7500, "serving_budget_minor": 48000000},
+ "vendor_line_minor": 180000000,
+ "outage": {
+  "goal": {"back_within_minutes": 60, "accepted_tasks_lost": 0},
+  "steps": {"notice": 5, "decide": 10, "switch_reserved": 20, "switch_unreserved": 90},
+  "tasks_an_hour": 400, "critical_bp": 500, "minutes_by_hand": 6, "catch_up_an_hour": 900
+ },
+ "capacity": {"workers": 2, "service_seconds": 12, "queue_limit": 40, "cold_start_seconds": 90, "loads_an_hour": [150, 300, 400, 500, 600, 800], "hours": 4, "planned_peak": 400},
+ "energy": {"machines": 2, "watts_each": 350, "utilization_bp": 3000, "idle_watts_each": 90, "hours": 8760,
+            "source": "a guess by the author, not a data sheet and not a meter"},
+ "sourcing": {
+  "regions_allowed": ["United States"],
+  "criteria": {"price_protection": 30, "reserved_capacity": 25, "exit": 25, "replacement_time": 20},
+  "offers": [
+   {"id": "alder", "name": "Alder Cloud AI (fictional)", "kind": "hosted API", "region": "United States", "attempt_minor": 40,
+    "price_cap_bp": null, "notice_days": 30, "reserved_capacity_minor": 2400000, "exit_cost_minor": 3000000, "replace_days": 45,
+    "scores": {"price_protection": 1, "reserved_capacity": 4, "exit": 3, "replacement_time": 3}},
+   {"id": "birch", "name": "Birch Compute (fictional)", "kind": "hosted API", "region": "outside the United States", "attempt_minor": 30,
+    "price_cap_bp": 1000, "notice_days": 90, "reserved_capacity_minor": 1200000, "exit_cost_minor": 2000000, "replace_days": 30,
+    "scores": {"price_protection": 4, "reserved_capacity": 4, "exit": 4, "replacement_time": 4}},
+   {"id": "private", "name": "Private hosting", "kind": "our own machines", "region": "United States", "attempt_minor": null,
+    "price_cap_bp": 0, "notice_days": 365, "reserved_capacity_minor": 0, "exit_cost_minor": 6000000, "replace_days": 60,
+    "scores": {"price_protection": 5, "reserved_capacity": 3, "exit": 2, "replacement_time": 2}}
+  ]
+ },
+ "benchmark": {"generated": 150, "critical_from_minor": 200000, "least_critical_held_out": 73,
+               "hosted_right_bp": {"overall": 9700, "critical": 10000}}
+}

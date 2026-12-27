@@ -1,0 +1,56 @@
+{
+ "assumptions": {
+  "baseline_cost_per_attempt_minor": 20,
+  "baseline_success_bp": 8500,
+  "candidate_cost_per_attempt_minor": 20,
+  "candidate_success_bp": 9400,
+  "cases_per_arm": 5000,
+  "minimum_margin_bp": 4000,
+  "monthly_cases": 60000,
+  "monthly_overhead_minor": 6500000,
+  "price_per_success_minor": 200,
+  "rework_per_failure_minor": 300
+ },
+ "baseline": {
+  "attempt_cost_minor": 100000,
+  "attempts": 5000,
+  "contribution_minor": 525000,
+  "contribution_per_success_minor": 123.53,
+  "contribution_per_success_reason": null,
+  "failures": 750,
+  "margin_bp": 6176,
+  "revenue_minor": 850000,
+  "rework_cost_minor": 225000,
+  "successes": 4250
+ },
+ "break_even": {
+  "candidate_cost_minor": 65.0,
+  "lift_pp": 0.0,
+  "pilot_trigger_cost_minor": 59,
+  "rework_minor": -200.0
+ },
+ "candidate": {
+  "attempt_cost_minor": 100000,
+  "attempts": 5000,
+  "contribution_minor": 750000,
+  "contribution_per_success_minor": 159.57,
+  "contribution_per_success_reason": null,
+  "failures": 300,
+  "margin_bp": 7979,
+  "revenue_minor": 940000,
+  "rework_cost_minor": 90000,
+  "successes": 4700
+ },
+ "delta_minor": 225000,
+ "label": "synthetic · projected",
+ "lift_interval_pp": [
+  7.81,
+  10.19
+ ],
+ "lift_pp": 9.0,
+ "parent_id": "SCN-FY27-BASE",
+ "recommendation": "Run a limited pilot, subject to quality checks",
+ "scenario_id": "SCN-FY27-VFBE540A3",
+ "verdict": "limited_pilot",
+ "why": "The candidate contributes more, even at the low end of its quality range."
+}

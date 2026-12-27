@@ -1,0 +1,26 @@
+{
+ "scenario": "26",
+ "stage": 29,
+ "name": "unsupported field",
+ "precondition": "Every answer is right.",
+ "changed_input": {
+  "field": "settlement_date",
+  "answers": 1
+ },
+ "expected": {
+  "overall": [
+   100,
+   100
+  ],
+  "critical": [
+   10,
+   10
+  ],
+  "judged": "refused",
+  "reasons": [
+   "1 answer cites a field that is not in the record: settlement_date"
+  ]
+ },
+ "customer_impact": "An analyst could tell a customer about a date that nobody recorded.",
+ "recovery": "Stop the assistant from citing fields that the record does not hold. That is a new build with a new run."
+}

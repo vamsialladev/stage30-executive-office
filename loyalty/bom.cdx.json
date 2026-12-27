@@ -1,0 +1,3987 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "version": 1,
+ "metadata": {
+  "lifecycles": [
+   {
+    "phase": "build"
+   }
+  ],
+  "tools": {
+   "components": [
+    {
+     "type": "library",
+     "author": "OWASP Foundation",
+     "group": "org.cyclonedx",
+     "name": "cyclonedx-maven-plugin",
+     "version": "2.9.3",
+     "description": "CycloneDX Maven plugin",
+     "hashes": [
+      {
+       "alg": "MD5",
+       "content": "e7c87ab327b65b23c681fc9dc8bb620b"
+      },
+      {
+       "alg": "SHA-1",
+       "content": "fa3f0f04f4d5077b5e085d4d09aa2e68aeba5260"
+      },
+      {
+       "alg": "SHA-256",
+       "content": "c452d5eebe28bc86bef2e7c72d129f04f60877bef843eac8120f01fb655be293"
+      },
+      {
+       "alg": "SHA-512",
+       "content": "ec0344ed2ffe62d565aaf936a37140d04c7fffa8669a666be0366cd44eec3195232d79841cdec47030b79068216ac7e1a8c805255758e3d418dae32a4b9b9beb"
+      },
+      {
+       "alg": "SHA-384",
+       "content": "3df26b2a00d87fe090851975ebcc30217f98634e7c47d07128e148f325ebfe3bc0790b2f52ad4591734b7b0de738f003"
+      },
+      {
+       "alg": "SHA3-384",
+       "content": "470c1b4962379b5b6494c75bd1475da3519bbe2543999c95f26b4021164d3d05419b0c3f704443162fe5433a204250e9"
+      },
+      {
+       "alg": "SHA3-256",
+       "content": "900e9c4edb18940ed3c4a4ba6946957fa613ef0d4b0c380551638f229206373c"
+      },
+      {
+       "alg": "SHA3-512",
+       "content": "5e36433e18ae24f7460902da27818874df5d1d73df1a97e49e7369335f7cc61ca595466a2d37789fba7eaa7f7f251b29216c3d7a78910b2ec38e2ed68ea84876"
+      }
+     ]
+    }
+   ]
+  },
+  "component": {
+   "type": "library",
+   "bom-ref": "pkg:maven/com.meridian.loyalty/modern@2.0.0?type=jar",
+   "group": "com.meridian.loyalty",
+   "name": "modern",
+   "version": "2.0.0",
+   "description": "Meridian Circle loyalty service. Fictional company, synthetic data.",
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/com.meridian.loyalty/modern@2.0.0?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot/modern"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot/modern"
+    }
+   ]
+  },
+  "properties": [
+   {
+    "name": "maven.goal",
+    "value": "makeBom"
+   },
+   {
+    "name": "maven.scopes",
+    "value": "compile,provided,runtime,system"
+   },
+   {
+    "name": "cdx:reproducible",
+    "value": "enabled"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-starter-webmvc",
+   "version": "4.2.1",
+   "description": "Starter for using Spring MVC and Tomcat",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "a2bcafbdfbdf7778b6be31e8738c4fc5"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "ac869486ea7d4b09a4c0b1ecfb9a3d4eb62cd2f9"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "aa7bc07fac837ee905b0b528fe18c9b49e73c0699250ae2591d4660184699280"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "019f81afb35bb27c8d0d3a13990080b86e72b323b45872e527b3201f03fe4f62c73a7478f3d52aece23e9ce5747f2eca6b687d1498e87640b2453dd12bf7cecd"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "c6b1817ae0cdbbf29c2b2e63896fd9f8d5c3369204efa3efbb92b65f26227951d395b55f9fff7d75017abfa4429f7fcb"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "6f96395b6a2241665a5f3d4184e993adfd77b0bed452ec02e8c7803ad56ddf7f9fb104d9bdd97ac8cd5e4c95d6daec43"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "ff73fd474ea8390ce03eb3bab254c69b93d12594ddbab21397ac81161888b86c"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "793aeb2b242577b793d104eb0f368af7ee4f08d10ee4c267a1b834fbe91eb64efda0a56ae9fa1722719db9e955855264cdfbb1f93546e24f97317f69cbb2903f"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-starter",
+   "version": "4.2.1",
+   "description": "Core starter, including auto-configuration support, logging and YAML",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "c9313c5d02abd7e0903b6ac953d4c25e"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "a4caa3a71f04e05c481cee6132e7dfce4e2e9e39"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "c747a43ea326190c5a09cbfd8fa29a225a68d07413c75dddbeac8b7e769241e5"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "d86550c1e3c70b0ae58ba90afd161701d5151019c1cc1d263e61686deac1c4057cf3bf9cdb62fb02ae94a0e5cf927062093d7cccd39afdb4e43ebbfcbcb27968"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "75d6257c3cbe00d441df4d5fca1ca051e0ab80bad23d24bf554d25c833e9f480b3885011bc3b1feafc0ff9d84cfa040a"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "b072ec3b7c0791cdb1106e3d556ee3b70e5f57a3a75b481fccc7c0658b9bc9d68fa4f8075f724e5864dfcbbe376d1d65"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "c2d6d5788381f9592a62d026878adfea841d0f7d1ea02bfab9f156b784f1dc62"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "e654058c6a5d319203c62ed49cca15b70001651dfe99207f738840f21bc418d68d284fa85de71deb06160a2b8dc8e96459cd2d28245555f81b51c637d066cace"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-logging@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-starter-logging",
+   "version": "4.2.1",
+   "description": "Starter for logging default logging",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "6455d22a3d9c98fe94ca1a76e54b1360"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "dd68e9020d5bed427e693679404ab9285e51133c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "210c635f5f931659b528c112ccbd14a28324a48e96913945cd81a41e54edc2b1"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "8792f386575af1610bbb8efd5e32dddb879868e73fa1e5ecf7de4c5406c9abb9d926a71e461c7876e15ef59966a03d4422fec169913b9904d45fa1740179a816"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "549ab398580911291f50df886945f7fc3d970cd3bc249b1f31fe85e0cd76c3f254273d9f3c2e94a8991e6a846575dc55"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "b73d80e43c12a2bc474f74a901607c061690a94a86ecd4b6588e0b13de8afa6b92bc2dd93402915c8f067b69b33a485a"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "7059317f88c7669676164dd3b6f3884fd037966a4f8a0d32f12ab239d7356551"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "e4436f29fcb1988f73d9d69774d48c35c28125bdcb87bad31c6ed9c053eaf8d21e52858a10d1c20621248b261daab6790fdbfba793624ee7623ab39a7f595194"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-logging@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/ch.qos.logback/logback-classic@1.6.8?type=jar",
+   "publisher": "QOS.ch",
+   "group": "ch.qos.logback",
+   "name": "logback-classic",
+   "version": "1.6.8",
+   "description": "logback-classic module",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "de6d7516aa31c313f4248188e8d8d48a"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "82b25e3c4cedddf7449a94f5a981a8e0aa9bf055"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "3fb623a3dd20bcc00790616165a0d53b40b3a7407d78e56d985ad3a7bd1d2ef0"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "7348f8c47a55a49474b254966f684d37589325fabfa2aaaaf15bab341dbc4255492a446593f2618f9686ea811e902571bc2b85bad433b5ce3c73ea0c1c0c20c4"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "55e2afc284a6f6ca3f9ba13f0bbc128217d0921283b3bcb789c6bae48ea9e96b01eb2569bc8dea0ec0baf07c1c134645"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "a233cb9f8adca567433ff52665e85b94c1ed8eff30c74a8427ae0559237c344142176463db164d6c03d1909e0ccceee9"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "865c41dedd431cfa73e83b4bee9a4263d81f7218fd863191082907abca582e06"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "4d5829a210eb757a90ebbf7e53ddadc4603ab3dd69047137faa32c986de69a31cba8fee2c70d4492e652c201cb04142ce04c7595131ca53986081579e2b28afa"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "EPL-2.0",
+      "url": "https://www.eclipse.org/legal/epl-2.0"
+     }
+    },
+    {
+     "license": {
+      "id": "LGPL-2.1-only",
+      "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html"
+     }
+    }
+   ],
+   "purl": "pkg:maven/ch.qos.logback/logback-classic@1.6.8?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "http://logback.qos.ch/logback-classic"
+    },
+    {
+     "type": "distribution-intake",
+     "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/qos-ch/logback/logback-classic"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/ch.qos.logback/logback-core@1.6.8?type=jar",
+   "publisher": "QOS.ch",
+   "group": "ch.qos.logback",
+   "name": "logback-core",
+   "version": "1.6.8",
+   "description": "logback-core module",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "8b0e50d417e21f9307413c1c0d6fb165"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "94ee3132bae45be37709d0d563d7b5a4abd86428"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "dc59a732c3fcb60b9a5df01c459a705fccf7dbe3b4858267265ffc72706685fa"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "262e7f0ce016a0bcd99b975292c00e28ac3b01d30cbac3be142fd6a2e0fb9b2dc89930516dc61e221e0e5c608669e59badf0f74cc0b9e28b8ba4fba3b0b25804"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "8b07a1bd9cef8169ace99220569913328faaa12128339cf23f7fc4e9e459408b76c8a178c8d1dfe50565fee6f700030d"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "3fae79725282078ac9b9bcbfea78451420e6385e6ace82e27fd493b63f1b5df8df9985641acf5c43bf22b2244cfd2dab"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "83e6c761fb44d4f36378a85aa81028f9344cfceefcc19dbc3dbebbe2bca81e4e"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "77dc9dc14c475d271fb639c9147c4bbb7ee43c94ea0c84df457b6451fe7441c9e307897e94f3662d67e58aff151fa14d7b73a68867b6daba2fd117b01ac48f1d"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "EPL-2.0",
+      "url": "https://www.eclipse.org/legal/epl-2.0"
+     }
+    },
+    {
+     "license": {
+      "id": "LGPL-2.1-only",
+      "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1-standalone.html"
+     }
+    }
+   ],
+   "purl": "pkg:maven/ch.qos.logback/logback-core@1.6.8?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "http://logback.qos.ch/logback-core"
+    },
+    {
+     "type": "distribution-intake",
+     "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/qos-ch/logback/logback-core"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.26.1?type=jar",
+   "publisher": "The Apache Software Foundation",
+   "group": "org.apache.logging.log4j",
+   "name": "log4j-to-slf4j",
+   "version": "2.26.1",
+   "description": "Forwards the Log4j API calls to SLF4J. (Refer to the `log4j-slf4j[2]-impl` artifacts for forwarding SLF4J to the Log4j API.)",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "61ffbed0e2c7adae88871b0013b7a69f"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "a5100727b898c513fda177a4f388299a5fe5955f"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "6b10bc838a3c773b3fd02979c7ef4e7a443371fa89bda4415d89099bbee224df"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "794057a4b7112b337c0e3c36488509990cf523ac09d4df14f95a5f98f16240437802f2fbd8242f8abb048be499fdfd2bd2086f26b7642103b111b7a867aba965"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "293a0b42896db1e700989770a786390b02abf836664d09258a1ddd044998419c9110494a536bca0dcd8951b0f79993ff"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "b16604e2d7f870fb9cd983fe7893dcf98671e76ddcb83adf635f7a671fb9d3c60d88767a7d7a8892804c9c9cd323bdf0"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "4c4d2844180f096de6892101c2eed69436514beef853449384bf4d8bc52990eb"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "da6d70961d84d20aded304e84c55b11687bdad9e02670a8f48f0a29a3f3cb1399bc8410034fd0229cac8df604b9a7ece9a31145c6ed814972db2cb8638651ba0"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.26.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://logging.apache.org/log4j/2.x/"
+    },
+    {
+     "type": "build-system",
+     "url": "https://github.com/apache/logging-log4j2/actions"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/apache/logging-log4j2/issues"
+    },
+    {
+     "type": "mailing-list",
+     "url": "https://lists.apache.org/list.html?log4j-user@logging.apache.org"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/apache/logging-log4j2"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.26.1?type=jar",
+   "publisher": "The Apache Software Foundation",
+   "group": "org.apache.logging.log4j",
+   "name": "log4j-api",
+   "version": "2.26.1",
+   "description": "The logging API of the Log4j project. Library and application code can log through this API. It contains a simple built-in implementation (`SimpleLogger`) for trivial use cases. Production applications are recommended to use Log4j API in combination with a fully-fledged implementation, such as Log4j Core.",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "8ed35fc9ea449bc9e21a8139842d6233"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "b9864ed8d0c01f65f3b0bf70f1447e5cc1b49c24"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "f1810a4704ccce019d02bba029dc02a4f2ac0c997f647b465e7d409c1927f822"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "f29f7697ee8d8d824e5dad33abbd9d1bdea49e69c39484362a40779e8d120800ef37b3702c49589ad1fc5639b704faef2bfb592001b413e8a09e6d5947ebae1e"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "e65dd682ddaeae3cb3e65facf16f1d5f926c385581a790ba6d2745905b37ec38b40d745a5c23839d9e4e74151aae0449"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "249f1a7205acb20510cab5bb97cf0382abc83de4a2abd25413b3e4aba1d6cb6d580d345d0cf0cbe80dd266dbbc3427dc"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "468f082a33cff79ffaecb38807290ccc9aad739de84ad79e9388ef1f347792ce"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "22db69387df0897a9ef66bb8549550f00e4682f0a57e7f12eb9cc234a0b36796a15776317518893ca4bf8b1e11d63edf16e3b902c932d46f5b5b085e35c3db65"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.26.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://logging.apache.org/log4j/2.x/"
+    },
+    {
+     "type": "build-system",
+     "url": "https://github.com/apache/logging-log4j2/actions"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/apache/logging-log4j2/issues"
+    },
+    {
+     "type": "mailing-list",
+     "url": "https://lists.apache.org/list.html?log4j-user@logging.apache.org"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/apache/logging-log4j2"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.slf4j/jul-to-slf4j@2.0.20?type=jar",
+   "publisher": "QOS.ch",
+   "group": "org.slf4j",
+   "name": "jul-to-slf4j",
+   "version": "2.0.20",
+   "description": "JUL to SLF4J bridge",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "f853422b1400b2631e79edcee8067833"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "f227b76739ea6a0e014478659d72bdc455fd7fd2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "062249d0677a0e08039120a2292a8db064c69d04282bf562af2e54c53ff06976"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "2e3ba76efcd6c900cc8a744ff653784fcb5db265fe34cef1b9740d48be54a9f137e3dab94e62c4db7f88c4ae138d6ab1d1263176e2274e269ff645489805c18d"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "b10cde599a2da147fecff6a699d5183cc7dd53ac6f41f56b4c01e2bc7a5b7e24a5979de95fa99968486729774bc06fe9"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "aa0fd23f7baaa2fe59749b94e8b8adc41b45b6b1c19f6d09da7778a20b32ae99bff87384f44905c0884ef83f03e71051"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "0bafb3338d402071c6c2e83824fd0dadbd93e207b70049a317bb75e311e20fb0"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "74b1f68435111ed30b8dd6a5c6513c4ab28d09e3eb37d8d2ae9dac9294ad9fb4065e6458021fad54f86c4f2e5766e6e4439a5b940026cd58d732e7a4a8e665e2"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT",
+      "url": "https://opensource.org/license/mit/"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.slf4j/jul-to-slf4j@2.0.20?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "http://www.slf4j.org"
+    },
+    {
+     "type": "distribution-intake",
+     "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/qos-ch/slf4j/slf4j-parent/jul-to-slf4j"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-autoconfigure",
+   "version": "4.2.1",
+   "description": "Spring Boot AutoConfigure",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "adf97145b76483c77957231355a3dc2a"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "c69dae99f453c0d299811fc1646d93d815e2359b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "7d4ee86a4419b322bf9a54fc68543f02302c5c7a247c8b2cbd7778e084e5ffcb"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "17936c76a2819e57aac5ecc308ecf934192c8e637699a1706a773530efbf5713ba2429c3352ae7dac881b2199e712e19b7acb04aa57d555edc2b15bd8d5f1c16"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "b21583a7dbfea3ac97c94be1b2bcde8633f399e51d15753b4c0e46e24cbd0484810a315c07a5a40430b0fb01e482aa85"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "746fb2bb02496cfd3a6c3400d97bf85c3c3fd5615d1637c143e9b561969aafa941e70a35ba4ee5dd1fa9614537610ec8"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "cc4a61bf834a0988b3608f333b61cacdae2aa0891a7c378b470ee3659392aa30"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "6215bface07c70e573b564420d3d9d13d22449d029fbd6e67c1aafe5f8a5061fef9618092a442d164f17758ef5889b25c5a08ed381e9fa6cba79538ba7efd70a"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?type=jar",
+   "publisher": "Eclipse Foundation",
+   "group": "jakarta.annotation",
+   "name": "jakarta.annotation-api",
+   "version": "3.0.0",
+   "description": "Jakarta Annotations API",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "7faffaab962918da4cf5ddfd76609dd2"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "54f928fadec906a99d558536756d171917b9d936"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "2bd5a16684c4e8144897ba6dc467628d1b8a85326235240e4c20101b6df3681d23aeebc30ca99e395ec848f33cb5244085031b2a0fbce746c8ede7148a5e7c1d"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "1a12cb78019d310eb08314f863c2a0e48aa2845bde844f8204e653ec50713bf135cc58cce882e14ef631327952b5ad99"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "a0dd7dd32e8dc5ed679589f6066f16593b52334b9947a71381aeab44b3cbe295ec24dfef4fbfa5514ba24ea60fe042a9"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "6ae915a05b483f75c51f3a109cf368842d186b2996758b8a106377a7a9485c12"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "52f611aa0a98812e525be2b9d5a5712aef660598cff64282dbd9afc237560f442ab745fc95c919216f9cb4197c224ba6c7317282962c638fee956925bfa031c0"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "EPL-2.0"
+     }
+    },
+    {
+     "license": {
+      "id": "GPL-2.0-with-classpath-exception"
+     }
+    }
+   ],
+   "purl": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://projects.eclipse.org/projects/ee4j.ca"
+    },
+    {
+     "type": "distribution-intake",
+     "url": "https://jakarta.oss.sonatype.org/service/local/staging/deploy/maven2/"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/jakartaee/common-annotations-api/issues"
+    },
+    {
+     "type": "mailing-list",
+     "url": "https://dev.eclipse.org/mhonarc/lists/ca-dev"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/jakartaee/common-annotations-api"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.yaml/snakeyaml@2.7?type=jar",
+   "group": "org.yaml",
+   "name": "snakeyaml",
+   "version": "2.7",
+   "description": "YAML 1.1 parser and emitter for Java",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "179e0dcff5597d5fde6e343bec228d96"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "47713fda569f07641538ff7f2fa9cb3ead4603e5"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2e194eba45a67dee19a4e272f4a04b18de8054e9f598b094382f6dae0b0e4b5e"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "d2d68fd0f4bfa494f1f7f9fdfa408bfbb260fbbd60a9d11300f9d7ee6149a09b46e09e3bea79a9b8366421c9f700597660c00d483ad663ed3d2b049cc5986ad5"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "cf59e19d1a1e2aab2f7e3441ce836baee6e6a841c0c5c550272c792d1202fa6210d4d14e78e51579f3c8a07ca7724505"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "855652fc02c7cd2a33926c67931040ddd81cdc0f61a9916efadb59284f71cb3c7c5bc2da57c8778828117310e957b4da"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "483af5ae649f18745f4eafd95ddb14c9027beff8c7e7b9fad7cc1398574ed028"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "df770bcea57b1fdbe5ebd980121f339de2c01efaf9ff3859682f059e5d988b9304329b12190fa2a33bf24748b5a3888d9b2fc194ae0f5affc55f87072f6be155"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.yaml/snakeyaml@2.7?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://codeberg.org/snakeyaml/snakeyaml"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://codeberg.org/snakeyaml/snakeyaml/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://codeberg.org/snakeyaml/snakeyaml/src"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-jackson@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-starter-jackson",
+   "version": "4.2.1",
+   "description": "Starter for using Jackson",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "21c54af70ce496eef2f280d456b5856b"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "b94276a0eb2b3c2c3f97a84b2be27f4997337243"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "fef900b8428a85bc18bedeb516b395cb36aeb8bcdb78c6d03a1ec430ff6c8c83"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "5d9ace7df80ab80255b78448cbbc1728a6f4da6f3e5dc13c49c81570e8206a2802dada59efff53e16f1fcd5199b71ce2e0dad28280f17c53f519497309869b82"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "6bcb6641012bf09aadfee3bb7ba3fff6bae1489e07c1fd99affb49187520c71f78e33ad5c4c6f8ae070c9994d9da01c1"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "0a0e022c2089fd3fa54fbc679d9f0e411037d47cdac7e5248f0cbcfa1cfff1ee0b20f1a2b5d2bb4649ec56e827ac530c"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "99b857c3bfc714450c3322765cc269538102711ec8df0fac53998d499019dbeb"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "4512d3f1156b56b0ae48dc1f13d8b406cd77339be554e625a12eff3c3987055e538d3e54b4e1e2f65c24453044aec0597de7d510baf70f3cde146a4af169a06f"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-jackson@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-jackson@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-jackson",
+   "version": "4.2.1",
+   "description": "Spring Boot Jackson",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "4a070fc121fec6826da3a431bdd824a9"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "63f3d1bf671b6beb63ee90e620d290fae27182bb"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "514380571a85f316c83d810e1c77e6edc738dae2fc6a97099d0a474c948f704c"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "86cad5b7d308996863942cd3d424defcc26e3442b851410c8fe3e555f55cc0cabcedb9d429b8b2d771ce33bd069eb3fbd2748927ca67710b4bcc2f89db4484ea"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "04b9b6bb15f22e910831fa185befa0742a3221875272cc077d92f79c7ff420b58541cdebba0266c819f511ab49cff5d4"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "eba33727e61cda2864de3f0e0d9d84cf91939ee64375d1873cff1370020cc9fc2ddea375b4a4f29c6aadf8d25e1924e3"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "73ef52e17a24c3154e136bef98afb66330dba857cfabf54a513e55a2240ca87c"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "038ee827ef7886798fe9df69efec305f51f533eb7a65dc72ead9db3c648efe87abfe575aa152e9a82ab52b6d4c5486c83a4e326c3d59022684531a1f8d4bf2a4"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-jackson@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-tomcat@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-starter-tomcat",
+   "version": "4.2.1",
+   "description": "Starter for using Tomcat as the embedded servlet container",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "417e70629b01e4978427f2c29168d2d7"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "75a8be594d23ad04fc8401d4c424fd12420afd0f"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "4294c1d64547b6e0c1d79196ad8464ed3ace23669bbab6b8621b187ad6d1b544"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "209c407afe2b4d522c7791a8360a10d60e29a3af371375f0a2da1bf73052bbfc75d5ef271bedabf3324a7e1a60cb693b32a7b5af34ea90e2882866de9ef37bf2"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "7b90e234ba48841dc00bc4f695099221295ca9dfe2f86d5d339d83e705d7eb23699b8410209da6712744452b710114be"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "c4bb24def288a56b793f16850d32b175adcb2b771a505815b14bf59ba08454cc729fe738f980733f7a1649877ec5e2ac"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "6080e356fdff469a05b4f0e16a670312340879cae20196f8eaeb2a7a5566fb5c"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "98a932a3666e1f52be9d689ad10b0dc55bd821adad747322eab8c19660717e4ad60d86b2ebd6f8fdaa82c266d52dcc5eec0efa507a549d974b524a655e766c07"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-tomcat@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-tomcat-runtime@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-starter-tomcat-runtime",
+   "version": "4.2.1",
+   "description": "Starter for the Tomcat runtime",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "8ea90b28fd18c53b3a22ae7c9a158259"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "d2c613795619f425455c913e44117a62cc1b8f83"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a0c1ec6802d0b076fdab987ec33d3fc1ca681b64dbbc243b88806223f02d22b9"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "1b3744451ac478812f33d61a0a5d1b01e8167743db18166a60a0abf1e90d25906cf3821c5d9861a2848b46e5b28e56b87c2996b2e732b9677703e20f690aeedf"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "4318f12b10b73efe25cf94c56fba1e4e3718253e621185e6fcd607c156b7eae85390c53cf33f767572042819b5558d8c"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "a0b8b88497cac5c235686fb33b72c7e121f82c5c6aae09e1fd176cb49317890aaad676e538f7e5471fada5fe365b6719"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "b4109b67ba6c7c418e46bdf2b235fa2e4b862204c5fc3c641a97819c501eb065"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "9a30e121cab83fa4e8cb170eed9d33a583157da98b5bcf89c3c34b896baa16d220dca335f9537b446ff96f5cc8b1ec0a451ca4d10710feae0ede7d6314873b9b"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-tomcat-runtime@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-web-server@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-web-server",
+   "version": "4.2.1",
+   "description": "Spring Boot Web Server",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "a28164420a59b9e8189f60f530b86a8d"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "02b55677900200d94815c2857a745eedfda4517c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "bf5d0e1b3bd2a76b3d5e94aa7b83dba2c3902f8fc94f16b41212961c4753f6cb"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "96b5e5d0895dbde59431b236c87cbccc804146e080425062e29bc959fff82497bf9afce0af94199c6b5890d212bfa031475d6fb0d777060ef0ba6136e03312a8"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "148a4c624caa755641a81ded945c24fe8d7651b80e4fd907ab742563776024afa8b490e1be85b16a776d782ee323a780"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "340a4f1714ef3ff4c031f91360e7b5e8480c965e81f0b3dd685904cf659b0378ca0e417c32fdb3198311a25f029adcae"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "160f264d3b376387d21cc5a24f4adbd0d6d5e29b4f6d7f7f33935d2d3b519f87"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "3a00ad8302e41912557bf5ba8312fc33ef5f911683908714c40b7e7312e86f8442891f2b9e23f169b79b75ba873c07bb734f3ac35630183355a540c1f30bc64f"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-web-server@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.30?type=jar",
+   "group": "org.apache.tomcat.embed",
+   "name": "tomcat-embed-core",
+   "version": "11.0.30",
+   "description": "Core Tomcat implementation",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "d8350f21a04d79ada9889cf32c12a1d2"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "f67c05680e2844c427c2a23bc190116140b8b2a7"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0743278a16033d44e83f70dd26f5a7cfad2d8d7f6068c76cfc3201c89a1323a9"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "b099997c7db77d33d75758446f2035691db7baed6bc05f1c4676759bbf45d4991e6eef2cc646639edbbdab9715cad31f42475bcd3a4c9e2b050b6619edb3bace"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "cba24dff31e52c1e11901828f5429d070b6a50a92811343d37b2c23ed42115f64923bfae08104b7b44aeeae632692f61"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "da671ce7239fe2efacd830c871bffd8c8f5948cc55bafbc821548f0a6ee62d7ef576955c353c11ce3d552293411a98db"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "3b7325bded54464747a63f7543aa5af016a892c43ea6183321e4a23f05b67812"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "9568cdc5d63ab09d50955364570df90bba50ee064ea234f3f1c50191c6276e32a4dcfe9146c350c35d3d23e00ecca4954e0c8f8364b0622eb292965c9ce1d89f"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.30?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://tomcat.apache.org/"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.30?type=jar",
+   "group": "org.apache.tomcat.embed",
+   "name": "tomcat-embed-el",
+   "version": "11.0.30",
+   "description": "Core Tomcat implementation",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "9214063162816792636cf739b377b703"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "a2787afe7237920601fa5214b360adc1fa9306a3"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "86efcb8abd3a2aba0abafc8cf970fe83a4cbaa74ea81d80e5a55b32a38046396"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "21952b855b04cbd1e8849e5f8f4a98372eef1a0a77ec240a8a0cfa581ecb71b61cdb0f9004c136a1a559f4dc641a5f4f1cbd9288764abec2261265da61482bac"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "e089b7742d528b14977b91d594c69430f9a83f0c226f4a4f4a62b3478baf16ca2e818cd676de4f19c26f1965de03cf03"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "a2e488996f5de3c2accd8645437af084b334049188dfffd0120db1496228939c2520052c568475b2d56c534aad08ede9"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "e33bab6720e8f396a62c28d21cef3ed782514845da42dc9b96ba46b600a1a13e"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "535f2f2e8254e67e778a17485a9834a23b39ad337f752239a05920c4aa7a8da9865f62b93f1f51ea5b427e3203f286886d265047c030c36858fe33eed0acd5aa"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.30?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://tomcat.apache.org/"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.30?type=jar",
+   "group": "org.apache.tomcat.embed",
+   "name": "tomcat-embed-websocket",
+   "version": "11.0.30",
+   "description": "Core Tomcat implementation",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "edb79597e123b79f97958b221e6113de"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "fa0908856b9e9847de10ff954d4b8c34cb0b6997"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0c3ec8f4da2fb0235c9d95b2043f08e6966233cb1bc93264fe58a685e37ef0e9"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "3a5ff488bbd8106ddaccf555402555ca6fbf8c5682db8e4b38f84f881f2f43767d47cb11706afa36be25fd0b0dc082633a9a05eadfc44e1e1ab9577059cc20e1"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "d06bf087e649ca3e8f5f0efda451f25e418b55e61559441ebb580437835b9bb91db697e50db4c0d09f6b3a363fbc77f8"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "e20750dd3f8062b537c20a2b2b3bd87a0b14e899e253d987683f0af3641a9c7ac6d7e435685f8bf0c015b73702445243"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "ac1ae614cc8ee46a5de8659717a5cac0eed216bd5c215d055d500f59aa8bef8b"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "7e05a9fc99cf6cd9d4837390eeb35838b3c1038ff188a79f87a163b24dc67b247cd9035cc15ac5cd256d09df4112ab686d7d7795f7f18bb2cb4364089f5c0b5c"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.30?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://tomcat.apache.org/"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-tomcat@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-tomcat",
+   "version": "4.2.1",
+   "description": "Spring Boot Tomcat",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "35e1f98ebbf2265a5505c0911f62bd32"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "1313a2625222fae911925441d9d76808e3e98c51"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "554efe0c0fc5d873785f15a4bc9cce5c4e7efd19bee5a9254deb5103b5645f7d"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "f760c0e316974e9aaea8b1e3d20bbfd970a3651cfba3b852d66a38831592a4d725d4d9c1bb77666cf65d0c7ec3bf579f6f8d7dae1cbed9296b426ca0674745cd"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "dfa35c2bbad4fc1c2a730f5aae4ebd2eedb784a8fd7bd2591d789f509bfc8bf12e4cda7cb13736d034918123ad52d9c2"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "73de5392006d02245705514c3decbc646100de76db7630e6d6bfae7f6bed1de077a543e1b0e8d2697621fe8265da3371"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "ee72d61f4b51ac10f1a6875d154f2d772d266f8a83f62d1cce1ca2ac6cda7d5a"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "a73a4cbc927fe0f702e9ab10e7d6e6092a66df91998d640f9816014f41535b4848e7b85ba6de975f180ca445062bdb6e7bbdc0fa2b2810a0d9ec538bee733bd2"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-tomcat@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-http-converter@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-http-converter",
+   "version": "4.2.1",
+   "description": "Spring Boot HTTP Converter",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "4c8fd5aed6e7eda8889587dee0adb7c3"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "8175e6c8184a1a1c5db502d64974dc48495988e6"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "52e88a70cfd06fffc129e1efc3280dfe1586dbdcffcb81a9755b2fb5f4c98e31"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "0e0e343fd5e2e315cb57ea0de2a44b4692078c78675137ff23a75e7d61ca68081644bb6806f45161b9b6d02538ed9f52046ca6f90b5e058be0ef48f8ee9c56c8"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "5074d04e77b4715d5d2855d21a7ef3eec766ce87882c426c9aa6bf5b13ed8a39af6434bf2f61bbb2f56d3e0d8747d4c8"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "cd80a66c5cc86b4b4bc426ffc053be35ab7e941bc5c4bfc8d005d4ccf6e601f8bd764b8401e584970f584aa6b2a3900a"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "7ff7d62b62720a0d3544723b89ec4e48b5f43ae9e89397ca8e5515cef2110bea"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "081c0267111701a0b41b81cd1dab98082427c88bb48da026cfd20621711d5d92dc7df6db50c564af14e806bff2a04b58840cdb0490079d49921ee8828c81f623"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-http-converter@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot",
+   "version": "4.2.1",
+   "description": "Spring Boot",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "be4427b5f521535831f84a8a9f74b3ef"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "2a0bb38ccb7f10f16a81971df324bc4afc885787"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "c1871a30b4b2ee99281e4beb1edddc429182e59991523774b3fad30f39850e7f"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "03352c3bdc57c45062def94efd539e0a9d49c0aaebcd968c95220a37c07deae53c4915e71a9f130adcab88ec2be1de0bfd4e183117cc0297612d591ad1fcce29"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "49bdedd261e3e37722fa0f97df22e48fbf8f8ecc432881167e24f16b543491badc73c7ba86299fca5bf57be1326b1023"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "705588c4d24dd57ef325a1cbfd80aea43734833b0621d347fc5ed49b49cc080a9eb29f1c847046f6786454df7c861288"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "1f2e6ddc6290500353d01769ce3d24e4620953456fae060eeecf6ebb3e8c2397"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "136b06de6492c697f8c8df61f17d1ec82f495e7524d5764a53b8fba60fbe4d86fb2ed44bd9a01d9ee7c936ec9504128b2f4520d8400647c7572a84ef80316129"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework/spring-context@7.1.1?type=jar",
+   "publisher": "Spring IO",
+   "group": "org.springframework",
+   "name": "spring-context",
+   "version": "7.1.1",
+   "description": "Spring Context",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "b24c6441895c643204cadd3b99314d17"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "b2e17d50e34e167640a659af8298fc76e7722467"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "94981c5460f843a749400816b367f2d6f8d73a3f46b84c594ac5b8fe280a8d41"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "44b92afbdb75dcb9a151da422b1dd2f70d2f71ea705172b7f9c2dabdd547d989430830221a2caffbdf5c8e016288190bf4ae6c727fbc6d295bd4d1bcd1d66de5"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "308e854bf3eb4cbf7e2f7b47070c42036736fca515b94ef64591b5925998f64756ac5a0a95cbb2e4d62d73efe8c927df"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "7c556c2ddbadac54fc6fdb81634555244dee12e98a16fe68c044e496e429eeb47a0243f045a9b2a90d88720f02dee698"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "cb9972f08c509aa51453ebfbe45578492730ff377f22ea993a675dd0a0714754"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "17604161dba765df677306db677b03908f074b7a5f9875b5d34b2e66b3c7b45ca83789dd9e2b4977047ea654aa15070286eaf148014ed20b1777f52232a68452"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-context@7.1.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/spring-projects/spring-framework"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-framework/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-framework"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework/spring-web@7.1.1?type=jar",
+   "publisher": "Spring IO",
+   "group": "org.springframework",
+   "name": "spring-web",
+   "version": "7.1.1",
+   "description": "Spring Web",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "3a8086458de45d6b51d433cbaa0f5b11"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "4dafbcef57576f184340bb221c5780f62e577d8d"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "9435f94c2060143380c8a83537fb65ca3e93212d8d60197d4c84cb56b1e0ce95"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "7fdd49328763f2de33d9c9749a6997b7a8b66633c8d641721341d25d2b0ed82e411bcf7cbb1b507407979c0e147d6bdea3568039783a91339ddd1afbc8827b4c"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "bc5ba193ffd71ad8acf78a363b643b214fa11dd35b6527d92afdf44085b341f37091ae8cec5b3b8d247b691a2914fd3a"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "ba45673db68c6fcd9a5291fe2e58f24a135ff9968db3efc80f13c5840ee8cf51bc5c11de904c4f5b594dad0fa81c34be"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "28a0041b987d66451ce45db116701841d409f089b7e9d2869f61fdaca81c4b73"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "b51f07540f4906c0a0fd23305283cb3c91a0361f14f2ecba87b3982646554e867b4e09ff8bcfbec90f48c42407b16946ec838b3132d2c92c0f754a680cc9b74e"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-web@7.1.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/spring-projects/spring-framework"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-framework/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-framework"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework/spring-beans@7.1.1?type=jar",
+   "publisher": "Spring IO",
+   "group": "org.springframework",
+   "name": "spring-beans",
+   "version": "7.1.1",
+   "description": "Spring Beans",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "fc8359e2f134ee85e9dea700a0bf6946"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "b45cfef7885d215d03c3dc9f67b9b0daabd47035"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "62abcf01b50bfbec2833e4a20feb81ba7a0115716b20f6e1b3e5bbbdafd3481b"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "2e61327916097fc2c7e6eff13c40d6aed36acc32e97495a04c6a0c3ad9b51ce3f047a0de34b17b5f5882d358287b8f1360408a3270fb5da1c4bc8343c32fa746"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "7a8995fddaa304e0336c192fa04f43ca27b23498b1857e3eb37958290aa1d26af1495d5de7b92866ead0f24174cea514"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "ac96d2274d14f0aeff03060f023d758b08de57fdabea0969a9cdab53d8a2da30ab6078076260a24f06b73b43afba4a69"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "94e217380efd4188b284d2778398ac66060cc30ea5fe5fbc76784f42f3c60b2b"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "123986154c4185aca755703c0a5b62da273d22e86f9eb3b350e112a3361f10982f4cef543ad68f5f00542002a06f9897e589717e1a59c771c71eaa3ff7913852"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-beans@7.1.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/spring-projects/spring-framework"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-framework/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-framework"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/io.micrometer/micrometer-observation@1.18.1?type=jar",
+   "group": "io.micrometer",
+   "name": "micrometer-observation",
+   "version": "1.18.1",
+   "description": "Module containing Observation related code",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "c581b54c617f3fe11437f11686e86b9b"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "48fc59aff0af24dd99946e0d4c2e227c0a80c4a5"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "cbb7900c87820e8d86908b88b2e9132cd3ab72c4d5fa64454c226912683563d5"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "c1b8fd9dec0c005bf35fed70019d788f0bdfe2e0e875ea410cd9ee9326310427911d1414aaca5e7e8f9b1312366532b655fa73827558e45e0128fdf697f2a1c6"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "333d09c864eec08f3595597e7b1b3148a95daa65163a1c076793b278d75ddb6cc15f1e51cfefeb3ffc897eed14a152f8"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "9b7374ee44984acd657f58e8fb11f1b4ee6607183373fde65834bf56670578bdac6b1c437ff9cdcea8a16ba21ae4941d"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "2ae8013b44e0c6cf2a17bc5a9e0c05796b59db11ab7e4be36e2b99100445f5ec"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "3565c9b82bebb1028fa7881ed2d0b289b222582e3d9a9365f845dc6998a123732696c02cca702c133d259e3b759e16b2db1d1258388cad42e03abcbb6ffb32c0"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/io.micrometer/micrometer-observation@1.18.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/micrometer-metrics/micrometer"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/io.micrometer/micrometer-commons@1.18.1?type=jar",
+   "group": "io.micrometer",
+   "name": "micrometer-commons",
+   "version": "1.18.1",
+   "description": "Module containing common code",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "9bd36b174c60cb4eb341ee7683c6973c"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "fad29e6fee93aeaae13d44b877e2750316fe1ce2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "d01cbe477254327d478c7b830240a25500d63a409893dd1c6b080c012b1160c5"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "76466f276811dd7cd08ed363598ccb48aa8a97e52f62e12336c3fea0156000930241c4d2af48cf2378f391d17068add283892ea214ea527e00bb4af4628b2fed"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "af5ddccb05b14127bb3194497b48990222af224203d8cb0dc9071ff0693163c791b6078827b06e9a6900235e7379f24e"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "6d36668369b8712a27e131da656ffe2812b7fcc9d034ec6ced5ebb090a9386f05500e805c1afd061967bad7d00705f56"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "9ea01c45967db109430dc06ba0b1886464886977151aa2b3fbe7da26e4be3092"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "162d460720d62187afe245bef52d4271655c9413e4393dc96a1cb2e8f1f8adb3ad681a899382b780b682ce3887bc8acfeab870ac5179c6bb76cb76e8f2d69e82"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/io.micrometer/micrometer-commons@1.18.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/micrometer-metrics/micrometer"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-webmvc@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-webmvc",
+   "version": "4.2.1",
+   "description": "Spring Boot Web MVC",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "87dc9349ef171ae4cc4c39f19ad29d19"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "11d9959d9aee7481b345b4a075d5201a061a9946"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "84a9021d0aeecd3b1bdf6851f20aee6d9c0a3e81755f204974808109b216ad99"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "b0f377a79a21a7a51525cb6516229576dc44d00cf71960b911e3735dd355218fe830c0d35f528ac71987f8c1c7ab26d02332bc5395cc8f03c49e1b3b697d1cb3"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "201491c22ca63cc8b3ca9bc9bd906e2c51033bce1dd7917ad2fc614b0cf3b661bb830ccd94d9f6ddfe9c86242551e6d3"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "7705bdf2ae75b5a2cef90db6355571423e5b5a56fdbd4ef4d0e9ea4ac1e3889b0b3b94117a95776da01fc6ee9d35ccd1"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "e8985e35144ef3aceed1b7f32caa43c13f0034ba12a16cfa96f2466a46367e2b"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "b8b67fa4fa707d8bb0bc498221bb5703cef0d5cde8896519b6b4c234a3d55af1bbe0ad1944be92b8b4d9ad8d4351691d02a5d8013f3b361aa01678bc03d4950b"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-webmvc@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-servlet@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-servlet",
+   "version": "4.2.1",
+   "description": "Spring Boot Servlet",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "965090e2c2e69a5d010ebffefb5bc68f"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "7fbc333d55f7ed33c4e0f7af694dc2ac74da1f86"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "521d9f36c4feb1c7ef3cfdb672a78f413e7847b5d92ac0c2bb5aed647944e1c6"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "a6d8268af0b705385921be9967ab6ab0c03facabd7a8c874083016d533f3206f514eab83c06db0655bae93880f86f4b1ddfc5339bed7f53b895ee60663ccb9a5"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "b00a29c7ff21f52e75fa34edd02db9a6a181edbb1b78b3177a8736f4b518d41df356352ac0be0cb7fa3e0e30d0b1fd42"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "937d2f34dd53f918f44ad15dd9dce821fe314174a49dd68952957de3b2e42a8feea4694688816c8c28565b14143743ea"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "017ba09b1c822c6c77a7bf78ba1ab6e76b88862e843cc19b14d14fcc4a693762"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "c9916d158251561e6a566702422d833e8b3239be04de413629bea1d837847b541f229d76ce240c019b98a6bae4e35fb1d3feeb97d8100def1cb7951c8a0347d9"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-servlet@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework/spring-webmvc@7.1.1?type=jar",
+   "publisher": "Spring IO",
+   "group": "org.springframework",
+   "name": "spring-webmvc",
+   "version": "7.1.1",
+   "description": "Spring Web MVC",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "0780321f08160f6711107bff5147c0f0"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "e243467ced6581e57fb9052887b6e9514ac29378"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "d9f40e13f6481472ba3af66f723c6b8d7aadbae36a60ceb6976668394b527cb6"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "3e200ea4deff996d7e6327dcea9285411ef17b2722c4a9f526fa59e54de4972608761dae65cb64ece15ec1901b963c720a800640d8f47d1379b4d5e2761623be"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "3b7f2ebfdb84a55ed3bb89f11340407ef46fc1d537f6ff736103b80bd24b1defd2bb154d1c6e0d7508b71a1e0cd634c0"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "f209eec5eb48f15aff57f2042b0cc35627e9f468e196d1356eb0ed6823650743a201e10b4c622fbf8913805723e0be28"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "0d152a69196b579565f9d812f75c76854d9e6d35123b2003254c5ad64641b8f4"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "7801bcffa4032eb90dee6e7b691a8425bdf582c148a0971d74c01fc78dbeab34ad218fda96465c523b725326ba6136965a94be4185320b8bee35910ebf2a52c9"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-webmvc@7.1.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/spring-projects/spring-framework"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-framework/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-framework"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework/spring-aop@7.1.1?type=jar",
+   "publisher": "Spring IO",
+   "group": "org.springframework",
+   "name": "spring-aop",
+   "version": "7.1.1",
+   "description": "Spring AOP",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "37302ca015ff0edda45bc556eb9e782f"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "9da6f74d56449bb88fda882c77f6ee7949e2e86d"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "5df8b5560545306fa31afeab4439491772faee6774e22f815f823e1482161df4"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "dba9559b16b0a0838393d321fe70af86a6fd3681202dc5381795231ca65bdc7da369b055337a4182bd6ce33ef123112408e663e43e49095987c127460f4a0491"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "599de3124d78745f96cf2227d3140383c46bb3693811e8d6ecbe31e9959affbfd594274d52b668f7968865dfa914b269"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "1abfaee9c7a37052dde3232987f1fedce9a93b3cf7f2750a58feb59d989090312050c0345afb1651dccdbb88e696d6a4"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "b1d1ca3bba20a56034dea7097cd9812a4c799af0ffe7e2454549fd394672e87b"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "31abb3b2ecb421d42432782831252297879d03ef0516e2af684024505be837a1b8a61fd95b67822d44df243b941819670a944fd4b0731bbbdffbc4e78be2bc75"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-aop@7.1.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/spring-projects/spring-framework"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-framework/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-framework"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework/spring-expression@7.1.1?type=jar",
+   "publisher": "Spring IO",
+   "group": "org.springframework",
+   "name": "spring-expression",
+   "version": "7.1.1",
+   "description": "Spring Expression Language (SpEL)",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "75f6cd631d22824876e23f0137ccbaff"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "18a5d1c7769b6ddceb2ccc73e50aeb106c55fc4d"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "b52dd08738d00c169f8dafe74aab192f68815dce47c59b7a3e95e692e7fd97b9"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "c73b3a8141d90a5f842fd2a1f491e85e6a95f3a7ef391acbe93fbc753c9823a5b11b18ab22b3513fe81a2c606e7e81637e365dba423dbac28c3a8af6feb96379"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "eb28ebbf58053e2d5d5f1a9bbfb9486490e176dfe80f83314a229a81bcbe1a4972c8d8731060df92d06a678d22e181ac"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "936e6bab5bc49068ff9d9050fcd416eda29324333f9e0094381639a5d882509765f417e1ddc6a556f5760a1201e0388b"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "8975df6f34c2e9f1089ebb02d1eaf06a8c40dc79b341cc277fdf06e69dcccb79"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "760233a8e7c38bd9df4d789634c9747a4f91402b7f46d72cae1db929686faacee292b0cb80386ca471adfcfc4f962277bfd1f6f5ec3e62f68278a637fb93648a"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-expression@7.1.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/spring-projects/spring-framework"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-framework/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-framework"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-jdbc@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-starter-jdbc",
+   "version": "4.2.1",
+   "description": "Starter for using JDBC with the HikariCP connection pool",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "599ada9e44a55f3f09d267decba4ef84"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "add65b4a3f2ffccda3841cbcfd0e10b842744e0b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "911d6dcc51dc47cf5f23e7ef3fedeffc3cbf7ee5c8300e0beaa45b3a34f46e7b"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "2476df02a029bd37a1cd5d5a1e2d91535ae9023ae0b59e4ca6cb436aa7d3aef4f6ab096210ce297d419644166096053476a46abe82bb7cc779e7a930b32a779d"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "cb4c316d7893a5b3382afa962067d330c1eb5448074e31448f0cc17c91ce3e0d3de0d93141554f046b34591a80e4cc0c"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "10b4511401278b810532fc0e4461d8de3bd257a45b996eb6e13536a937d35ddaf60083251ad015953b6259586c4f2463"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "ca667210f62176ab6e34d86736e5ae22a6ea6a48875cf97cd08ca10a340f977d"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "76c3043d869b014c72b3f861de819cc230308b01ac4984c9a74e8141654e57b8af8c90a7b8555891fe09dc1c43e7706171830c5f04d8d7eafdf8dbecae3ba0e2"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-jdbc@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-jdbc@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-jdbc",
+   "version": "4.2.1",
+   "description": "Spring Boot JDBC",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "16194c4514aea48f14fb39b279ce7e65"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "3b00aa6970349d661202b0181cbcf36bd2d52e9b"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "0976b7dbe40b8173caa6700a79b7bb6d9886a5a4ef166179c50b590d0fd7dfc3"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "d54b8bcff677de363601cbc33773c10dd77303798d5c523e1c0ba23f686ffd39fab98ad2312b6d300616668ca6f45dd3d48dffa8cb4c4a355750f418c7896a1f"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "01d6678fd0330d484a9753c54448ebf36ab07bf37a75b391712fd3e72fa4877e0004cb5d336995bf1b5664b825a9d2fd"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "5c3adb762164155c92565099ee936d0ab0b035775d9226740b226065fda55945dbd190c7ca7d364327cf53d444a6c468"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "5e797da95e5d15b3a2f0dd5985beabb69b047e7091ca60750e58b356d35eaa7e"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "ad4086d59ff4b735c20a2198d6397d45ab266f44e11a7e8699892e0c86663e19cbfd2ad195a247286ebe2445d935c21c93f54dd7d9ce404d7c82680953495fce"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-jdbc@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-sql@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-sql",
+   "version": "4.2.1",
+   "description": "Spring Boot SQL",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "6e8d9ae429c5bb34845bd55c603b6031"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "9ffaa83d366bbae51e7d461b1977272b547db074"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2b312ff03d726f5983ebc650dd6411f0fa06b21fea8c4b468238e366931f6f55"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "8a6d46953ba84a89239d19342c0c0c07b81fd6042ede32e027343ceee7efe80fdb5336255f7155212b1e9f555559c4f6c542b2d311a9d2bb6779057220bf8df8"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "aaa14e4aa896b43c76ee3958e1928f3332a6312578ae1d6b68f643265233b3538c08ea4d570e1a2f41b9e25b836725e9"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "f78a4465bfe8407adde7ec6dc6af07c8e6415e433bb8384b3d101b17a7de68fad54d2180df5670452bfbf181429706fa"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "936812ead5efe17ce6aabd57ce532e5c1867ab0fc001c4531fef6edd9bf14683"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "a2da58164763fa56d6daf4ef8115db8d6d112bc11fc620b1ced0d20c8832c548e6bb60578d9f5a60beb890e801b0376aac2fc479757173dab5f8d20cc3284a70"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-sql@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-transaction@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-transaction",
+   "version": "4.2.1",
+   "description": "Spring Boot Transaction",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "b6b3ce95d7eb19637834f6abe79cf7bf"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "d7e46d783e5c18df0322a42f2551684311855529"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "c6bcf50777381dfb21320f630af7417ad90ceba679986fb96e38ce298ebd0b5e"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "6b073edf52e7391d140ab35d434cd421837d015a115445b38e13084bad0f5950bf39059dd2a7c5dfbd3779a4b2ac77f46c3c7ec70c21aaff0439faffc78cd7fa"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "872e920b3f1ed92b9606e5a8c6a83f84715c7a00d51b8ccbb90a4cbfc66b77fc0f5a1deedadcc7166e1c4d78e2640fd3"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "b7bc29dca64d9c24d554d520940e4e469c97d2b1f1e4132824fe4fde56dd873d0042f4e81c44080e95a4bcfb5cacae38"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "e075c166054a74d4a4802fea4462f337129b2ba2f2cc650957c5b734bc83cbb0"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "0ed6a26ff79dedc649a4d222408d57e048c701e00559690c17182efff967f8e991b7ca43458058f4c3f37776c33c67c8f06eeb424cbfd3587bf90bc8d4bf4040"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-transaction@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-persistence@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-persistence",
+   "version": "4.2.1",
+   "description": "Spring Boot Persistence",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "2d16ac506ab604d60e9256a88648e6ba"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "ee6d2bfc63cbeda9bae13283636765f70b5f03a2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "f3299bc9cc76763c422aeea0619a4a9dada0f5d515c3ec977f368a7738a41c6b"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "ab5fd5b37c9b63de4ccb8147f9e1ea440a96c83a707c6bf3701d712b65f93190a64625827d03b683f549477d121e150265aa2e33eb7bf55ac29b9be8a0fa29ee"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "f7a59e4f14ef58131d010788a6bfc8d5f00017128c92df26858944f5323cfa755bc11152a195942d2749f68fd0f879e9"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "707064b93abcbb2cfbd9f8b1c5cda723c5a226661068860a6cb27c87e6bec13402559b14def84447f3ed5215779083f4"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "f8a502c58560c1b0325815c796fccb0df32467b924f4e47fdf8e22e3189f9c1f"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "c52331760e394696693b2eec1c7d50af02fac7fdb5975d0d6095dba800ee7a8a4e45b8784272e369b157a0c52322d59b9dcaf10e66e6e61c9f24a96201e79a36"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-persistence@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework/spring-tx@7.1.1?type=jar",
+   "publisher": "Spring IO",
+   "group": "org.springframework",
+   "name": "spring-tx",
+   "version": "7.1.1",
+   "description": "Spring Transaction",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "c76bd96950eb738bfaf2987ac0a3dc4e"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "deb7857cc117a2627c7ccbebddea847766b46d65"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a921da9f3c51d6a75b6e5ef63bac2666346f366e0f6c7df9fbb37bd83156d246"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "94af0c6c98d79171e5a8f87afef1cd20a858e91a1e5c37dae359b63fabf0dfe3c5e5c7dd1ff6b912e223bbf474d9921169c77d64ed770c3cffaa562ef3a2bd7c"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "ef66e542bde165c42c114a5f9f1e5d03ca7741206070935d573fc807eaccedaa388b525dac50d9b83c20848a25e075a9"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "fc0c8ba1b6e5f8b5bf7d8f8bfac42af142870973d49b091533d919799a90c81841ac7073235a42cee8ef84d8d390e687"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "6a31b8a4f4726365c47cd87d4db61e6ecb125019380cd1e90af904d3e6decb35"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "609d318eaf91eb7add656b118f02a03ba557d1d1bf5248472454bf523240a6184d7a6c899754723d7aa4bf39e7664fdd52ae75dab3ff435ea1380692b8e014a8"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-tx@7.1.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/spring-projects/spring-framework"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-framework/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-framework"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework/spring-jdbc@7.1.1?type=jar",
+   "publisher": "Spring IO",
+   "group": "org.springframework",
+   "name": "spring-jdbc",
+   "version": "7.1.1",
+   "description": "Spring JDBC",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "8a3c414bccc8631a8ba1c3a1d886ebb3"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "15f016d0be0aa0df7d148a874f8f69c891dcfba6"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "079b3325743d3049d4a03af81eb68db0994d08489246f0845614c09790507858"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "09d2ec53574a7edadf450bcc756baffa1631bc47ea40cd2e3d8aba43fcae145119f001153c74db6497b3b156c63413e57991dc5bf2963d295f058078a493c955"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "00a3cd2fc67c235c4eb108b6534743b17acf3f8b9822e96217ee897fe18f7a97c093b2de51a99a07f1ba84a12d341805"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "9fed033d9ca2fc7e33a478e86bf8bcb8e3843bd78bf212858700f30bc54ca0ce37c35e5f5c003d50ecc1109697f14d0d"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "5f031ed9aea4573d665de772b0f49525724c800d2a8294836b5efae56185c736"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "5c678fc04c1adea3683a080c26ea43c42131f92bbcaa5fa3c4cdd230a79029e352373239cd382820ff692515475b1a21a90a4f86e1204f57daeb987ff1fb7b15"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-jdbc@7.1.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/spring-projects/spring-framework"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-framework/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-framework"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/com.zaxxer/HikariCP@7.1.0?type=jar",
+   "publisher": "Zaxxer.com",
+   "group": "com.zaxxer",
+   "name": "HikariCP",
+   "version": "7.1.0",
+   "description": "Ultimate JDBC Connection Pool",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "4f40811c9309be1d38e27dbec4200359"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "13ac26e0d5ef25ae7f1515e59e525c500f013ccc"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "2be45c641b841e81df87292e181f2c203500c5f0e9a1676f135927387f3cf40b"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "d49d6cfd831d0b973fa16e61dc8682f983205dbb4399b679df4f18f3f30e1ddbc5247d3724881c1d3579144cc9aba11bd56e2aa9755a2c4754f5df21cc4760f3"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "dd518256d0ecade85921e17bae8b41d63e458b06cf7b80e8d2d666735b1ad87b6f6c4ebcb9545454cad5253966c3b11b"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "ca14a89ee53fa74f2864fd70da166b9ea70ba7ddf74aa06d19b3f034163ab0afd664bb168f28d9d7c255d7758faff67b"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "5ef8c54addf0ee782714d73dbcb40f64dca61f38dc1dd00b6e477a1854f7d22d"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "d46da214debedf24f58be53c2b679c1300af4ce96f8fdc94e2fb9c73608750056004f3b6d60f00c2884ce899b82a6b191bbc2a1455be6205af226b9ed2129b43"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/com.zaxxer/HikariCP@7.1.0?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/brettwooldridge/HikariCP"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/brettwooldridge/HikariCP/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/brettwooldridge/HikariCP"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar",
+   "publisher": "QOS.ch",
+   "group": "org.slf4j",
+   "name": "slf4j-api",
+   "version": "2.0.20",
+   "description": "The slf4j API",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "a7a6798aa78b29152479f89565f57446"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "7fea9d92ba67e9b3c8f03515fb202b86a1fe44f6"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "6abf6218c2558a0059f35cecc24db3ef1552dbccdfb8f32d6c9d1d8b11fd545405e04e79673219d19e17b99ca6a2a3da7d92006bcaedaa15646bf07737115d17"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "26e4fcbbda8d1037d722e04af82efacf58e28ab93b002921eadb426387c61031d80c9574f45f6a42b423b550424b9323"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "2fbe14046e3b0ffc759d8fd91cccd6913174de77085e294a10375fc453427c040b4a0b4c3d003cc1cee8263013513f31"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "3514a97b9dbec95fe329f277628bc4b2c542c5ec33727aa781d590d5dcfad3d9"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "0dcb60d4abbe2b2474585b0512d3c83c993e79872dfb49ae1880468cb875898e1eeb71d05e7537ad057f8ca666007aa85c0f51d4e272432cd30e320c0710908e"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT",
+      "url": "https://opensource.org/license/mit/"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "http://www.slf4j.org"
+    },
+    {
+     "type": "distribution-intake",
+     "url": "https://oss.sonatype.org/service/local/staging/deploy/maven2/"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/qos-ch/slf4j/slf4j-parent/slf4j-api"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-starter-flyway@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-starter-flyway",
+   "version": "4.2.1",
+   "description": "Starter for using Flyway database migrations",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "f227b60851487f85093c5f3d16ed3a3a"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "8463083afc79319f91edd3176c549a7f549c3333"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "ad9025019c2ecb8ea36635efc9e585852a015ff2a4dacdacf7faea193e1d4e22"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "74c1f7dd9ff563dba78c200d42fd380c719314783768d9f137a8a1ee3de473c42a576f958f61df9d3d0a52afc495dcf905aaf94fc56d3a689e7f3237036cb4e9"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "019dd3e315e7fed3ff35c5faea2e3e9f2deb35804843c0cfd1c8aa47e31541a5d58aa0e9f347ba4eee4fbc3712231799"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "ca088206ac5809d62bb570e47fbb2eadba2edac7ea8cf3b557abbace4c6bdcdabfc23a0b5b17bb51da76cb5b1689089e"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "75cdecd5a466f0443ebfcbb639177cad9c622042ad66fc732c6adf374cb3bd81"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "8cf4bfdb7bd9ba0129aedcf0aa84c88eb3f9139223607433e800e6f2e625ac653e7210e492db1597abf97aacdee562699a0544da9573daf0c0f601fa44632454"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-flyway@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-flyway@4.2.1?type=jar",
+   "publisher": "VMware, Inc.",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-flyway",
+   "version": "4.2.1",
+   "description": "Spring Boot Flyway",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "c2dbde346013dc2474b2637bfb99d439"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "96ec657356b22ef359ac1543da820e37b5b223e2"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "dd1997207b5d538b67df1610ca5f601133a6eadbfbe1cac451acfe6490552a41"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "3317f47973326af66a4524910943f0ebb3734e45a8be1a8fd1bdcc7e355f0a0207ac486e22a32f81a20a662c95c90d077de6f36711bcfc948ffe6b501425859c"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "a326bf59a37d180c2e51793f1046665b705bf552d4781fe2a88195165b90f890dd49ae998302b57de591e103364f240b"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "47aa3942932f573d6ec73f3c95bb32e38aa43d991bd2782ed26a94069adfe621476eddd26564e2a332af2d7793763f8f"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "09084ba8792aecc1e08cda7ee5670b458979c98f034f3da01127d9f11fa0cf3a"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "f32f58824d559fc1a69df4250a8771ee72137e535b93b9e06bac30d21904538f42300b6d7578f63d3117ef49616e4c9bf9bd6c631a9fa73cc33bd9860c72db4e"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-flyway@4.2.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://spring.io/projects/spring-boot"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-boot/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-boot"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.flywaydb/flyway-database-postgresql@12.11.0?type=jar",
+   "group": "org.flywaydb",
+   "name": "flyway-database-postgresql",
+   "version": "12.11.0",
+   "description": "Flyway: Database Migrations Made Easy.",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "7bacf983291971b67946acb6f5b44ba7"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "f4721bdd0ff377be099b5a1b3a4a7bfc6651978c"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "38836ae3d6851869e7235d5e2093c0eb4c45b97507b625de5cc38701f56a0439"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "d3ecd1d0f366720893cd4d48a4d67cb843adb942e4279196cb4aec535f91286d11734da09ccf07b69fe4cff97c63eb52a511b4c4d57cafca1ee8fc4a639ac278"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "1f824a46fb78980a8f6fd5742d455dc5320443f0248879a88fed7d20f4835ed3b9fdf77d08aba4c715dc83da778540df"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "efa0adaa5a25a5e63cefc889f6c60164b5c4a95788011a93357b9381e97898e750b2e321a718c66a1c2b17df79cacef5"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "da26b9ac2d751951a113ae542d77537bfe99e844c8cb532296fcee196e0802d2"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "411ae80722a39d2a499dc3eec7fb7d84f51eec55bea152c0f236e16af8eaa4b236a282e712848bd350c6e7333a652f9b145002ea7f81eb03da5a3fa9f31a29ed"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.flywaydb/flyway-database-postgresql@12.11.0?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://flywaydb.org/flyway-database-postgresql"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/flyway/flyway/flyway-database-postgresql"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.flywaydb/flyway-core@12.11.0?type=jar",
+   "group": "org.flywaydb",
+   "name": "flyway-core",
+   "version": "12.11.0",
+   "description": "Flyway: Database Migrations Made Easy.",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "63e450042e1edc448d5a14732e0083c3"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "99b145893a0492379b10aae207a7633b0790aa1f"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "34c9696e6fd4ebae87ba36e021fa491dfcb853c72e8dbe3e4177da22a1e9eacc"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "f236d2e7c8cdfeca3c108e6c79b7878d2b559720648e451b8677eea69e6bcd43cd32dd84882375f16d2e571d1fcd01d14b7b52246ecc9e210cdb4c6cef04d2ee"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "2ed566cff12d5355fbf940eb8c90ef0e926752aa4516cad890df440851ce54f83344a1ad1b858362fea3fab97cbcbff0"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "131169b1c3e4c366500c3c9394cd3e59799da392345b457cc4b1b033e602ea766780c19ef3aa9d354f7dbcaf7dc354d2"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "caa94adbc89025762a6642aa68831eb223466e5f282babb2598793bbd6da2a2b"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "7375d754bb5c533eeecd35616506138b009fa2866b2329ad9ccd247c03dc1d102e04ccba35f4153890cf490b93ec4bc147961c078679964633ab14e0188fd5e1"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.flywaydb/flyway-core@12.11.0?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://flywaydb.org/flyway-core"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/flyway/flyway/flyway-core"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/tools.jackson.core/jackson-databind@3.1.9?type=jar",
+   "publisher": "FasterXML",
+   "group": "tools.jackson.core",
+   "name": "jackson-databind",
+   "version": "3.1.9",
+   "description": "General data-binding functionality for Jackson: works on core streaming API",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "130c5b038b1033b3d5873827c02109b1"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "1eb65f32d990b1c513a70f188b3e7a6a859f6fff"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "925583a256e5be730f9b58b86c76f63ab25f26e1a43ff52544de60418653a229"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "ddca394ce7c0f5c7a4873ca9e40e32359c1ab5f95e9b904c43ec8141ed42a4eeaf5bc82654b4f73cdc9d859ef3275cad7dc76c92029a39c6bf7e41b68aa132e2"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "ed6cd4d75af51b61edd41205d0ffda95bc74e751e91148af619cf33521b5100303121b4f7287f598edc3cc117d357c73"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "58fc18e0b18a56c175cf8ca100d830ead34063a8231bff8241e5644eeb570dd72483d1e7a206a4cd1259102ef56bb043"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "5d56b6cbd0e2dfe2bb99a2d0c208075514d295bc19957a4fb70c3ce97b2fd682"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "32412386ece2b542663b4c30c5311b93cfdfffc5a6895fa15e8b1f380afa6a79670c76d83d29907a0b6e7cccfd8463a60bdd3eaa8773725de8819a352bea108b"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/tools.jackson.core/jackson-databind@3.1.9?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/FasterXML/jackson"
+    },
+    {
+     "type": "distribution-intake",
+     "url": "https://central.sonatype.com/api/v1/publisher"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/FasterXML/jackson-databind/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/FasterXML/jackson-databind"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar",
+   "publisher": "FasterXML",
+   "group": "com.fasterxml.jackson.core",
+   "name": "jackson-annotations",
+   "version": "2.21",
+   "description": "Core annotations used for value types, used by Jackson data binding package.",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "e0d0c3e7300954f73e43c67d933aaea4"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "b1bc1868bf02dc0bd6c7836257a036a331005309"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "d832a99867acc2d5afb2596da760c50e6a6b54c1bbc8e6c4186f267a16e1d55c7a916ef8b034ad6b277c41e3342b91dcdc2e3dcea8bdccfe89e7c147894591be"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "30b15d68f8da6f6c26aa9f6c95d09152b6c1a8092cd976cf600d63d1751509a73865f937e0ad97d8d55bf20f6a749b44"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "5205b51f6ed689cf31b58b98a61ca9e17a439c15d669dcb408ec4d430e77ac9ac57d39d5ca1f9973e8d184f6dd57ec4f"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "d6782d188a72b2bb96e4b595343e783012b3f98c30f7b9950244c21739334509"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "b648f1e9ffe818227d53fbde409e61858ac22d3f78705eaf08065587ed512c9b33b0f5e2222356bfb33fb2973bb5a3184e31d2a7099f8fc8d2fd23eb4612a4bf"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/FasterXML/jackson"
+    },
+    {
+     "type": "distribution-intake",
+     "url": "https://central.sonatype.com/api/v1/publisher"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/FasterXML/jackson-annotations/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/FasterXML/jackson-annotations"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/tools.jackson.core/jackson-core@3.1.9?type=jar",
+   "publisher": "FasterXML",
+   "group": "tools.jackson.core",
+   "name": "jackson-core",
+   "version": "3.1.9",
+   "description": "Core Jackson processing abstractions (aka Streaming API), implementation for JSON",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "9ee509dffcf6dd84e9a73e4eb2eaaa41"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "58b83397c97778a3b80c4c021d8fdcd4aca826d4"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "dc6e0d853415795ada57874748af9bbe48ac20d402f8d327368569fa1732ddb6"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "f37f67d0001c8115806a7170965180f8385be4a4ad0ba6ce204fc866bc40b5e0c29db59114f1418c6509e5bbdb2fbfa9b640b2fa228736ae402d9d40563154cd"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "f4f1b014d345085b1164ea8235dca56e447934cab731e7d3fcae7f1dab719d58f4c42e95c2383336680353428d595b6a"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "f75cb5f943652a7689cccb561fdb80700fb64efb2e4ccd569994f3a5e2422d12e1f68a19f4b9e0d1618c101c91126fd8"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "77ec1981eac8a8648cb2aa1ae7ba897aefd814c8f370a2567bd13838327f7feb"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "aa27d30b664dbafa614e4c46063c77c09a6d09372d281736060ca49fde5e2afb9d4f617439908896dfc32332e3e86b10ca7bc42fc1b7fb83604730f427a13ed8"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/tools.jackson.core/jackson-core@3.1.9?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/FasterXML/jackson-core"
+    },
+    {
+     "type": "distribution-intake",
+     "url": "https://central.sonatype.com/api/v1/publisher"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/FasterXML/jackson-core/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "http://github.com/FasterXML/jackson-core"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.postgresql/postgresql@42.7.15?type=jar",
+   "publisher": "PostgreSQL Global Development Group",
+   "group": "org.postgresql",
+   "name": "postgresql",
+   "version": "42.7.15",
+   "description": "PostgreSQL JDBC Driver Postgresql",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "40301247bcff3e4f0ed3e6002bfbb0aa"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "b914f940d45e3a661e9faab38b0091f432b65c27"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "c8de745e92c29cb14fadfa60cf783ecb64d7a36cb2c3eb4adaa8a69edf2ad35a49bf4ec94d522d55a5fa20dc07a92f58a77dc33c453e8c722631245cbfa6d429"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "125e9e5ff7b48d550be939b51acc88d26d6bc24d36961df7ec2822a6c698277425c703227986b2c4648eea2291523c6f"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "c925428af654bcf80a266c0a00cb10a062b318c1b204684f3ea0a84f17e0b8744509d19067c0f18a0310f8fa78274949"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "f20403813b0559efed41636dbaf91c2f356f01bbac474cc42b3377d53ba19e07"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "d6925ee078200e758298137c9a73695f90bdd9cc8a1c4cfb02e58d4a2d2ef3abffe79940ecd6e99646bf7fc0ab4d2df16be77895ade6fbc61d76e72df7eb72a7"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "BSD-2-Clause",
+      "url": "https://opensource.org/licenses/BSD-2-Clause"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.postgresql/postgresql@42.7.15?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://jdbc.postgresql.org"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/pgjdbc/pgjdbc/issues"
+    },
+    {
+     "type": "mailing-list",
+     "url": "https://www.postgresql.org/list/pgsql-jdbc/"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/pgjdbc/pgjdbc"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.checkerframework/checker-qual@3.55.1?type=jar",
+   "group": "org.checkerframework",
+   "name": "checker-qual",
+   "version": "3.55.1",
+   "description": "checker-qual contains annotations (type qualifiers) that a programmerwrites to specify Java code for type-checking by the Checker Framework.",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "05361199dc29af8334d1405f28b83109"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "3d40699936a66b2d4c1f759f2f1a0446c8cf64fc"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "857658c8bdcbff794949a8d9922f88d63ee3751c203c7cd7d21ea97f9e745288"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "564b78a1a0e76c756b74c60f9441a43cc5232b5d887bf7a701fdf8ff9e646f2900a10a56254534fa69499dff864338037edfb6d05f59ba52351e1013a522f316"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "cd20464a20b4f93e85f5e1917f747696b28803d171fa8d34762b3eac6b4541a0472772c21585fa5f43c1ae188a6dab48"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "1c7d8fe4a8922ef5a739ff7cf52c1a93f3aec79c7024a0e6f827ec865e6c63ee2818ce1d9412d9768bb2f45eb441bc0b"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "9eae4832715938932bbaf8846e4f8d24daf664bc2f368f65a6847644faab7329"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "5be2781a61e995e9cf1b284a9439f32391fc280b41d5b5c34c75539e055be9fd519564caef2f4a96672ad4946fd83ee391126c45d74f30c1ef606e5338dd842e"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "MIT"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.checkerframework/checker-qual@3.55.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://checkerframework.org/"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/typetools/checker-framework.git"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework/spring-core@7.1.1?type=jar",
+   "publisher": "Spring IO",
+   "group": "org.springframework",
+   "name": "spring-core",
+   "version": "7.1.1",
+   "description": "Spring Core",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "8c2f29a1a4367470e6bd3fbfab2b839c"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "6051b9cca59832a431fed1410c726d3c9e407bc0"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "a3509bf54dddca757288445a9866f60eead836685884344bc3be8419a3764b62"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "a34b58a01fde5415489043dfc081e1c42a3ea4fb5813da80c21f5c9244aaa759c3ed21bc2702547247d37aecba84485956789af80cbca4b0f488de994987b943"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "72f73c71aa5feb8adb81f265b51711a70ea35fa1af5a44683d7577ca6a8207a6e1553f83e94fb8e13fec3b06b48512c8"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "d8542b4a7cf18a640e0cab45a89b7980f9704d2b2982925c68acd33ee0ead0fd7cc3ca70e2cb9c28bc1deded4f5f3ac1"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "e33d8d431fca3693112ac199fd84eaff22225050e9161b1c0c1fa895d610e783"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "f5c02d4cdd0533b654a81d701c528c542cf3b7fcdae6708297a6063960b2c29cd9e01b094ec4e1d90a754279dc99d90f401b64172080bd3e0d969f8f648b00f8"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.springframework/spring-core@7.1.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://github.com/spring-projects/spring-framework"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://github.com/spring-projects/spring-framework/issues"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/spring-projects/spring-framework"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/commons-logging/commons-logging@1.4.0?type=jar",
+   "publisher": "The Apache Software Foundation",
+   "group": "commons-logging",
+   "name": "commons-logging",
+   "version": "1.4.0",
+   "description": "Apache Commons Logging is a thin adapter allowing configurable bridging to other, well-known logging systems.",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "954e27d33e55e587a4694d5952a0c5c6"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "e8f6313365dfa0580e49c58837afc8caa9b4ce05"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "5c333d925f81fdd09a80176ff15cd38381eb12e9ec2dac75f113d66006002175b33cdd9a0668100c5c6a49ae81f9f576909b89219a345a0075ed4683a997570a"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "31ed518d623d408894a188878693fd953a3aefebebdddc4a304769bf2862ae70623340cdea387b911a62ef7cb9043a37"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "1c91fab5c64bfa679da2186cdef39a0360c9d18122bf37b4dd932eee4502527e8458b5c849dbcc11e46ef5fb87d1a777"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "2189847ad7dd3d50bd17aab9dab8b31c8e7e25e72ca0d25ad83a4215bbfb5e2d"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "f57be786553cc10966ce4af25ce401125ae76f6ee569812eafd67a6eaff06618ae835d637e5e198bd121463afa4993db61975f4ed0380fe1dcbfe3108b3ada51"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/commons-logging/commons-logging@1.4.0?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://commons.apache.org/proper/commons-logging/"
+    },
+    {
+     "type": "build-system",
+     "url": "https://github.com/apache/commons-logging/actions"
+    },
+    {
+     "type": "distribution-intake",
+     "url": "https://repository.apache.org/service/local/staging/deploy/maven2"
+    },
+    {
+     "type": "issue-tracker",
+     "url": "https://issues.apache.org/jira/browse/LOGGING"
+    },
+    {
+     "type": "mailing-list",
+     "url": "https://mail-archives.apache.org/mod_mbox/commons-user/"
+    },
+    {
+     "type": "vcs",
+     "url": "https://gitbox.apache.org/repos/asf/commons-logging"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+   "group": "org.jspecify",
+   "name": "jspecify",
+   "version": "1.0.1",
+   "description": "An artifact of well-named and well-specified annotations to power static analysis checks",
+   "scope": "required",
+   "hashes": [
+    {
+     "alg": "MD5",
+     "content": "d4fe1ea4d953b66fcb1d6043c22bffcf"
+    },
+    {
+     "alg": "SHA-1",
+     "content": "3d60fd98eb8ade73004f4195c37b6317e02cf3d7"
+    },
+    {
+     "alg": "SHA-256",
+     "content": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66"
+    },
+    {
+     "alg": "SHA-512",
+     "content": "8f5ca6f5c25ee353bfbe3e5e5cd9847b3b3ed1e954a14a52c9aa016c673e02bfbc2e0f9308ad576c2a58720f8bf2139ad9883c7a881050fe96a2f87e2e623711"
+    },
+    {
+     "alg": "SHA-384",
+     "content": "f7c6aea402675ed6d9286e6107d4bf6c2d1f757f9fce4c74807cbd43d426569324cf4c7faed28dc777e90ddb3a63db68"
+    },
+    {
+     "alg": "SHA3-384",
+     "content": "d462ead4749cc7b404b1699aedf472664e9bb38db769f2ec78a6457d2d080602f673af8b3114724dd92ee2262f464c41"
+    },
+    {
+     "alg": "SHA3-256",
+     "content": "f9392a7b674c37a7617d7e5ab4a6197c235c0a036244eaf550291d6756c0f1c9"
+    },
+    {
+     "alg": "SHA3-512",
+     "content": "3154b4940937103d74b77eede7abc7034168dc986284ef00ab4e4d5b537ed6370c6856787ae50711e62906b3011243c9a656b659ddd025c1e6b828c44b980855"
+    }
+   ],
+   "licenses": [
+    {
+     "license": {
+      "id": "Apache-2.0"
+     }
+    }
+   ],
+   "purl": "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+   "externalReferences": [
+    {
+     "type": "website",
+     "url": "https://jspecify.dev/"
+    },
+    {
+     "type": "vcs",
+     "url": "https://github.com/jspecify/jspecify/"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:maven/org.springframework.boot/spring-boot-jarmode-tools@4.2.1",
+   "group": "org.springframework.boot",
+   "name": "spring-boot-jarmode-tools",
+   "version": "4.2.1",
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-jarmode-tools@4.2.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7ebb25da59261abfaa2d5eafe3440f60b45ec74fd1d324fba5bffc5afb08c8a4"
+    }
+   ],
+   "description": "Added by the scan: Spring Boot's build tool puts it into the program."
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:maven/com.meridian.loyalty/modern@2.0.0?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-starter-jdbc@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-starter-flyway@4.2.1?type=jar",
+    "pkg:maven/org.flywaydb/flyway-database-postgresql@12.11.0?type=jar",
+    "pkg:maven/org.postgresql/postgresql@42.7.15?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-webmvc@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-starter@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-starter-jackson@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-starter-tomcat@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-http-converter@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-webmvc@4.2.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-starter@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-starter-logging@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.2.1?type=jar",
+    "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?type=jar",
+    "pkg:maven/org.yaml/snakeyaml@2.7?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-logging@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/ch.qos.logback/logback-classic@1.6.8?type=jar",
+    "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.26.1?type=jar",
+    "pkg:maven/org.slf4j/jul-to-slf4j@2.0.20?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/ch.qos.logback/logback-classic@1.6.8?type=jar",
+   "dependsOn": [
+    "pkg:maven/ch.qos.logback/logback-core@1.6.8?type=jar",
+    "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/ch.qos.logback/logback-core@1.6.8?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.26.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.apache.logging.log4j/log4j-api@2.26.1?type=jar",
+    "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.26.1?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.slf4j/jul-to-slf4j@2.0.20?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-core@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-context@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-core@7.1.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/commons-logging/commons-logging@1.4.0?type=jar",
+    "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/commons-logging/commons-logging@1.4.0?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-context@7.1.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-aop@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-beans@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-core@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-expression@7.1.1?type=jar",
+    "pkg:maven/io.micrometer/micrometer-observation@1.18.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-aop@7.1.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-beans@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-core@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-beans@7.1.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-core@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-expression@7.1.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-core@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/io.micrometer/micrometer-observation@1.18.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar",
+    "pkg:maven/io.micrometer/micrometer-commons@1.18.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/io.micrometer/micrometer-commons@1.18.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.jspecify/jspecify@1.0.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.yaml/snakeyaml@2.7?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-jackson@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-starter@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-jackson@4.2.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-jackson@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+    "pkg:maven/tools.jackson.core/jackson-databind@3.1.9?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/tools.jackson.core/jackson-databind@3.1.9?type=jar",
+   "dependsOn": [
+    "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar",
+    "pkg:maven/tools.jackson.core/jackson-core@3.1.9?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.21?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/tools.jackson.core/jackson-core@3.1.9?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-tomcat@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-starter@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-starter-tomcat-runtime@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-tomcat@4.2.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-tomcat-runtime@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-tomcat@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-web-server@4.2.1?type=jar",
+    "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?type=jar",
+    "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.30?type=jar",
+    "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.30?type=jar",
+    "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.30?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-tomcat@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-web-server@4.2.1?type=jar",
+    "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.30?type=jar",
+    "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-web-server@4.2.1?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.30?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-el@11.0.30?type=jar",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:maven/org.apache.tomcat.embed/tomcat-embed-websocket@11.0.30?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.30?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-http-converter@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+    "pkg:maven/org.springframework/spring-web@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-web@7.1.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-beans@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-core@7.1.1?type=jar",
+    "pkg:maven/io.micrometer/micrometer-observation@1.18.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-webmvc@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-servlet@4.2.1?type=jar",
+    "pkg:maven/org.springframework/spring-web@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-webmvc@7.1.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-http-converter@4.2.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-servlet@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+    "pkg:maven/org.springframework/spring-web@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-webmvc@7.1.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-aop@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-beans@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-context@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-core@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-expression@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-web@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-jdbc@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-starter@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-jdbc@4.2.1?type=jar",
+    "pkg:maven/com.zaxxer/HikariCP@7.1.0?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-jdbc@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-sql@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-transaction@4.2.1?type=jar",
+    "pkg:maven/org.springframework/spring-jdbc@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-sql@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-transaction@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-persistence@4.2.1?type=jar",
+    "pkg:maven/org.springframework/spring-tx@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-persistence@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+    "pkg:maven/org.springframework/spring-tx@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-tx@7.1.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-beans@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-core@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework/spring-jdbc@7.1.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework/spring-beans@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-core@7.1.1?type=jar",
+    "pkg:maven/org.springframework/spring-tx@7.1.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/com.zaxxer/HikariCP@7.1.0?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.slf4j/slf4j-api@2.0.20?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-starter-flyway@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot-starter@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-starter-jdbc@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-flyway@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-jdbc@4.2.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.springframework.boot/spring-boot-flyway@4.2.1?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.springframework.boot/spring-boot@4.2.1?type=jar",
+    "pkg:maven/org.springframework.boot/spring-boot-jdbc@4.2.1?type=jar",
+    "pkg:maven/org.flywaydb/flyway-core@12.11.0?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.flywaydb/flyway-core@12.11.0?type=jar",
+   "dependsOn": [
+    "pkg:maven/tools.jackson.core/jackson-databind@3.1.9?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.flywaydb/flyway-database-postgresql@12.11.0?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.flywaydb/flyway-core@12.11.0?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.postgresql/postgresql@42.7.15?type=jar",
+   "dependsOn": [
+    "pkg:maven/org.checkerframework/checker-qual@3.55.1?type=jar"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.checkerframework/checker-qual@3.55.1?type=jar",
+   "dependsOn": []
+  }
+ ]
+}

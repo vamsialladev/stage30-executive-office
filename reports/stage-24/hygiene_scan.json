@@ -1,0 +1,12 @@
+{
+ "command": "python -m meridian export",
+ "files_scanned": 76,
+ "patterns": [
+  "a credential",
+  "a personal path or address",
+  "a private file name",
+  "an unsupported experience claim",
+  "an unverified figure"
+ ],
+ "problems": []
+}

@@ -1,0 +1,28 @@
+{
+ "scenario": "15",
+ "stage": 25,
+ "name": "training failure",
+ "precondition": "Hiring is frozen and one data seat is being trained for backend work",
+ "changed_input": {
+  "freeze_from": 2,
+  "reskill": 1
+ },
+ "expected": {
+  "with_proficiency": {
+   "OBJ-05": 3,
+   "OBJ-06": 4,
+   "OBJ-07": "after FY2027",
+   "OBJ-08": "after FY2027"
+  },
+  "moved": {
+   "OBJ-05": 3,
+   "OBJ-06": "after FY2027",
+   "OBJ-07": "after FY2027",
+   "OBJ-08": "after FY2027"
+  },
+  "objectives_lost_by_the_failure": [
+   "OBJ-06"
+  ]
+ },
+ "recovery": "Repeat the assessment, or restart the objective when hiring opens"
+}

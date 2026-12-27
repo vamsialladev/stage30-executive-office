@@ -1,0 +1,40 @@
+{
+ "record_type": "review_status",
+ "records": [
+  {
+   "approval_counts": true,
+   "as_of": "2027-01-04T10:44:00Z",
+   "case_id": "CASE-220001",
+   "open_checks": [],
+   "origin": "synthetic",
+   "reviewer": "u-group-risk",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "released",
+   "subject": "payment-assistant",
+   "submitted_by": "u-group-eng",
+   "verdict": "Continue monitoring",
+   "version": "1.1.0",
+   "why": null
+  },
+  {
+   "approval_counts": false,
+   "as_of": "2027-01-04T10:44:00Z",
+   "case_id": "CASE-220002",
+   "open_checks": [
+    "assurance",
+    "approval"
+   ],
+   "origin": "synthetic",
+   "reviewer": "u-group-risk",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "refused",
+   "subject": "payment-assistant",
+   "submitted_by": "u-group-eng",
+   "verdict": "Block release",
+   "version": "1.2.0",
+   "why": "The reviewer refused this version."
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 22
+}

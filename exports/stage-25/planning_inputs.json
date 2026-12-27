@@ -1,0 +1,263 @@
+{
+ "record_type": "planning_inputs",
+ "records": [
+  {
+   "input": "allocation_minor",
+   "name": "Annual allocation",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    300000000,
+    1600000000
+   ],
+   "source": "brief",
+   "status": "unverified",
+   "unit": "cents a year",
+   "value": 1000000000,
+   "value_in_the_adopted_plan": 1000000000,
+   "why": "One year's money, before the 5% reserve"
+  },
+  {
+   "input": "reserve_bp",
+   "name": "Reserve",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    3000
+   ],
+   "source": "brief",
+   "status": "unverified",
+   "unit": "basis points",
+   "value": 500,
+   "value_in_the_adopted_plan": 500,
+   "why": "5% held in reserve"
+  },
+  {
+   "input": "loaded_comp_minor",
+   "name": "Loaded cost of a seat",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    12000000,
+    30000000
+   ],
+   "source": "brief",
+   "status": "unverified",
+   "unit": "cents a seat a year",
+   "value": 19000000,
+   "value_in_the_adopted_plan": 19000000,
+   "why": "Pay, benefits and overhead for one seat"
+  },
+  {
+   "input": "training_minor",
+   "name": "Training",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    1000000
+   ],
+   "source": "brief",
+   "status": "unverified",
+   "unit": "cents a person a year",
+   "value": 400000,
+   "value_in_the_adopted_plan": 400000,
+   "why": "Paid once a year for each person, on arrival"
+  },
+  {
+   "input": "vendor_minor",
+   "name": "Cloud and vendors",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    20000000,
+    400000000
+   ],
+   "source": "brief",
+   "status": "unverified",
+   "unit": "cents a year",
+   "value": 180000000,
+   "value_in_the_adopted_plan": 180000000,
+   "why": "Cloud and vendors"
+  },
+  {
+   "input": "positions_funded",
+   "name": "Funded positions",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    12,
+    40
+   ],
+   "source": "brief",
+   "status": "unverified",
+   "unit": "seats",
+   "value": 39,
+   "value_in_the_adopted_plan": 39,
+   "why": "40 wanted, 39 fit"
+  },
+  {
+   "input": "weeks_x100",
+   "name": "Working weeks per seat",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    500,
+    1300
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "hundredths of an engineer-week a seat a quarter",
+   "value": 1000,
+   "value_in_the_adopted_plan": 1000,
+   "why": "13 weeks, less 1.5 for leave and 1.5 for training and meetings. Chosen because it is easy to check by hand"
+  },
+  {
+   "input": "first_quarter_x100",
+   "name": "Weeks from a new hire, first quarter",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    1300
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "hundredths of an engineer-week a new hire",
+   "value": 500,
+   "value_in_the_adopted_plan": 500,
+   "why": "A new hire gives half in the first quarter"
+  },
+  {
+   "input": "effort_pct",
+   "name": "Effort of the objectives",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    50,
+    200
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "percent of the planned effort",
+   "value": 100,
+   "value_in_the_adopted_plan": 100,
+   "why": "Lets every objective grow or shrink together"
+  },
+  {
+   "input": "wave_delay",
+   "name": "Hiring delay",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    2
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "quarters",
+   "value": 0,
+   "value_in_the_adopted_plan": 0,
+   "why": "Moves every hiring wave and every replacement"
+  },
+  {
+   "input": "single_wave",
+   "name": "All hires at once",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    1
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "0 or 1",
+   "value": 0,
+   "value_in_the_adopted_plan": 0,
+   "why": "1 puts every hire on 1 April"
+  },
+  {
+   "input": "freeze_from",
+   "name": "Hiring freeze starts",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    4
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "quarter, 0 for none",
+   "value": 0,
+   "value_in_the_adopted_plan": 0,
+   "why": "No seat starts in or after this quarter, and nobody who leaves is replaced"
+  },
+  {
+   "input": "two_departures",
+   "name": "Two senior seats leave",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    1
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "0 or 1",
+   "value": 0,
+   "value_in_the_adopted_plan": 0,
+   "why": "1 means POS-01 and POS-09 leave on 31 March"
+  },
+  {
+   "input": "reskill",
+   "name": "Retrain one data seat",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    2
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "0 none, 1 training completed, 2 proficiency shown",
+   "value": 0,
+   "value_in_the_adopted_plan": 0,
+   "why": "POS-08 trains for backend work in Q3. Only 2 adds capacity"
+  },
+  {
+   "input": "wave_shift",
+   "name": "Migration waves planned later",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    1
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "quarters",
+   "value": 0,
+   "value_in_the_adopted_plan": 0,
+   "why": "Plans both migration waves later"
+  },
+  {
+   "input": "standby_pct",
+   "name": "Safety margin for critical tests",
+   "note": "assumption",
+   "origin": "synthetic",
+   "range": [
+    0,
+    100
+   ],
+   "source": "chosen for this stage",
+   "status": "unverified",
+   "unit": "percent",
+   "value": 20,
+   "value_in_the_adopted_plan": 20,
+   "why": "Outside help must be agreed in advance if a critical test would run short at this much extra effort"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 25
+}

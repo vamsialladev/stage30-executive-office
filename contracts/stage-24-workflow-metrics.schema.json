@@ -1,0 +1,95 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 24 export: workflow_metrics",
+ "description": "Producer: Stage 24. Every rate keeps its numerator and denominator. See docs/API_CONTRACT.md for consumers.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 24
+  },
+  "record_type": {
+   "const": "workflow_metrics"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "tenant",
+     "origin",
+     "status",
+     "agent_id",
+     "metric",
+     "numerator",
+     "denominator",
+     "unit",
+     "evidence_id"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "enum": [
+       "t-hosp",
+       "t-fins",
+       "t-etec",
+       "t-como"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "projected",
+       "target"
+      ]
+     },
+     "agent_id": {
+      "type": "string",
+      "pattern": "^AGT-[0-9]{6}$"
+     },
+     "metric": {
+      "type": "string",
+      "minLength": 1
+     },
+     "numerator": {
+      "type": "integer"
+     },
+     "denominator": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1
+     },
+     "evidence_id": {
+      "type": "string",
+      "pattern": "^EV-24[0-9]{4}$"
+     }
+    },
+    "additionalProperties": false
+   },
+   "minItems": 1
+  }
+ }
+}

@@ -1,0 +1,543 @@
+{
+ "record_type": "board_pack",
+ "records": [
+  {
+   "dataset_id": "DS-4abb1217cf57",
+   "decided_by": null,
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "dissent": "The CFO (simulated) says that the cut makes this year look better and the next five worse. That is true: the cut alone lifts this year's outlook by $8,349,000 and takes $10,352,062 off the five-year value. The price rise takes $170,100 and $644,813 more. For one year alone, stopping all AI spending would look best, with $114,000,000 against $91,736,700. It would also give up $22,316,279 over five years and leave 2 mandatory controls without money.",
+   "gaps": 20,
+   "headlines": [
+    {
+     "id": "H-01",
+     "label": "synthetic · unverified (assumption)",
+     "of": null,
+     "state": "integrated",
+     "title": "Revenue from outside the group",
+     "unit": "money",
+     "value": 100000000000
+    },
+    {
+     "id": "H-02",
+     "label": "synthetic · unverified (assumption)",
+     "of": null,
+     "state": "integrated",
+     "title": "Result of the four divisions, before the AI work",
+     "unit": "money",
+     "value": 11400000000
+    },
+    {
+     "id": "H-03",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Money for change, after the cut",
+     "unit": "money",
+     "value": 3495000000
+    },
+    {
+     "id": "H-04",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "What the funded proposals bring a year",
+     "unit": "money",
+     "value": 1527680000
+    },
+    {
+     "id": "H-05",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Value of the funded proposals over five years",
+     "unit": "money",
+     "value": 2231627850
+    },
+    {
+     "id": "H-06",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Price rise of the outside AI model, a year",
+     "unit": "money",
+     "value": -17010000
+    },
+    {
+     "id": "H-07",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Hotel pilot, first year",
+     "unit": "money",
+     "value": -242000000
+    },
+    {
+     "id": "H-08",
+     "label": "synthetic · unverified (assumption)",
+     "of": null,
+     "state": "integrated",
+     "title": "Outlook for the year, after both shocks",
+     "unit": "money",
+     "value": 9173670000
+    },
+    {
+     "id": "H-09",
+     "label": "synthetic · measured",
+     "of": null,
+     "state": "integrated",
+     "title": "Cost avoided, with an invoice",
+     "unit": "money",
+     "value": 115000000
+    },
+    {
+     "id": "H-10",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Seats in the plan at the end of the year",
+     "unit": "count",
+     "value": 39
+    },
+    {
+     "id": "H-11",
+     "label": "synthetic · measured",
+     "of": 27,
+     "state": "integrated",
+     "title": "Refunds paid twice",
+     "unit": "of",
+     "value": 0
+    },
+    {
+     "id": "H-12",
+     "label": "synthetic · unverified (assumption)",
+     "of": 2,
+     "state": "integrated",
+     "title": "Versions that the review refused",
+     "unit": "of",
+     "value": 1
+    },
+    {
+     "id": "H-13",
+     "label": "synthetic · measured",
+     "of": 170,
+     "state": "integrated",
+     "title": "Loyalty records where old and new service differ",
+     "unit": "of",
+     "value": 0
+    },
+    {
+     "id": "H-14",
+     "label": "synthetic · measured",
+     "of": 4,
+     "state": "integrated",
+     "title": "Daily problems worked from start to end",
+     "unit": "of",
+     "value": 4
+    },
+    {
+     "id": "H-15",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Ledgerline, one month after all its costs",
+     "unit": "money",
+     "value": -1892000
+    },
+    {
+     "id": "H-16",
+     "label": "synthetic · measured",
+     "of": 11,
+     "state": "integrated",
+     "title": "Forbidden steps that were refused",
+     "unit": "of",
+     "value": 11
+    }
+   ],
+   "integrated": true,
+   "items": [
+    {
+     "action": "fund",
+     "amount_minor": 3495000000,
+     "can_decide": true,
+     "decision_id": "DEC-210002",
+     "owner": "Transformation director (simulated)",
+     "stages": [
+      21,
+      27
+     ],
+     "until": null,
+     "what": "30 proposals inside $35,000,000",
+     "why_not": null
+    },
+    {
+     "action": "fund",
+     "amount_minor": null,
+     "can_decide": false,
+     "decision_id": "DEC-250001",
+     "owner": "Director of AI Engineering (simulated)",
+     "stages": [
+      25
+     ],
+     "until": null,
+     "what": "39 seats in Enterprise Technology, from its running budget",
+     "why_not": "The CFO (simulated) has not decided DEC-250001 yet"
+    },
+    {
+     "action": "pause",
+     "amount_minor": 925000000,
+     "can_decide": true,
+     "decision_id": "DEC-210002",
+     "owner": "Transformation director (simulated)",
+     "stages": [
+      21
+     ],
+     "until": "Money is there in year two",
+     "what": "5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39",
+     "why_not": null
+    },
+    {
+     "action": "pause",
+     "amount_minor": 320000000,
+     "can_decide": true,
+     "decision_id": "DEC-210002",
+     "owner": "Commerce lead (simulated)",
+     "stages": [
+      21
+     ],
+     "until": "P-07 is funded",
+     "what": "P-06 Group forecasting and stock allocation, until P-07 is funded",
+     "why_not": null
+    },
+    {
+     "action": "pause",
+     "amount_minor": null,
+     "can_decide": true,
+     "decision_id": "DEC-210001",
+     "owner": "Hospitality operations lead (simulated)",
+     "stages": [
+      21
+     ],
+     "until": "Finance has seen documents for half of the forecast",
+     "what": "The hotel assistant stays in its pilot",
+     "why_not": null
+    },
+    {
+     "action": "pause",
+     "amount_minor": null,
+     "can_decide": true,
+     "decision_id": "DEC-290001",
+     "owner": "Group engineering lead (simulated)",
+     "stages": [
+      29
+     ],
+     "until": "It passes a new sealed test set",
+     "what": "Version 1.2.0 of the payment assistant",
+     "why_not": null
+    },
+    {
+     "action": "retire",
+     "amount_minor": 260000000,
+     "can_decide": true,
+     "decision_id": "DEC-210003",
+     "owner": "Hospitality lead (simulated)",
+     "stages": [
+      21
+     ],
+     "until": null,
+     "what": "P-08 Legacy call-centre bot upgrade",
+     "why_not": null
+    },
+    {
+     "action": "pause",
+     "amount_minor": null,
+     "can_decide": false,
+     "decision_id": "DEC-260003",
+     "owner": "Head of Platform (simulated)",
+     "stages": [
+      26
+     ],
+     "until": "All conditions of Stage 26 are met",
+     "what": "The retirement of the old loyalty service. Stage 26 says: Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan",
+     "why_not": "The Chief Technology Officer (simulated) has not decided DEC-260003 yet"
+    }
+   ],
+   "origin": "synthetic",
+   "owner": "Chief AI Officer (simulated)",
+   "recommendation": "Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.",
+   "review_date": "2027-04-07",
+   "scenario_id": "SCN-FY27-V6878FBED",
+   "state": "replaced",
+   "version": 1
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "decided_by": "u-group-board",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "dissent": "The CFO (simulated) says that the cut makes this year look better and the next five worse. That is true: the cut alone lifts this year's outlook by $8,349,000 and takes $10,352,062 off the five-year value. The price rise takes $170,100 and $644,813 more. For one year alone, stopping all AI spending would look best, with $114,000,000 against $91,736,700. It would also give up $22,316,279 over five years and leave 2 mandatory controls without money.",
+   "gaps": 21,
+   "headlines": [
+    {
+     "id": "H-01",
+     "label": "synthetic · unverified (assumption)",
+     "of": null,
+     "state": "integrated",
+     "title": "Revenue from outside the group",
+     "unit": "money",
+     "value": 100000000000
+    },
+    {
+     "id": "H-02",
+     "label": "synthetic · unverified (assumption)",
+     "of": null,
+     "state": "integrated",
+     "title": "Result of the four divisions, before the AI work",
+     "unit": "money",
+     "value": 11400000000
+    },
+    {
+     "id": "H-03",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Money for change, after the cut",
+     "unit": "money",
+     "value": 3495000000
+    },
+    {
+     "id": "H-04",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "What the funded proposals bring a year",
+     "unit": "money",
+     "value": 1527680000
+    },
+    {
+     "id": "H-05",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Value of the funded proposals over five years",
+     "unit": "money",
+     "value": 2231627850
+    },
+    {
+     "id": "H-06",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Price rise of the outside AI model, a year",
+     "unit": "money",
+     "value": -17010000
+    },
+    {
+     "id": "H-07",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Hotel pilot, first year",
+     "unit": "money",
+     "value": -242000000
+    },
+    {
+     "id": "H-08",
+     "label": "synthetic · unverified (assumption)",
+     "of": null,
+     "state": "integrated",
+     "title": "Outlook for the year, after both shocks",
+     "unit": "money",
+     "value": 9173670000
+    },
+    {
+     "id": "H-09",
+     "label": "synthetic · measured",
+     "of": null,
+     "state": "integrated",
+     "title": "Cost avoided, with an invoice",
+     "unit": "money",
+     "value": 73000000
+    },
+    {
+     "id": "H-10",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Seats in the plan at the end of the year",
+     "unit": "count",
+     "value": 39
+    },
+    {
+     "id": "H-11",
+     "label": "synthetic · measured",
+     "of": 27,
+     "state": "integrated",
+     "title": "Refunds paid twice",
+     "unit": "of",
+     "value": 0
+    },
+    {
+     "id": "H-12",
+     "label": "synthetic · unverified (assumption)",
+     "of": 2,
+     "state": "integrated",
+     "title": "Versions that the review refused",
+     "unit": "of",
+     "value": 1
+    },
+    {
+     "id": "H-13",
+     "label": "synthetic · measured",
+     "of": 170,
+     "state": "integrated",
+     "title": "Loyalty records where old and new service differ",
+     "unit": "of",
+     "value": 0
+    },
+    {
+     "id": "H-14",
+     "label": "synthetic · measured",
+     "of": 4,
+     "state": "integrated",
+     "title": "Daily problems worked from start to end",
+     "unit": "of",
+     "value": 4
+    },
+    {
+     "id": "H-15",
+     "label": "synthetic · projected",
+     "of": null,
+     "state": "integrated",
+     "title": "Ledgerline, one month after all its costs",
+     "unit": "money",
+     "value": -1892000
+    },
+    {
+     "id": "H-16",
+     "label": "synthetic · measured",
+     "of": 11,
+     "state": "integrated",
+     "title": "Forbidden steps that were refused",
+     "unit": "of",
+     "value": 11
+    }
+   ],
+   "integrated": true,
+   "items": [
+    {
+     "action": "fund",
+     "amount_minor": 3495000000,
+     "can_decide": true,
+     "decision_id": "DEC-210002",
+     "owner": "Transformation director (simulated)",
+     "stages": [
+      21,
+      27
+     ],
+     "until": null,
+     "what": "30 proposals inside $35,000,000",
+     "why_not": null
+    },
+    {
+     "action": "fund",
+     "amount_minor": null,
+     "can_decide": false,
+     "decision_id": "DEC-250001",
+     "owner": "Director of AI Engineering (simulated)",
+     "stages": [
+      25
+     ],
+     "until": null,
+     "what": "39 seats in Enterprise Technology, from its running budget",
+     "why_not": "The CFO (simulated) has not decided DEC-250001 yet"
+    },
+    {
+     "action": "pause",
+     "amount_minor": 925000000,
+     "can_decide": true,
+     "decision_id": "DEC-210002",
+     "owner": "Transformation director (simulated)",
+     "stages": [
+      21
+     ],
+     "until": "Money is there in year two",
+     "what": "5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39",
+     "why_not": null
+    },
+    {
+     "action": "pause",
+     "amount_minor": 320000000,
+     "can_decide": true,
+     "decision_id": "DEC-210002",
+     "owner": "Commerce lead (simulated)",
+     "stages": [
+      21
+     ],
+     "until": "P-07 is funded",
+     "what": "P-06 Group forecasting and stock allocation, until P-07 is funded",
+     "why_not": null
+    },
+    {
+     "action": "pause",
+     "amount_minor": null,
+     "can_decide": true,
+     "decision_id": "DEC-210001",
+     "owner": "Hospitality operations lead (simulated)",
+     "stages": [
+      21
+     ],
+     "until": "Finance has seen documents for half of the forecast",
+     "what": "The hotel assistant stays in its pilot",
+     "why_not": null
+    },
+    {
+     "action": "pause",
+     "amount_minor": null,
+     "can_decide": true,
+     "decision_id": "DEC-290001",
+     "owner": "Group engineering lead (simulated)",
+     "stages": [
+      29
+     ],
+     "until": "It passes a new sealed test set",
+     "what": "Version 1.2.0 of the payment assistant",
+     "why_not": null
+    },
+    {
+     "action": "retire",
+     "amount_minor": 260000000,
+     "can_decide": true,
+     "decision_id": "DEC-210003",
+     "owner": "Hospitality lead (simulated)",
+     "stages": [
+      21
+     ],
+     "until": null,
+     "what": "P-08 Legacy call-centre bot upgrade",
+     "why_not": null
+    },
+    {
+     "action": "pause",
+     "amount_minor": null,
+     "can_decide": false,
+     "decision_id": "DEC-260003",
+     "owner": "Head of Platform (simulated)",
+     "stages": [
+      26
+     ],
+     "until": "All conditions of Stage 26 are met",
+     "what": "The retirement of the old loyalty service. Stage 26 says: Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan",
+     "why_not": "The Chief Technology Officer (simulated) has not decided DEC-260003 yet"
+    }
+   ],
+   "origin": "synthetic",
+   "owner": "Chief AI Officer (simulated)",
+   "recommendation": "Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.",
+   "review_date": "2027-04-07",
+   "scenario_id": "SCN-FY27-V6878FBED",
+   "state": "approved",
+   "version": 2
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 30
+}

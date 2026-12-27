@@ -1,0 +1,19 @@
+{
+ "scenario": "24",
+ "stage": 28,
+ "name": "a simpler rule wins",
+ "precondition": "The posting steps and two classifiers get the same held-out loyalty cases.",
+ "changed_input": {
+  "classifier_offered": true
+ },
+ "expected": {
+  "same_held_out_cases": true,
+  "winner": "posting steps",
+  "credits_without_a_request": 0,
+  "credit_nobody_asked_for": "InvalidState",
+  "says_so_when_it_loses": true
+ },
+ "customer_impact": "A member gets a reason that names the step that failed.",
+ "recovery": "The classifier is not used. If the steps ever lose, the summary says that no simple rule won.",
+ "note": "The winner was filled in after the first comparison. The rule that picks it was frozen before."
+}

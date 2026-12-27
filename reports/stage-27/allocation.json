@@ -1,0 +1,102 @@
+{
+ "approved_plan": {
+  "option": "D",
+  "rows": [
+   {
+    "lines": {
+     "api_calls": 9450000,
+     "egress": 225000,
+     "idle": 0,
+     "infrastructure": 2000000,
+     "review": 5000000,
+     "support": 2250000
+    },
+    "name": "Payment dispute assistant",
+    "product": "P-03",
+    "share_bp": 4167,
+    "tasks": 500000,
+    "tenant": "t-fins",
+    "total_minor": 18925000
+   },
+   {
+    "lines": {
+     "api_calls": 7560000,
+     "egress": 180000,
+     "idle": 0,
+     "infrastructure": 1600000,
+     "review": 4000000,
+     "support": 1800000
+    },
+    "name": "Invoice checking",
+    "product": "P-04",
+    "share_bp": 3333,
+    "tasks": 400000,
+    "tenant": "t-etec",
+    "total_minor": 15140000
+   },
+   {
+    "lines": {
+     "api_calls": 5670000,
+     "egress": 135000,
+     "idle": 0,
+     "infrastructure": 1200000,
+     "review": 3000000,
+     "support": 1350000
+    },
+    "name": "Guest request drafts",
+    "product": "P-05",
+    "share_bp": 2500,
+    "tasks": 300000,
+    "tenant": "t-hosp",
+    "total_minor": 11355000
+   }
+  ],
+  "scenario_id": "SCN-FY27-GROUP",
+  "share_bp_total": 10000,
+  "unallocated_minor": 0,
+  "why_unallocated": null
+ },
+ "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+ "inputs": "synthetic · unverified (assumption)",
+ "label": "synthetic · projected",
+ "price_change": {
+  "rows": [
+   {
+    "lines": {
+     "api_calls": 7087500
+    },
+    "name": "Payment dispute assistant",
+    "product": "P-03",
+    "share_bp": 4167,
+    "tasks": 500000,
+    "tenant": "t-fins",
+    "total_minor": 7087500
+   },
+   {
+    "lines": {
+     "api_calls": 5670000
+    },
+    "name": "Invoice checking",
+    "product": "P-04",
+    "share_bp": 3333,
+    "tasks": 400000,
+    "tenant": "t-etec",
+    "total_minor": 5670000
+   },
+   {
+    "lines": {
+     "api_calls": 4252500
+    },
+    "name": "Guest request drafts",
+    "product": "P-05",
+    "share_bp": 2500,
+    "tasks": 300000,
+    "tenant": "t-hosp",
+    "total_minor": 4252500
+   }
+  ],
+  "share_bp_total": 10000,
+  "unallocated_minor": 0,
+  "why_unallocated": null
+ }
+}

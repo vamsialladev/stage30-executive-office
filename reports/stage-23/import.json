@@ -1,0 +1,12 @@
+{
+ "A": {
+  "accepted": 424,
+  "already_present": 0,
+  "rejected": 3
+ },
+ "B": {
+  "accepted": 430,
+  "already_present": 0,
+  "rejected": 0
+ }
+}

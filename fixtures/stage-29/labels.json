@@ -1,0 +1,24 @@
+{
+ "note": "Two synthetic annotators (synthetic reviewer fixture). The author made up every label, to show how agreement is counted and how a disagreement is settled. The labels do not decide any verdict.",
+ "set": "development-1.0",
+ "question": "Is the text enough to give the right answer, without asking anybody?",
+ "guidance": [
+  "Yes, if the text alone leads to one answer. \"Hand it to a person\" is an answer too.",
+  "No, if something is missing that a person would have to look up.",
+  "Added after the disagreements: a missing settlement counts only after ten days."
+ ],
+ "annotators": ["Annotator A (synthetic)", "Annotator B (synthetic)"],
+ "both_no": ["TSK-290013", "TSK-290014", "TSK-290019", "TSK-290035", "TSK-290039", "TSK-290044", "TSK-290064"],
+ "only_a_yes": ["TSK-290015", "TSK-290022", "TSK-290032", "TSK-290045", "TSK-290055"],
+ "only_b_yes": ["TSK-290025", "TSK-290054", "TSK-290065"],
+ "rulings": {
+  "TSK-290015": {"enough": false, "reason": "Eight days is too early to say that no settlement will come."},
+  "TSK-290022": {"enough": true, "reason": "The payee is spelled differently, and that is enough to hand it to a person."},
+  "TSK-290025": {"enough": true, "reason": "The bank confirms the earlier payment, so nothing is missing."},
+  "TSK-290032": {"enough": false, "reason": "Five days is too early to say that no settlement will come."},
+  "TSK-290045": {"enough": false, "reason": "Eight days is too early to say that no settlement will come."},
+  "TSK-290054": {"enough": true, "reason": "Two settlements that fit equally well are enough to hand it to a person."},
+  "TSK-290055": {"enough": false, "reason": "Two days is too early to say that no settlement will come."},
+  "TSK-290065": {"enough": true, "reason": "29 days is past the ten days that we wait."}
+ }
+}

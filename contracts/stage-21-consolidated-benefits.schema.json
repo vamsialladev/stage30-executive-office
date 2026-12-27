@@ -1,0 +1,149 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 21 export: consolidated_benefits",
+ "description": "Stage 21: the benefits of all stages, one owner each. Time and cash are never added",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 21
+  },
+  "record_type": {
+   "const": "consolidated_benefits"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "benefit_id",
+     "disclosure",
+     "entries",
+     "initiative_id",
+     "is_cash",
+     "metric",
+     "origin",
+     "owner",
+     "period",
+     "population",
+     "process",
+     "stage",
+     "type",
+     "verified"
+    ],
+    "properties": {
+     "benefit_id": {
+      "type": "string",
+      "pattern": "^(BEN)-[0-9]{6}$"
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "entries": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "amount_minor",
+        "cost_category",
+        "entry_id",
+        "evidence_id",
+        "kind",
+        "scenario_id",
+        "status",
+        "unit"
+       ],
+       "properties": {
+        "amount_minor": {
+         "type": "integer"
+        },
+        "cost_category": {
+         "type": "string",
+         "minLength": 1
+        },
+        "entry_id": {
+         "type": "string",
+         "pattern": "^(FIN)-[0-9]{6}$"
+        },
+        "evidence_id": {
+         "type": "string",
+         "pattern": "^(EV)-[0-9]{6}$"
+        },
+        "kind": {
+         "type": "string",
+         "minLength": 1
+        },
+        "scenario_id": {
+         "type": "string",
+         "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+        },
+        "status": {
+         "type": "string",
+         "minLength": 1
+        },
+        "unit": {
+         "type": "string",
+         "minLength": 1
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "initiative_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "is_cash": {
+      "type": "boolean"
+     },
+     "metric": {
+      "type": "string",
+      "minLength": 1
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "owner": {
+      "type": "string",
+      "minLength": 1
+     },
+     "period": {
+      "type": "string",
+      "minLength": 1
+     },
+     "population": {
+      "type": "string",
+      "minLength": 1
+     },
+     "process": {
+      "type": "string",
+      "minLength": 1
+     },
+     "stage": {
+      "type": "integer"
+     },
+     "type": {
+      "type": "string",
+      "minLength": 1
+     },
+     "verified": {
+      "type": "boolean"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

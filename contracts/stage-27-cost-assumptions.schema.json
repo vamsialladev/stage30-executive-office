@@ -1,0 +1,97 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 27 export: cost_assumptions",
+ "description": "Producer: Stage 27.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 27
+  },
+  "record_type": {
+   "const": "cost_assumptions"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "currency",
+     "disclosure",
+     "division",
+     "entry_ids",
+     "inputs",
+     "label",
+     "line",
+     "origin",
+     "scenario_id",
+     "serving_calls_minor",
+     "serving_part",
+     "vendor_minor"
+    ],
+    "properties": {
+     "currency": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "division": {
+      "type": "string",
+      "minLength": 1
+     },
+     "entry_ids": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^(FIN)-[0-9]{6}$"
+      }
+     },
+     "inputs": {
+      "type": "string",
+      "minLength": 1
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1
+     },
+     "line": {
+      "type": "string",
+      "minLength": 1
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "serving_calls_minor": {
+      "type": "integer"
+     },
+     "serving_part": {
+      "type": "string",
+      "minLength": 1
+     },
+     "vendor_minor": {
+      "type": "integer"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

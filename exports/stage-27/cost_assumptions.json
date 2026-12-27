@@ -1,0 +1,40 @@
+{
+ "record_type": "cost_assumptions",
+ "records": [
+  {
+   "currency": "USD",
+   "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+   "division": "Enterprise Technology",
+   "entry_ids": [
+    "FIN-270001"
+   ],
+   "inputs": "synthetic · unverified (assumption)",
+   "label": "synthetic · projected",
+   "line": "cloud and vendors",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-GROUP",
+   "serving_calls_minor": 22680000,
+   "serving_part": "calls to the outside model, option D",
+   "vendor_minor": 180000000
+  },
+  {
+   "currency": "USD",
+   "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+   "division": "Enterprise Technology",
+   "entry_ids": [
+    "FIN-270001",
+    "FIN-270006"
+   ],
+   "inputs": "synthetic · unverified (assumption)",
+   "label": "synthetic · projected",
+   "line": "cloud and vendors, if prices rise 75%",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-VCB97C9A5",
+   "serving_calls_minor": 39690000,
+   "serving_part": "calls to the outside model, option D",
+   "vendor_minor": 197010000
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 27
+}

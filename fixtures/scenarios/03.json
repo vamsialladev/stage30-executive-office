@@ -1,0 +1,20 @@
+{
+ "scenario": "03",
+ "stage": 21,
+ "name": "people do not use it",
+ "precondition": "The pilot plans with 60% of 10,000 people.",
+ "changed_input": {
+  "adoption_bp": 3000
+ },
+ "expected": {
+  "hours": 220000,
+  "modelled_cash_minor": 154000000,
+  "roi_bp": -7200,
+  "benefit_owner": "Hospitality finance partner (simulated)",
+  "ask_first": "Housekeeping",
+  "why": "Few shared devices on each floor",
+  "expansion": "stop"
+ },
+ "customer_impact": "None at once. Staff go on as before.",
+ "recovery": "Stop the expansion. Ask the department with the lowest use what is in the way, fix that, and measure again."
+}

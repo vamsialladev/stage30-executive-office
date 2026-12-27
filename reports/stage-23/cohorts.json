@@ -1,0 +1,414 @@
+{
+ "basis": "Synthetic usage data. No customer interviews were held, and segment differences are not causal.",
+ "label": "synthetic · measured",
+ "largest_loss_segment": "selfserve",
+ "lost_by_week4": 400,
+ "registration_growth_x": 2.06,
+ "registrations": 607,
+ "registrations_per_week": [
+  33,
+  36,
+  40,
+  42,
+  46,
+  49,
+  52,
+  56,
+  58,
+  62,
+  65,
+  68
+ ],
+ "segments": {
+  "enterprise": {
+   "activation": {
+    "denominator": 12,
+    "interval": [
+     0.7575,
+     1.0
+    ],
+    "numerator": 12,
+    "rate": 1.0
+   },
+   "curve": [
+    {
+     "cohorts_observed": 12,
+     "denominator": 12,
+     "interval": [
+      0.7575,
+      1.0
+     ],
+     "numerator": 12,
+     "rate": 1.0,
+     "week": 0
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 12,
+     "interval": [
+      0.7575,
+      1.0
+     ],
+     "numerator": 12,
+     "rate": 1.0,
+     "week": 1
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 12,
+     "interval": [
+      0.7575,
+      1.0
+     ],
+     "numerator": 12,
+     "rate": 1.0,
+     "week": 2
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 12,
+     "interval": [
+      0.7575,
+      1.0
+     ],
+     "numerator": 12,
+     "rate": 1.0,
+     "week": 3
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 12,
+     "interval": [
+      0.7575,
+      1.0
+     ],
+     "numerator": 12,
+     "rate": 1.0,
+     "week": 4
+    },
+    {
+     "cohorts_observed": 11,
+     "denominator": 11,
+     "interval": [
+      0.7412,
+      1.0
+     ],
+     "numerator": 11,
+     "rate": 1.0,
+     "week": 5
+    },
+    {
+     "cohorts_observed": 10,
+     "denominator": 10,
+     "interval": [
+      0.7225,
+      1.0
+     ],
+     "numerator": 10,
+     "rate": 1.0,
+     "week": 6
+    },
+    {
+     "cohorts_observed": 9,
+     "denominator": 9,
+     "interval": [
+      0.7009,
+      1.0
+     ],
+     "numerator": 9,
+     "rate": 1.0,
+     "week": 7
+    },
+    {
+     "cohorts_observed": 8,
+     "denominator": 8,
+     "interval": [
+      0.6756,
+      1.0
+     ],
+     "numerator": 8,
+     "rate": 1.0,
+     "week": 8
+    }
+   ],
+   "feed": "connected by our onboarding team",
+   "lost_by_week4": 0,
+   "lost_not_activated": 0,
+   "name": "Enterprise, onboarded",
+   "registrations": 12,
+   "share_of_loss": 0.0,
+   "week4": {
+    "denominator": 12,
+    "interval": [
+     0.7575,
+     1.0
+    ],
+    "numerator": 12,
+    "rate": 1.0
+   }
+  },
+  "midmarket": {
+   "activation": {
+    "denominator": 74,
+    "interval": [
+     0.6625,
+     0.8513
+    ],
+    "numerator": 57,
+    "rate": 0.7703
+   },
+   "curve": [
+    {
+     "cohorts_observed": 12,
+     "denominator": 74,
+     "interval": [
+      0.9507,
+      1.0
+     ],
+     "numerator": 74,
+     "rate": 1.0,
+     "week": 0
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 74,
+     "interval": [
+      0.8174,
+      0.9534
+     ],
+     "numerator": 67,
+     "rate": 0.9054,
+     "week": 1
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 74,
+     "interval": [
+      0.7531,
+      0.9149
+     ],
+     "numerator": 63,
+     "rate": 0.8514,
+     "week": 2
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 74,
+     "interval": [
+      0.6625,
+      0.8513
+     ],
+     "numerator": 57,
+     "rate": 0.7703,
+     "week": 3
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 74,
+     "interval": [
+      0.6191,
+      0.8177
+     ],
+     "numerator": 54,
+     "rate": 0.7297,
+     "week": 4
+    },
+    {
+     "cohorts_observed": 11,
+     "denominator": 66,
+     "interval": [
+      0.5778,
+      0.7945
+     ],
+     "numerator": 46,
+     "rate": 0.697,
+     "week": 5
+    },
+    {
+     "cohorts_observed": 10,
+     "denominator": 58,
+     "interval": [
+      0.562,
+      0.7938
+     ],
+     "numerator": 40,
+     "rate": 0.6897,
+     "week": 6
+    },
+    {
+     "cohorts_observed": 9,
+     "denominator": 50,
+     "interval": [
+      0.5215,
+      0.7756
+     ],
+     "numerator": 33,
+     "rate": 0.66,
+     "week": 7
+    },
+    {
+     "cohorts_observed": 8,
+     "denominator": 43,
+     "interval": [
+      0.4333,
+      0.7162
+     ],
+     "numerator": 25,
+     "rate": 0.5814,
+     "week": 8
+    }
+   ],
+   "feed": "bank feed connected",
+   "lost_by_week4": 20,
+   "lost_not_activated": 13,
+   "name": "Mid-market, bank feed",
+   "registrations": 74,
+   "share_of_loss": 0.05,
+   "week4": {
+    "denominator": 74,
+    "interval": [
+     0.6191,
+     0.8177
+    ],
+    "numerator": 54,
+    "rate": 0.7297
+   }
+  },
+  "selfserve": {
+   "activation": {
+    "denominator": 521,
+    "interval": [
+     0.3506,
+     0.4341
+    ],
+    "numerator": 204,
+    "rate": 0.3916
+   },
+   "curve": [
+    {
+     "cohorts_observed": 12,
+     "denominator": 521,
+     "interval": [
+      0.9927,
+      1.0
+     ],
+     "numerator": 521,
+     "rate": 1.0,
+     "week": 0
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 521,
+     "interval": [
+      0.6205,
+      0.7015
+     ],
+     "numerator": 345,
+     "rate": 0.6622,
+     "week": 1
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 521,
+     "interval": [
+      0.4468,
+      0.5323
+     ],
+     "numerator": 255,
+     "rate": 0.4894,
+     "week": 2
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 521,
+     "interval": [
+      0.3338,
+      0.4166
+     ],
+     "numerator": 195,
+     "rate": 0.3743,
+     "week": 3
+    },
+    {
+     "cohorts_observed": 12,
+     "denominator": 521,
+     "interval": [
+      0.2343,
+      0.3104
+     ],
+     "numerator": 141,
+     "rate": 0.2706,
+     "week": 4
+    },
+    {
+     "cohorts_observed": 11,
+     "denominator": 462,
+     "interval": [
+      0.1934,
+      0.2699
+     ],
+     "numerator": 106,
+     "rate": 0.2294,
+     "week": 5
+    },
+    {
+     "cohorts_observed": 10,
+     "denominator": 406,
+     "interval": [
+      0.1343,
+      0.2069
+     ],
+     "numerator": 68,
+     "rate": 0.1675,
+     "week": 6
+    },
+    {
+     "cohorts_observed": 9,
+     "denominator": 353,
+     "interval": [
+      0.1041,
+      0.1757
+     ],
+     "numerator": 48,
+     "rate": 0.136,
+     "week": 7
+    },
+    {
+     "cohorts_observed": 8,
+     "denominator": 303,
+     "interval": [
+      0.073,
+      0.1416
+     ],
+     "numerator": 31,
+     "rate": 0.1023,
+     "week": 8
+    }
+   ],
+   "feed": "no feed: files uploaded by hand",
+   "lost_by_week4": 380,
+   "lost_not_activated": 280,
+   "name": "Self-serve, no bank feed",
+   "registrations": 521,
+   "share_of_loss": 0.95,
+   "week4": {
+    "denominator": 521,
+    "interval": [
+     0.2343,
+     0.3104
+    ],
+    "numerator": 141,
+    "rate": 0.2706
+   }
+  }
+ },
+ "week4": {
+  "denominator": 607,
+  "interval": [
+   0.3044,
+   0.3796
+  ],
+  "numerator": 207,
+  "rate": 0.341
+ }
+}

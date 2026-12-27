@@ -1,0 +1,1178 @@
+diff --git a/pom.xml b/pom.xml
+--- a/pom.xml
++++ b/pom.xml
+@@ -13,7 +13,7 @@
+ 
+   <groupId>com.meridian.loyalty</groupId>
+   <artifactId>modern</artifactId>
+-  <version>2.0.0</version>
++  <version>1.0.0</version>
+   <name>modern</name>
+   <description>Meridian Circle loyalty service. Fictional company, synthetic data.</description>
+ 
+diff --git a/src/main/java/com/meridian/loyalty/modern/Refusal.java b/src/main/java/com/meridian/loyalty/modern/Refusal.java
+--- a/src/main/java/com/meridian/loyalty/modern/Refusal.java
++++ b/src/main/java/com/meridian/loyalty/modern/Refusal.java
+@@ -7,12 +7,8 @@
+         MISSING_KEY(400),
+         NOT_FOUND(404),
+         KEY_CONFLICT(409),
+-        ALREADY_HERE(409),
+-        EVENT_TIME_MISSING(409),
+         TOO_LARGE(413),
+         BAD_FILE(422),
+-        BAD_DATE(422),
+-        BAD_STATE(422),
+         UNKNOWN_EVENT_VERSION(422),
+         DIRECTORY_UNAVAILABLE(503),
+         DATABASE_UNAVAILABLE(503);
+diff --git a/src/main/java/com/meridian/loyalty/modern/events/Outbox.java b/src/main/java/com/meridian/loyalty/modern/events/Outbox.java
+--- a/src/main/java/com/meridian/loyalty/modern/events/Outbox.java
++++ b/src/main/java/com/meridian/loyalty/modern/events/Outbox.java
+@@ -18,7 +18,6 @@
+     }
+ 
+     private static final String POSTED = "loyalty.points-posted";
+-    private static final String EXPIRED = "loyalty.points-expired";
+ 
+     private final JdbcTemplate jdbc;
+ 
+@@ -37,19 +36,6 @@
+             event.put("points", posting.points());
+             rows.add(row(ledgerEntryIds.get(i), POSTED, event));
+         }
+-        add(rows);
+-    }
+-
+-    /** One event for each expiry entry, given as member and negative points in the same order. */
+-    public void addExpired(List<Long> ledgerEntryIds, String month, Map<String, Long> expired) {
+-        List<Object[]> rows = new ArrayList<>();
+-        expired.forEach((memberId, points) -> {
+-            Map<String, Object> event = eventOf(EXPIRED, "expired-" + month + "-" + memberId);
+-            event.put("month", month);
+-            event.put("member_id", memberId);
+-            event.put("points", points);
+-            rows.add(row(ledgerEntryIds.get(rows.size()), EXPIRED, event));
+-        });
+         add(rows);
+     }
+ 
+diff --git a/src/main/java/com/meridian/loyalty/modern/ledger/ExpiryRun.java b/src/main/java/com/meridian/loyalty/modern/ledger/ExpiryRun.java
+deleted file mode 100644
+--- a/src/main/java/com/meridian/loyalty/modern/ledger/ExpiryRun.java
++++ /dev/null
+@@ -1,7 +0,0 @@
+-package com.meridian.loyalty.modern.ledger;
+-
+-import java.time.LocalDate;
+-
+-/** The first answer of a month's run. The points are the sum of its entries, zero or negative. */
+-public record ExpiryRun(String month, LocalDate runDate, int members, long points) {
+-}
+diff --git a/src/main/java/com/meridian/loyalty/modern/ledger/ExpiryRunStore.java b/src/main/java/com/meridian/loyalty/modern/ledger/ExpiryRunStore.java
+deleted file mode 100644
+--- a/src/main/java/com/meridian/loyalty/modern/ledger/ExpiryRunStore.java
++++ /dev/null
+@@ -1,49 +0,0 @@
+-package com.meridian.loyalty.modern.ledger;
+-
+-import java.time.LocalDate;
+-import java.util.List;
+-import java.util.Optional;
+-
+-import com.meridian.loyalty.modern.rules.StateFile;
+-import org.springframework.jdbc.core.JdbcTemplate;
+-import org.springframework.stereotype.Repository;
+-
+-/** The SQL for expiry runs, one for each month, and the entries of one run. */
+-@Repository
+-class ExpiryRunStore {
+-
+-    private final JdbcTemplate jdbc;
+-
+-    ExpiryRunStore(JdbcTemplate jdbc) {
+-        this.jdbc = jdbc;
+-    }
+-
+-    Optional<ExpiryRun> find(String month) {
+-        return jdbc.query("SELECT month, run_date, members, points FROM expiry_runs WHERE month = ?",
+-                (row, index) -> new ExpiryRun(row.getString("month"),
+-                        row.getObject("run_date", LocalDate.class), row.getInt("members"),
+-                        row.getLong("points")), month).stream().findFirst();
+-    }
+-
+-    /** Does nothing if the month is there already: the first run stands. */
+-    void addIfNew(ExpiryRun run) {
+-        jdbc.update("""
+-                INSERT INTO expiry_runs (month, run_date, members, points) VALUES (?, ?, ?, ?)
+-                ON CONFLICT (month) DO NOTHING
+-                """, run.month(), run.runDate(), run.members(), run.points());
+-    }
+-
+-    List<Balance> entries(String month) {
+-        return jdbc.query("""
+-                SELECT member_id, points FROM ledger_entries
+-                WHERE expiry_month = ? ORDER BY member_id COLLATE "C"
+-                """, (row, index) -> new Balance(row.getString("member_id"), row.getLong("points")),
+-                month);
+-    }
+-
+-    List<StateFile.Run> all() {
+-        return jdbc.query("SELECT month, run_date FROM expiry_runs ORDER BY month COLLATE \"C\"",
+-                (row, index) -> new StateFile.Run(row.getString("month"),
+-                        row.getObject("run_date", LocalDate.class)));
+-    }
+-}
+diff --git a/src/main/java/com/meridian/loyalty/modern/ledger/ExpiryService.java b/src/main/java/com/meridian/loyalty/modern/ledger/ExpiryService.java
+deleted file mode 100644
+--- a/src/main/java/com/meridian/loyalty/modern/ledger/ExpiryService.java
++++ /dev/null
+@@ -1,69 +0,0 @@
+-package com.meridian.loyalty.modern.ledger;
+-
+-import java.time.LocalDate;
+-import java.util.List;
+-import java.util.Optional;
+-
+-import com.meridian.loyalty.modern.OneAtATime;
+-import com.meridian.loyalty.modern.Refusal;
+-import com.meridian.loyalty.modern.rules.ExpiryRule;
+-import com.meridian.loyalty.modern.rules.FieldFormats;
+-import org.slf4j.Logger;
+-import org.slf4j.LoggerFactory;
+-import org.springframework.stereotype.Service;
+-
+-/** The monthly expiry run. The first run of a month stands, also if another date is given later. */
+-@Service
+-public class ExpiryService {
+-
+-    /** New is false if this month ran before. */
+-    public record Answer(boolean isNew, ExpiryRun run) {
+-    }
+-
+-    private static final Logger LOG = LoggerFactory.getLogger(ExpiryService.class);
+-    private static final int LENGTH_OF_MONTH = 7;
+-
+-    private final OneAtATime turn;
+-    private final LedgerStore ledger;
+-    private final ExpiryRunStore runs;
+-
+-    ExpiryService(OneAtATime turn, LedgerStore ledger, ExpiryRunStore runs) {
+-        this.turn = turn;
+-        this.ledger = ledger;
+-        this.runs = runs;
+-    }
+-
+-    public Answer run(String date) {
+-        LocalDate runDate = FieldFormats.date(date).orElseThrow(() -> new Refusal(
+-                Refusal.Code.BAD_DATE, "The run date must be a real date, YYYY-MM-DD."));
+-        String month = date.substring(0, LENGTH_OF_MONTH);
+-        Answer answer = turn.change(() -> runs.find(month)
+-                .map(first -> new Answer(false, first))
+-                .orElseGet(() -> new Answer(true, expire(month, runDate))));
+-        LOG.info("Expiry run {}: {}, members {}", month,
+-                answer.isNew() ? "done" : "was done before", answer.run().members());
+-        return answer;
+-    }
+-
+-    private ExpiryRun expire(String month, LocalDate runDate) {
+-        if (ledger.missesAnEventTime()) {
+-            throw new Refusal(Refusal.Code.EVENT_TIME_MISSING, "A posted earning or redemption has"
+-                    + " no event time, so the latest activity is not known.");
+-        }
+-        List<Balance> expired = ledger.positiveBalances().stream()
+-                .filter(member -> ExpiryRule.isDue(member.lastActivity(), runDate))
+-                .map(member -> new Balance(member.memberId(), -member.points()))
+-                .toList();
+-        ExpiryRun run = new ExpiryRun(month, runDate, expired.size(),
+-                expired.stream().mapToLong(Balance::points).sum());
+-        runs.addIfNew(run);
+-        ledger.writeExpired(month, expired);
+-        return run;
+-    }
+-
+-    /** The file expiry.csv of a month that had a run. */
+-    public Optional<String> file(String month) {
+-        return turn.look(() -> runs.find(month)
+-                .map(run -> OutputFiles.balances(runs.entries(month))));
+-    }
+-}
+diff --git a/src/main/java/com/meridian/loyalty/modern/ledger/LedgerStore.java b/src/main/java/com/meridian/loyalty/modern/ledger/LedgerStore.java
+--- a/src/main/java/com/meridian/loyalty/modern/ledger/LedgerStore.java
++++ b/src/main/java/com/meridian/loyalty/modern/ledger/LedgerStore.java
+@@ -2,11 +2,9 @@
+ 
+ import java.sql.ResultSet;
+ import java.sql.SQLException;
+-import java.time.LocalDate;
+ import java.util.ArrayList;
+ import java.util.HashMap;
+ import java.util.HashSet;
+-import java.util.LinkedHashMap;
+ import java.util.List;
+ import java.util.Map;
+ import java.util.Optional;
+@@ -18,9 +16,6 @@
+ import com.meridian.loyalty.modern.rules.BatchOutcome.NewTransaction;
+ import com.meridian.loyalty.modern.rules.BatchOutcome.Posting;
+ import com.meridian.loyalty.modern.rules.KnownLedger;
+-import com.meridian.loyalty.modern.rules.StateFile;
+-import com.meridian.loyalty.modern.rules.StateFile.Expiry;
+-import com.meridian.loyalty.modern.rules.StateFile.Used;
+ import com.meridian.loyalty.modern.rules.TransactionRecord;
+ import org.springframework.jdbc.core.JdbcTemplate;
+ import org.springframework.stereotype.Repository;
+@@ -31,13 +26,6 @@
+ 
+     /** What the rules need to know, and the row numbers of the IDs in it. */
+     record Loaded(KnownLedger known, Map<String, Long> rowNumbers) {
+-    }
+-
+-    record Active(String memberId, long points, LocalDate lastActivity) {
+-    }
+-
+-    /** The parts of the ledger, by where they came from, and the whole. */
+-    public record Sums(long takenOver, long expiry, long all) {
+     }
+ 
+     private static final int ROWS_PER_CALL = 1000;
+@@ -78,7 +66,10 @@
+             addTransaction(loaded, row);
+         }, (Object) ids.toArray(String[]::new));
+         jdbc.query("""
+-                SELECT member_id, points FROM balances WHERE member_id = ANY (CAST(? AS text[]))
++                SELECT member_id, CAST(sum(points) AS bigint) AS points
++                FROM ledger_entries
++                WHERE member_id = ANY (CAST(? AS text[]))
++                GROUP BY member_id
+                 """, row -> {
+             loaded.known().setBalance(row.getString("member_id"), row.getLong("points"));
+         }, (Object) members.toArray(String[]::new));
+@@ -147,123 +138,14 @@
+                     ? null : rowNumbers.get(record.reversesTxnId());
+             rows.add(new Object[] {numbers.get(i), own, target, batchId, posting.line(),
+                     record.memberId(), record.type(), posting.points(),
+-                    posting.level() == null ? null : posting.level().name(), record.eventTime()});
++                    posting.level() == null ? null : posting.level().name()});
+         }
+         insert("""
+                 INSERT INTO ledger_entries (id, transaction_id, reverses_transaction_id, batch_id,
+-                    line, member_id, entry_type, points, level, event_time)
+-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, CAST(? AS timestamptz))
++                    line, member_id, entry_type, points, level)
++                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+                 """, rows);
+         outbox.addPosted(numbers, postings);
+-    }
+-
+-    /** Writes the expiry entries of a run and their events. The points are negative. */
+-    void writeExpired(String month, List<Balance> expired) {
+-        List<Long> numbers = nextNumbers("ledger_entries", expired.size());
+-        List<Object[]> rows = new ArrayList<>();
+-        Map<String, Long> pointsByMember = new LinkedHashMap<>();
+-        for (int i = 0; i < expired.size(); i++) {
+-            Balance one = expired.get(i);
+-            rows.add(new Object[] {numbers.get(i), one.memberId(), one.points(), month});
+-            pointsByMember.put(one.memberId(), one.points());
+-        }
+-        insert("""
+-                INSERT INTO ledger_entries (id, member_id, entry_type, points, expiry_month)
+-                VALUES (?, ?, 'EXPIRY', ?, ?)
+-                """, rows);
+-        outbox.addExpired(numbers, month, pointsByMember);
+-    }
+-
+-    /** Writes what another system posted before. Its events were sent there, so none are added. */
+-    void writeTakenOver(StateFile state) {
+-        List<Long> numbers = nextNumbers("transactions", state.used().size());
+-        Map<String, Long> rowNumbers = new HashMap<>();
+-        List<Object[]> transactions = new ArrayList<>();
+-        for (int i = 0; i < state.used().size(); i++) {
+-            TransactionRecord record = state.used().get(i).record();
+-            rowNumbers.put(record.txnId(), numbers.get(i));
+-            transactions.add(new Object[] {numbers.get(i), record.txnId(), record.type(),
+-                    record.memberId(), record.amount(), record.currency(), record.points(),
+-                    record.eventTime(), record.reversesTxnId(),
+-                    state.used().get(i).posted() ? "posted" : "rejected"});
+-        }
+-        insert("""
+-                INSERT INTO transactions (id, txn_id, type, member_id, amount, currency, points,
+-                    event_time, reverses_txn_id, status)
+-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+-                """, transactions);
+-
+-        List<Object[]> entries = new ArrayList<>();
+-        for (Used one : state.used()) {
+-            if (one.posted()) {
+-                TransactionRecord record = one.record();
+-                Long target = record.is(TransactionRecord.REVERSE)
+-                        ? rowNumbers.get(record.reversesTxnId()) : null;
+-                entries.add(new Object[] {rowNumbers.get(record.txnId()), target,
+-                        record.memberId(), record.type(), one.points(), record.eventTime()});
+-            }
+-        }
+-        insert("""
+-                INSERT INTO ledger_entries (transaction_id, reverses_transaction_id, member_id,
+-                    entry_type, points, event_time, origin)
+-                VALUES (?, ?, ?, ?, ?, CAST(? AS timestamptz), 'legacy')
+-                """, entries);
+-        insert("""
+-                INSERT INTO ledger_entries (member_id, entry_type, points, expiry_month, origin)
+-                VALUES (?, 'EXPIRY', ?, ?, 'legacy')
+-                """, state.expiries().stream().map(one -> new Object[] {one.memberId(),
+-                one.points(), one.month()}).toList());
+-    }
+-
+-    /** True if one of these IDs is used here, or one of these members has a posting here. */
+-    boolean knowsAnyOf(StateFile state) {
+-        String[] ids = state.used().stream().map(one -> one.record().txnId())
+-                .toArray(String[]::new);
+-        String[] members = state.members().toArray(String[]::new);
+-        return Boolean.TRUE.equals(jdbc.queryForObject("""
+-                SELECT EXISTS (SELECT 1 FROM unnest(CAST(? AS text[])) AS wanted (txn_id)
+-                               JOIN transactions t ON t.txn_id = wanted.txn_id)
+-                    OR EXISTS (SELECT 1 FROM ledger_entries
+-                               WHERE member_id = ANY (CAST(? AS text[])))
+-                """, Boolean.class, ids, members));
+-    }
+-
+-    /** All used IDs, by ID in byte order. */
+-    List<Used> used() {
+-        return jdbc.query("""
+-                SELECT t.txn_id, t.type, t.member_id, t.amount, t.currency, t.points, t.event_time,
+-                       t.reverses_txn_id, t.status, coalesce(e.points, 0) AS posted_points
+-                FROM transactions t LEFT JOIN ledger_entries e ON e.transaction_id = t.id
+-                ORDER BY t.txn_id COLLATE "C"
+-                """, (row, index) -> new Used(recordOf(row),
+-                row.getString("status").equals("posted"), row.getLong("posted_points")));
+-    }
+-
+-    /** All expiry entries, by month and then member. */
+-    List<Expiry> expiries() {
+-        return jdbc.query("""
+-                SELECT expiry_month, member_id, points FROM ledger_entries
+-                WHERE expiry_month IS NOT NULL
+-                ORDER BY expiry_month COLLATE "C", member_id COLLATE "C"
+-                """, (row, index) -> new Expiry(row.getString("expiry_month"),
+-                row.getString("member_id"), row.getLong("points")));
+-    }
+-
+-    /** True if an activity has no date, because an earlier release of this program posted it. */
+-    boolean missesAnEventTime() {
+-        return Boolean.TRUE.equals(jdbc.queryForObject("""
+-                SELECT EXISTS (SELECT 1 FROM ledger_entries
+-                               WHERE entry_type IN ('EARN', 'REDEEM') AND event_time IS NULL)
+-                """, Boolean.class));
+-    }
+-
+-    /** Members with points above zero, by member, with the date of their latest activity. */
+-    List<Active> positiveBalances() {
+-        return jdbc.query("""
+-                SELECT member_id, points, last_activity FROM balances
+-                WHERE points > 0 ORDER BY member_id COLLATE "C"
+-                """, (row, index) -> new Active(row.getString("member_id"), row.getLong("points"),
+-                row.getObject("last_activity", LocalDate.class)));
+     }
+ 
+     private void insert(String sql, List<Object[]> rows) {
+@@ -283,8 +165,11 @@
+     /** Everyone who ever had a posting, by member in byte order. */
+     public List<Balance> balances() {
+         return jdbc.query("""
+-                SELECT member_id, points FROM balances ORDER BY member_id COLLATE "C"
+-                """,(row, index) -> new Balance(row.getString("member_id"), row.getLong("points")));
++                SELECT member_id, CAST(sum(points) AS bigint) AS points
++                FROM ledger_entries
++                GROUP BY member_id
++                ORDER BY member_id COLLATE "C"
++                """, (row, index) -> new Balance(row.getString("member_id"), row.getLong("points")));
+     }
+ 
+     /** The date of the latest posted earning or redemption, as text. */
+@@ -297,22 +182,11 @@
+     }
+ 
+     public Optional<Balance> balance(String memberId) {
+-        return jdbc.query("SELECT member_id, points FROM balances WHERE member_id = ?",
+-                (row, index) -> new Balance(row.getString("member_id"), row.getLong("points")),
+-                memberId).stream().findFirst();
+-    }
+-
+-    public Sums sums() {
+-        return jdbc.queryForObject("""
+-                SELECT CAST(coalesce(sum(points) FILTER (
+-                           WHERE origin = 'legacy' AND entry_type <> 'EXPIRY'), 0) AS bigint)
+-                           AS taken_over,
+-                       CAST(coalesce(sum(points) FILTER (
+-                           WHERE entry_type = 'EXPIRY'), 0) AS bigint) AS expiry,
+-                       CAST(coalesce(sum(points), 0) AS bigint) AS everything
+-                FROM ledger_entries
+-                """, (row, index) -> new Sums(row.getLong("taken_over"), row.getLong("expiry"),
+-                row.getLong("everything")));
++        return jdbc.query("""
++                SELECT member_id, CAST(sum(points) AS bigint) AS points
++                FROM ledger_entries WHERE member_id = ? GROUP BY member_id
++                """, (row, index) -> new Balance(row.getString("member_id"),
++                row.getLong("points")), memberId).stream().findFirst();
+     }
+ 
+     public long sumOfEntries() {
+diff --git a/src/main/java/com/meridian/loyalty/modern/ledger/StateService.java b/src/main/java/com/meridian/loyalty/modern/ledger/StateService.java
+deleted file mode 100644
+--- a/src/main/java/com/meridian/loyalty/modern/ledger/StateService.java
++++ /dev/null
+@@ -1,60 +0,0 @@
+-package com.meridian.loyalty.modern.ledger;
+-
+-import java.util.List;
+-
+-import com.meridian.loyalty.modern.OneAtATime;
+-import com.meridian.loyalty.modern.Refusal;
+-import com.meridian.loyalty.modern.rules.StateFile;
+-import com.meridian.loyalty.modern.rules.StateFile.Expiry;
+-import org.slf4j.Logger;
+-import org.slf4j.LoggerFactory;
+-import org.springframework.stereotype.Service;
+-
+-/** Writes and takes over the state file that the old service also uses. */
+-@Service
+-public class StateService {
+-
+-    public record TakenOver(int transactions, int members) {
+-    }
+-
+-    private static final Logger LOG = LoggerFactory.getLogger(StateService.class);
+-
+-    private final OneAtATime turn;
+-    private final LedgerStore ledger;
+-    private final ExpiryRunStore runs;
+-
+-    StateService(OneAtATime turn, LedgerStore ledger, ExpiryRunStore runs) {
+-        this.turn = turn;
+-        this.ledger = ledger;
+-        this.runs = runs;
+-    }
+-
+-    public String export() {
+-        return turn.look(() ->
+-                new StateFile(ledger.used(), runs.all(), ledger.expiries()).write());
+-    }
+-
+-    public TakenOver takeOver(byte[] file) {
+-        StateFile state = StateFile.read(file);
+-        turn.change(() -> {
+-            if (ledger.knowsAnyOf(state)) {
+-                throw new Refusal(Refusal.Code.ALREADY_HERE,
+-                        "A transaction ID or a member of this state is already here.");
+-            }
+-            state.runs().forEach(run -> runs.addIfNew(asRun(run, state.expiries())));
+-            ledger.writeTakenOver(state);
+-            return null;
+-        });
+-        TakenOver taken = new TakenOver(state.used().size(), state.members().size());
+-        LOG.info("State taken over: transactions {}, members {}", taken.transactions(),
+-                taken.members());
+-        return taken;
+-    }
+-
+-    private static ExpiryRun asRun(StateFile.Run run, List<Expiry> expiries) {
+-        List<Expiry> own = expiries.stream().filter(one -> one.month().equals(run.month()))
+-                .toList();
+-        return new ExpiryRun(run.month(), run.runDate(), own.size(),
+-                own.stream().mapToLong(Expiry::points).sum());
+-    }
+-}
+diff --git a/src/main/java/com/meridian/loyalty/modern/rules/BatchRules.java b/src/main/java/com/meridian/loyalty/modern/rules/BatchRules.java
+--- a/src/main/java/com/meridian/loyalty/modern/rules/BatchRules.java
++++ b/src/main/java/com/meridian/loyalty/modern/rules/BatchRules.java
+@@ -131,7 +131,7 @@
+     }
+ 
+     /** Checks 8 to 10. A reversal has none of them. */
+-    static Reason valueFailure(TransactionRecord record) {
++    private static Reason valueFailure(TransactionRecord record) {
+         return switch (record.type()) {
+             case TransactionRecord.EARN -> earnFailure(record);
+             case TransactionRecord.REDEEM -> redeemFailure(record);
+diff --git a/src/main/java/com/meridian/loyalty/modern/rules/ExpiryRule.java b/src/main/java/com/meridian/loyalty/modern/rules/ExpiryRule.java
+deleted file mode 100644
+--- a/src/main/java/com/meridian/loyalty/modern/rules/ExpiryRule.java
++++ /dev/null
+@@ -1,17 +0,0 @@
+-package com.meridian.loyalty.modern.rules;
+-
+-import java.time.LocalDate;
+-
+-/** Points expire after 24 calendar months without activity. This is not a number of days. */
+-public final class ExpiryRule {
+-
+-    private static final int MONTHS_WITHOUT_ACTIVITY = 24;
+-
+-    private ExpiryRule() {
+-    }
+-
+-    /** If the day does not exist 24 months later, plusMonths takes the last day of the month. */
+-    public static boolean isDue(LocalDate lastActivity, LocalDate runDate) {
+-        return !runDate.isBefore(lastActivity.plusMonths(MONTHS_WITHOUT_ACTIVITY));
+-    }
+-}
+diff --git a/src/main/java/com/meridian/loyalty/modern/rules/StateFile.java b/src/main/java/com/meridian/loyalty/modern/rules/StateFile.java
+deleted file mode 100644
+--- a/src/main/java/com/meridian/loyalty/modern/rules/StateFile.java
++++ /dev/null
+@@ -1,165 +0,0 @@
+-package com.meridian.loyalty.modern.rules;
+-
+-import java.nio.charset.StandardCharsets;
+-import java.time.LocalDate;
+-import java.util.ArrayList;
+-import java.util.Arrays;
+-import java.util.HashMap;
+-import java.util.HashSet;
+-import java.util.List;
+-import java.util.Map;
+-import java.util.Set;
+-import java.util.regex.Pattern;
+-import java.util.stream.Collectors;
+-
+-import com.meridian.loyalty.modern.Refusal;
+-
+-/** The state file that both services share (SERVICE_CONTRACT.md, section 5). Never repaired. */
+-public record StateFile(List<Used> used, List<Run> runs, List<Expiry> expiries) {
+-
+-    /** A used ID. The points are signed, and 0 if the record was rejected. */
+-    public record Used(TransactionRecord record, boolean posted, long points) {
+-    }
+-
+-    public record Run(String month, LocalDate runDate) {
+-    }
+-
+-    public record Expiry(String month, String memberId, long points) {
+-    }
+-
+-    private static final String FIRST_LINE = "circle-state,1";
+-    private static final Pattern NUMBER = Pattern.compile("0|-?[1-9][0-9]{0,14}");
+-    private static final int FIELDS_OF_T = 1 + TransactionRecord.FIELDS + 2;
+-
+-    /** Members with at least one posted transaction. */
+-    public Set<String> members() {
+-        return used.stream().filter(Used::posted).map(one -> one.record().memberId())
+-                .collect(Collectors.toSet());
+-    }
+-
+-    public String write() {
+-        List<String> lines = new ArrayList<>();
+-        lines.add(FIRST_LINE);
+-        for (Used one : used) {
+-            TransactionRecord record = one.record();
+-            lines.add(String.join(",", "T", record.txnId(), record.type(), record.memberId(),
+-                    record.amount(), record.currency(), record.points(), record.eventTime(),
+-                    record.reversesTxnId(), one.posted() ? "posted" : "rejected",
+-                    String.valueOf(one.points())));
+-        }
+-        runs.forEach(run -> lines.add("R," + run.month() + "," + run.runDate()));
+-        expiries.forEach(one -> lines.add(
+-                "E," + one.month() + "," + one.memberId() + "," + one.points()));
+-        lines.add("END," + lines.size());
+-        return String.join("\n", lines) + "\n";
+-    }
+-
+-    /** Refuses a file that breaks the format, its order, or what the rules can have produced. */
+-    public static StateFile read(byte[] file) {
+-        List<String> lines = TextLines.of(file).orElseThrow(StateFile::refused);
+-        int last = lines.size() - 1;
+-        require(last > 0 && lines.getFirst().equals(FIRST_LINE)
+-                && lines.get(last).equals("END," + last));
+-        StateFile state = new StateFile(new ArrayList<>(), new ArrayList<>(), new ArrayList<>());
+-        for (String line : lines.subList(1, last)) {
+-            state.add(line.split(",", -1));
+-        }
+-        state.requirePossible();
+-        return state;
+-    }
+-
+-    private void add(String[] fields) {
+-        switch (fields[0]) {
+-            case "T" -> addUsed(fields);
+-            case "R" -> addRun(fields);
+-            case "E" -> addExpiry(fields);
+-            default -> throw refused();
+-        }
+-    }
+-
+-    private void addUsed(String[] fields) {
+-        require(fields.length == FIELDS_OF_T && runs.isEmpty() && expiries.isEmpty());
+-        String status = fields[FIELDS_OF_T - 2];
+-        TransactionRecord record = TransactionRecord.of(fields, 1);
+-        require(!record.txnId().isEmpty() && (status.equals("posted") || status.equals("rejected")));
+-        require(used.isEmpty() || isBefore(used.getLast().record().txnId(), record.txnId()));
+-        used.add(new Used(record, status.equals("posted"), number(fields[FIELDS_OF_T - 1])));
+-    }
+-
+-    private void addRun(String[] fields) {
+-        require(fields.length == 3 && expiries.isEmpty());
+-        LocalDate date = FieldFormats.date(fields[2]).orElseThrow(StateFile::refused);
+-        require(fields[2].startsWith(fields[1] + "-") && fields[1].length() == 7);
+-        require(runs.isEmpty() || isBefore(runs.getLast().month(), fields[1]));
+-        runs.add(new Run(fields[1], date));
+-    }
+-
+-    private void addExpiry(String[] fields) {
+-        require(fields.length == 4 && FieldFormats.isMemberNumber(fields[2]));
+-        Expiry one = new Expiry(fields[1], fields[2], number(fields[3]));
+-        require(one.points() < 0 && (expiries.isEmpty()
+-                || isBefore(expiries.getLast().month() + expiries.getLast().memberId(),
+-                        one.month() + one.memberId())));
+-        expiries.add(one);
+-    }
+-
+-    /** What a ledger cannot hold, or could not undo later, must not get in. */
+-    private void requirePossible() {
+-        Map<String, Used> byId = new HashMap<>();
+-        used.forEach(one -> byId.put(one.record().txnId(), one));
+-        Set<String> reversed = new HashSet<>();
+-        for (Used one : used) {
+-            require(one.posted() ? isPossiblePosting(one, byId, reversed) : one.points() == 0);
+-        }
+-        Set<String> months = runs.stream().map(Run::month).collect(Collectors.toSet());
+-        Set<String> members = members();
+-        for (Expiry one : expiries) {
+-            require(months.contains(one.month()) && members.contains(one.memberId()));
+-        }
+-    }
+-
+-    private static boolean isPossiblePosting(Used one, Map<String, Used> byId,
+-                                             Set<String> reversed) {
+-        TransactionRecord record = one.record();
+-        if (!FieldFormats.isMemberNumber(record.memberId())
+-                || !FieldFormats.isEventTime(record.eventTime())) {
+-            return false;
+-        }
+-        return switch (record.type()) {
+-            case TransactionRecord.EARN -> BatchRules.valueFailure(record) == null
+-                    && one.points() >= 0;
+-            case TransactionRecord.REDEEM -> BatchRules.valueFailure(record) == null
+-                    && one.points() == -Long.parseLong(record.points());
+-            case TransactionRecord.REVERSE -> {
+-                Used target = byId.get(record.reversesTxnId());
+-                yield target != null && target.posted()
+-                        && !target.record().is(TransactionRecord.REVERSE)
+-                        && target.record().memberId().equals(record.memberId())
+-                        && one.points() == -target.points()
+-                        && reversed.add(record.reversesTxnId());
+-            }
+-            default -> false;
+-        };
+-    }
+-
+-    private static long number(String text) {
+-        require(NUMBER.matcher(text).matches());
+-        return Long.parseLong(text);
+-    }
+-
+-    /** By UTF-8 bytes. Equal is not before, so a repeated key is refused too. */
+-    private static boolean isBefore(String first, String second) {
+-        return Arrays.compareUnsigned(first.getBytes(StandardCharsets.UTF_8),
+-                second.getBytes(StandardCharsets.UTF_8)) < 0;
+-    }
+-
+-    private static void require(boolean fine) {
+-        if (!fine) {
+-            throw refused();
+-        }
+-    }
+-
+-    private static Refusal refused() {
+-        return new Refusal(Refusal.Code.BAD_STATE, "The state file is not in the agreed format.");
+-    }
+-}
+diff --git a/src/main/java/com/meridian/loyalty/modern/web/ExpiryAndStateController.java b/src/main/java/com/meridian/loyalty/modern/web/ExpiryAndStateController.java
+deleted file mode 100644
+--- a/src/main/java/com/meridian/loyalty/modern/web/ExpiryAndStateController.java
++++ /dev/null
+@@ -1,61 +0,0 @@
+-package com.meridian.loyalty.modern.web;
+-
+-import java.io.IOException;
+-import java.util.LinkedHashMap;
+-import java.util.Map;
+-
+-import com.meridian.loyalty.modern.Refusal;
+-import com.meridian.loyalty.modern.ledger.ExpiryRun;
+-import com.meridian.loyalty.modern.ledger.ExpiryService;
+-import com.meridian.loyalty.modern.ledger.StateService;
+-import jakarta.servlet.http.HttpServletRequest;
+-import org.springframework.http.ResponseEntity;
+-import org.springframework.web.bind.annotation.GetMapping;
+-import org.springframework.web.bind.annotation.PathVariable;
+-import org.springframework.web.bind.annotation.PostMapping;
+-import org.springframework.web.bind.annotation.RestController;
+-
+-/** The monthly expiry run, and the state file. */
+-@RestController
+-class ExpiryAndStateController {
+-
+-    private final ExpiryService expiry;
+-    private final StateService states;
+-
+-    ExpiryAndStateController(ExpiryService expiry, StateService states) {
+-        this.expiry = expiry;
+-        this.states = states;
+-    }
+-
+-    @PostMapping("/v1/expiry-runs/{date}")
+-    ResponseEntity<byte[]> runExpiry(@PathVariable String date) {
+-        ExpiryService.Answer answer = expiry.run(date);
+-        ExpiryRun run = answer.run();
+-        Map<String, Object> body = new LinkedHashMap<>();
+-        body.put("month", run.month());
+-        body.put("run_date", run.runDate().toString());
+-        body.put("members", run.members());
+-        body.put("points", run.points());
+-        return Answers.json(answer.isNew() ? 201 : 200, body);
+-    }
+-
+-    @GetMapping("/v1/expiry-runs/{month}")
+-    ResponseEntity<byte[]> expiryFile(@PathVariable String month) {
+-        return Answers.csv(expiry.file(month).orElseThrow(() -> new Refusal(
+-                Refusal.Code.NOT_FOUND, "There was no expiry run in this month.")));
+-    }
+-
+-    @GetMapping("/v1/state")
+-    ResponseEntity<byte[]> state() {
+-        return Answers.csv(states.export());
+-    }
+-
+-    @PostMapping("/v1/state")
+-    ResponseEntity<byte[]> takeOver(HttpServletRequest request) throws IOException {
+-        StateService.TakenOver taken = states.takeOver(Requests.body(request));
+-        Map<String, Object> body = new LinkedHashMap<>();
+-        body.put("transactions", taken.transactions());
+-        body.put("members", taken.members());
+-        return Answers.json(201, body);
+-    }
+-}
+diff --git a/src/main/java/com/meridian/loyalty/modern/web/LedgerController.java b/src/main/java/com/meridian/loyalty/modern/web/LedgerController.java
+--- a/src/main/java/com/meridian/loyalty/modern/web/LedgerController.java
++++ b/src/main/java/com/meridian/loyalty/modern/web/LedgerController.java
+@@ -63,23 +63,16 @@
+     ResponseEntity<byte[]> reconciliation() {
+         return turn.look(() -> {
+             BatchStore.Totals totals = batches.totals();
+-            LedgerStore.Sums sums = ledger.sums();
++            long entries = ledger.sumOfEntries();
+             long balances = ledger.balances().stream().mapToLong(Balance::points).sum();
+-            boolean recordsCounted = totals.records()
+-                    == totals.posted() + totals.ignored() + totals.rejected();
+-            // The points of the batches come from their summaries, not from the ledger.
+-            boolean pointsCounted = sums.all() == balances
+-                    && sums.all() == totals.pointsPosted() + sums.takenOver() + sums.expiry();
+             Map<String, Object> body = new LinkedHashMap<>();
+-            body.put("reconciled", recordsCounted && pointsCounted);
++            body.put("reconciled", entries == balances && totals.records()
++                    == totals.posted() + totals.ignored() + totals.rejected());
+             body.put("records", totals.records());
+             body.put("posted", totals.posted());
+             body.put("ignored", totals.ignored());
+             body.put("rejected", totals.rejected());
+-            body.put("batch_points", totals.pointsPosted());
+-            body.put("taken_over_points", sums.takenOver());
+-            body.put("expiry_points", sums.expiry());
+-            body.put("ledger_points", sums.all());
++            body.put("ledger_points", entries);
+             body.put("balance_points", balances);
+             return Answers.json(200, body);
+         });
+diff --git a/src/main/resources/db/migration/V3__expiry.sql b/src/main/resources/db/migration/V3__expiry.sql
+deleted file mode 100644
+--- a/src/main/resources/db/migration/V3__expiry.sql
++++ /dev/null
+@@ -1,29 +0,0 @@
+--- Expiry. An expiry entry is a ledger entry with a month, so an earlier program that adds up the
+--- ledger still gets the right balances.
+-
+-CREATE TABLE expiry_runs (
+-    month      text COLLATE "C" PRIMARY KEY CHECK (month ~ '^[0-9]{4}-[0-9]{2}$'),
+-    run_date   date        NOT NULL,
+-    members    integer     NOT NULL,
+-    points     bigint      NOT NULL,
+-    created_at timestamptz NOT NULL DEFAULT now()
+-);
+-
+--- event_time stays empty in entries that were there before, and in entries of an earlier
+--- program: the ledger refuses updates. An expiry run refuses to start while one is empty.
+-ALTER TABLE ledger_entries
+-    ADD COLUMN event_time timestamptz,
+-    ADD COLUMN expiry_month text COLLATE "C" REFERENCES expiry_runs (month),
+-    ADD CONSTRAINT ledger_one_expiry_per_member_and_month UNIQUE (member_id, expiry_month),
+-    ADD CONSTRAINT ledger_expiry_form CHECK (
+-        (entry_type = 'EXPIRY') = (expiry_month IS NOT NULL)
+-        AND (expiry_month IS NULL OR (points < 0 AND transaction_id IS NULL)));
+-
+--- The one definition of a balance. A reversal and an expiry are not activity.
+-CREATE VIEW balances AS
+-SELECT member_id,
+-       CAST(sum(points) AS bigint) AS points,
+-       max(CAST(event_time AT TIME ZONE 'UTC' AS date))
+-           FILTER (WHERE entry_type IN ('EARN', 'REDEEM')) AS last_activity
+-FROM ledger_entries
+-GROUP BY member_id;
+diff --git a/src/main/resources/db/migration/V4__origin.sql b/src/main/resources/db/migration/V4__origin.sql
+deleted file mode 100644
+--- a/src/main/resources/db/migration/V4__origin.sql
++++ /dev/null
+@@ -1,3 +0,0 @@
+--- Which system made the entry. An earlier program does not name it and gets the default.
+-ALTER TABLE ledger_entries
+-    ADD COLUMN origin text NOT NULL DEFAULT 'modern' CHECK (origin IN ('modern', 'legacy'));
+diff --git a/src/test/java/com/meridian/loyalty/modern/ExpiryAndStateTest.java b/src/test/java/com/meridian/loyalty/modern/ExpiryAndStateTest.java
+deleted file mode 100644
+--- a/src/test/java/com/meridian/loyalty/modern/ExpiryAndStateTest.java
++++ /dev/null
+@@ -1,218 +0,0 @@
+-package com.meridian.loyalty.modern;
+-
+-import static org.assertj.core.api.Assertions.assertThat;
+-import static org.assertj.core.api.Assertions.assertThatThrownBy;
+-
+-import java.io.IOException;
+-import java.nio.file.Files;
+-import java.util.List;
+-
+-import com.meridian.loyalty.modern.RunningService.Reply;
+-import org.junit.jupiter.api.AfterEach;
+-import org.junit.jupiter.api.BeforeEach;
+-import org.junit.jupiter.api.Test;
+-import org.junit.jupiter.params.ParameterizedTest;
+-import org.junit.jupiter.params.provider.CsvSource;
+-
+-@NeedsDatabase
+-class ExpiryAndStateTest {
+-
+-    private static final String OLD = "2024-06-10T09:00:00Z";
+-    private static final String EARN_100 = "A,EARN,MC-000001,100.00,USD,," + OLD + ",";
+-    private static final String REDEEM_30 = "B,REDEEM,MC-000001,,,30," + OLD + ",";
+-
+-    private RunningService service;
+-
+-    @BeforeEach
+-    void start() throws IOException {
+-        service = new RunningService("");
+-    }
+-
+-    @AfterEach
+-    void stop() {
+-        service.close();
+-    }
+-
+-    private Reply expire(String date) {
+-        return service.post("/v1/expiry-runs/" + date, null, "");
+-    }
+-
+-    private Reply takeOver(String state) {
+-        return service.post("/v1/state", null, state);
+-    }
+-
+-    private static void assertRefused(Reply reply, int status, String code) {
+-        assertThat(reply.status()).isEqualTo(status);
+-        assertThat(reply.body()).startsWith("{\"error\":{\"code\":\"" + code + "\",");
+-    }
+-
+-    /** The expected figures were worked out by hand from the rules. */
+-    @ParameterizedTest
+-    @CsvSource(delimiter = ';', value = {
+-            "2026-02-27; 0; 0; ''; MC-000010,75",
+-            "2026-02-28; 1; -75; MC-000010,-75; MC-000010,0",
+-            "2027-01-31; 2; -1000; MC-000001,-500 MC-000003,-500; MC-000001,0 MC-000003,0"
+-                    + " MC-000004,0 MC-000005,-120 MC-000006,500 MC-000007,1"})
+-    void theSeeds(String date, int members, long points, String expired, String balances)
+-            throws IOException {
+-        service.post("/v1/batches", "seed", Files.readString(
+-                RunningService.CONTRACT.resolve("expiry_seed_" + date + ".csv")));
+-        Reply first = expire(date);
+-        String month = date.substring(0, 7);
+-        assertThat(first.status()).isEqualTo(201);
+-        assertThat(first.body()).isEqualTo("{\"month\":\"" + month + "\",\"run_date\":\"" + date
+-                + "\",\"members\":" + members + ",\"points\":" + points + "}");
+-        String header = "member_id,points\n";
+-        assertThat(service.get("/v1/expiry-runs/" + month).body())
+-                .isEqualTo(header + (expired.isEmpty() ? "" : expired.replace(' ', '\n') + "\n"));
+-        assertThat(service.get("/v1/balances").body())
+-                .isEqualTo(header + balances.replace(' ', '\n') + "\n");
+-        assertThat(service.get("/v1/reconciliation").body()).startsWith("{\"reconciled\":true,");
+-
+-        Reply second = expire(month + "-28");
+-        assertThat(second.status()).isEqualTo(200);
+-        assertThat(second.body()).isEqualTo(first.body());
+-    }
+-
+-    @Test
+-    void refusedDatesAndUnknownMonths() {
+-        for (String date : List.of("2027-02-30", "2027-01", "x", "0000-01-01", "2027-1-31",
+-                "2027-01-31T00:00:00Z")) {
+-            assertRefused(expire(date), 422, "BAD_DATE");
+-        }
+-        assertRefused(service.get("/v1/expiry-runs/2027-01"), 404, "NOT_FOUND");
+-        assertThat(service.database.number("SELECT count(*) FROM expiry_runs")).isZero();
+-    }
+-
+-    @Test
+-    void theDatabaseStopsASecondExpiryInAMonth() {
+-        service.batch("k", EARN_100);
+-        expire("2027-01-31");
+-        assertThatThrownBy(() -> service.database.execute("INSERT INTO ledger_entries (member_id,"
+-                + " entry_type, points, expiry_month) VALUES ('MC-000001', 'EXPIRY', -5, '2027-01')"))
+-                .hasMessageContaining("ledger_one_expiry_per_member_and_month");
+-    }
+-
+-    @Test
+-    void reversalsAfterAnExpiry() {
+-        service.batch("one", EARN_100, REDEEM_30);
+-        expire("2027-01-31");
+-        // The points of an old redemption come back. The month ran, so the next one takes them.
+-        service.batch("two", "C,REVERSE,MC-000001,,,,2027-01-31T10:00:00Z,B",
+-                "D,REVERSE,MC-000001,,,,2027-01-31T10:00:00Z,expired-2027-01-MC-000001");
+-        assertThat(service.files("two").get(1)).contains("2,D,ORPHAN_REVERSAL\n");
+-        assertThat(service.get("/v1/balances/MC-000001").body()).contains("\"points\":30,");
+-        assertThat(expire("2027-01-31").status()).isEqualTo(200);
+-        assertThat(service.get("/v1/balances/MC-000001").body()).contains("\"points\":30,");
+-        assertThat(expire("2027-02-01").body()).contains("\"members\":1,\"points\":-30");
+-        // The purchase is reversed after its points expired.
+-        service.batch("three", "E,REVERSE,MC-000001,,,,2027-02-02T10:00:00Z,A");
+-        assertThat(service.get("/v1/balances/MC-000001").body()).isEqualTo("{\"member_id\":"
+-                + "\"MC-000001\",\"points\":-100,\"last_activity\":\"2024-06-10\"}");
+-        assertThat(expire("2027-03-01").body()).contains("\"members\":0,\"points\":0");
+-        assertThat(service.get("/v1/reconciliation").body())
+-                .isEqualTo("{\"reconciled\":true,\"records\":5,\"posted\":4,\"ignored\":0,"
+-                        + "\"rejected\":1,\"batch_points\":0,\"taken_over_points\":0,"
+-                        + "\"expiry_points\":-100,\"ledger_points\":-100,\"balance_points\":-100}");
+-    }
+-
+-    @Test
+-    void anExpiryIsAnnounced() throws IOException {
+-        service.batch("k", EARN_100);
+-        expire("2027-01-31");
+-        assertThat(service.post("/v1/outbox/publish", null, "").body())
+-                .isEqualTo("{\"published\":2}");
+-        assertThat(Files.readString(service.broker.resolve("loyalty.points-expired.v1.ndjson")))
+-                .isEqualTo("{\"event_type\":\"loyalty.points-expired\",\"schema_version\":1,"
+-                        + "\"event_id\":\"expired-2027-01-MC-000001\",\"month\":\"2027-01\","
+-                        + "\"member_id\":\"MC-000001\",\"points\":-100}\n");
+-    }
+-
+-    @Test
+-    void noExpiryWhileAnEventTimeIsMissing() throws Exception {
+-        service.batch("k", EARN_100);
+-        // An earlier release writes entries like this one.
+-        service.database.execute("""
+-                WITH t AS (INSERT INTO transactions (txn_id, type, member_id, amount, currency,
+-                    points, event_time, reverses_txn_id, status) VALUES ('OLD', 'EARN',
+-                    'MC-000002', '10', 'USD', '', '2027-01-01T00:00:00Z', '', 'posted') RETURNING id)
+-                INSERT INTO ledger_entries (transaction_id, member_id, entry_type, points)
+-                SELECT id, 'MC-000002', 'EARN', 15 FROM t""");
+-        assertRefused(expire("2027-01-31"), 409, "EVENT_TIME_MISSING");
+-        assertThat(service.database.number("SELECT count(*) FROM expiry_runs")).isZero();
+-        assertThat(service.database.number("SELECT count(*) FROM ledger_entries")).isEqualTo(2);
+-        // The way out: the state file has every event time.
+-        String state = service.get("/v1/state").body();
+-        try (RunningService other = new RunningService("")) {
+-            assertThat(other.post("/v1/state", null, state).status()).isEqualTo(201);
+-            assertThat(other.post("/v1/expiry-runs/2027-01-31", null, "").body())
+-                    .contains("\"members\":1,\"points\":-100");
+-        }
+-    }
+-
+-    @Test
+-    void aStateMovesThereAndBack() throws IOException {
+-        service.post("/v1/batches", "b", Files.readString(
+-                RunningService.CONTRACT.resolve("batch_120.csv")));
+-        service.batch("old", EARN_100, REDEEM_30.replace("MC-000001", "MC-000003"));
+-        expire("2029-01-20");
+-        String state = service.get("/v1/state").body();
+-        assertThat(state).startsWith("circle-state,1\nT,A,EARN,MC-000001,100.00,USD,," + OLD
+-                + ",,posted,100\n").contains("\nR,2029-01,2029-01-20\nE,2029-01,MC-000001,-");
+-        try (RunningService other = new RunningService("")) {
+-            Reply reply = other.post("/v1/state", null, state);
+-            assertThat(reply.status()).isEqualTo(201);
+-            // 120 records less 8 repeats and 5 conflicts, and the 2 of the second batch.
+-            assertThat(reply.body()).isEqualTo("{\"transactions\":109,\"members\":12}");
+-            for (String path : List.of("/v1/state", "/v1/balances", "/v1/expiry-runs/2029-01")) {
+-                assertThat(other.get(path).body()).as(path).isEqualTo(service.get(path).body());
+-            }
+-            assertThat(other.get("/v1/reconciliation").body())
+-                    .startsWith("{\"reconciled\":true,\"records\":0,");
+-            assertThat(other.post("/v1/outbox/publish", null, "").body())
+-                    .isEqualTo("{\"published\":0}");
+-            assertThat(other.database.text("SELECT string_agg(DISTINCT origin, ',')"
+-                    + " FROM ledger_entries")).isEqualTo("legacy");
+-            // The next batch goes on in the same way in both places.
+-            for (RunningService one : List.of(service, other)) {
+-                one.batch("next", EARN_100, "N,REVERSE,MC-000001,,,," + OLD + ",A",
+-                        "O,REVERSE,MC-000004,,,," + OLD + ",T-00035");
+-            }
+-            assertThat(other.files("next")).isEqualTo(service.files("next"));
+-            assertThat(other.get("/v1/state").body()).isEqualTo(service.get("/v1/state").body());
+-            assertRefused(other.post("/v1/state", null, state), 409, "ALREADY_HERE");
+-        }
+-    }
+-
+-    @Test
+-    void aStateThatOverlapsIsRefused() {
+-        service.batch("k", EARN_100, "X,EARN,MC-000002,0,USD,," + OLD + ",");
+-        String before = service.get("/v1/state").body();
+-        assertRefused(takeOver("circle-state,1\nT,N,EARN,MC-000001,5.00,USD,," + OLD
+-                + ",,posted,5\nEND,2\n"), 409, "ALREADY_HERE");
+-        assertRefused(takeOver("circle-state,1\nT,X,EARN,,,,,,,rejected,0\n"
+-                + "R,2027-01,2027-01-31\nEND,3\n"), 409, "ALREADY_HERE");
+-        assertRefused(takeOver("circle-state,1\nEND,2\n"), 422, "BAD_STATE");
+-        assertRefused(takeOver(""), 422, "BAD_STATE");
+-        assertRefused(service.post("/v1/state", null, new byte[5 * 1024 * 1024 + 1]), 413,
+-                "TOO_LARGE");
+-        assertThat(service.get("/v1/state").body()).isEqualTo(before);
+-        // A member with only a rejected record here never had points here.
+-        assertThat(takeOver("circle-state,1\nT,N,EARN,MC-000002,5.00,USD,," + OLD
+-                + ",,posted,8\nEND,2\n").status()).isEqualTo(201);
+-        assertThat(service.get("/v1/balances").body())
+-                .isEqualTo("member_id,points\nMC-000001,100\nMC-000002,8\n");
+-    }
+-
+-    @Test
+-    void anEmptyStateIsAFile() {
+-        assertThat(service.get("/v1/state").body()).isEqualTo("circle-state,1\nEND,1\n");
+-        assertThat(takeOver("circle-state,1\nEND,1\n").body())
+-                .isEqualTo("{\"transactions\":0,\"members\":0}");
+-    }
+-
+-    @Test
+-    void healthShowsTheNewestSchema() {
+-        assertThat(service.get("/v1/health").body()).contains("\"schema_version\":4");
+-    }
+-}
+diff --git a/src/test/java/com/meridian/loyalty/modern/rules/ExpiryRuleTest.java b/src/test/java/com/meridian/loyalty/modern/rules/ExpiryRuleTest.java
+deleted file mode 100644
+--- a/src/test/java/com/meridian/loyalty/modern/rules/ExpiryRuleTest.java
++++ /dev/null
+@@ -1,31 +0,0 @@
+-package com.meridian.loyalty.modern.rules;
+-
+-import static org.assertj.core.api.Assertions.assertThat;
+-
+-import java.time.LocalDate;
+-
+-import org.junit.jupiter.api.Test;
+-import org.junit.jupiter.params.ParameterizedTest;
+-import org.junit.jupiter.params.provider.CsvSource;
+-
+-class ExpiryRuleTest {
+-
+-    @ParameterizedTest
+-    @CsvSource({
+-            "2025-01-31, 2027-01-30, false", "2025-01-31, 2027-01-31, true",
+-            "2025-01-31, 2027-02-01, true", "2025-02-01, 2027-01-31, false",
+-            "2024-02-29, 2026-02-27, false", "2024-02-29, 2026-02-28, true",
+-            "2026-02-28, 2028-02-27, false", "2026-02-28, 2028-02-28, true",
+-            "2026-12-31, 2020-01-01, false", "9999-12-31, 9999-12-31, false"})
+-    void dueAfter24CalendarMonths(LocalDate lastActivity, LocalDate runDate, boolean due) {
+-        assertThat(ExpiryRule.isDue(lastActivity, runDate)).isEqualTo(due);
+-    }
+-
+-    @Test
+-    void theRuleIsNot730Days() {
+-        // 29 February 2024 lies in between, so 24 months are 731 days.
+-        LocalDate lastActivity = LocalDate.of(2023, 3, 1);
+-        assertThat(ExpiryRule.isDue(lastActivity, lastActivity.plusDays(730))).isFalse();
+-        assertThat(ExpiryRule.isDue(lastActivity, lastActivity.plusDays(731))).isTrue();
+-    }
+-}
+diff --git a/src/test/java/com/meridian/loyalty/modern/rules/StateFileTest.java b/src/test/java/com/meridian/loyalty/modern/rules/StateFileTest.java
+deleted file mode 100644
+--- a/src/test/java/com/meridian/loyalty/modern/rules/StateFileTest.java
++++ /dev/null
+@@ -1,87 +0,0 @@
+-package com.meridian.loyalty.modern.rules;
+-
+-import static org.assertj.core.api.Assertions.assertThat;
+-import static org.assertj.core.api.Assertions.assertThatThrownBy;
+-
+-import java.nio.charset.StandardCharsets;
+-import java.util.stream.Stream;
+-
+-import com.meridian.loyalty.modern.Refusal;
+-import org.junit.jupiter.api.Test;
+-import org.junit.jupiter.params.ParameterizedTest;
+-import org.junit.jupiter.params.provider.MethodSource;
+-
+-class StateFileTest {
+-
+-    private static final String AT = ",2027-01-04T09:00:00Z,";
+-    private static final String EARN = "T,A,EARN,MC-000001,124.36,USD," + AT + ",posted,124\n";
+-    private static final String REDEEM = "T,B,REDEEM,MC-000001,,,24" + AT + ",posted,-24\n";
+-    private static final String REVERSE = "T,C,REVERSE,MC-000001,,," + AT + "A,posted,-124\n";
+-    private static final String RUN = "R,2027-01,2027-01-31\n";
+-    private static final String EXPIRY = "E,2027-01,MC-000001,-124\n";
+-
+-    /** The example of the contract, section 5. */
+-    private static final String EXAMPLE = """
+-            circle-state,1
+-            T,T-00001,EARN,MC-000001,124.36,USD,,2027-01-04T09:00:00Z,,posted,124
+-            T,T-00004,EARN,MC-000005,-45.00,USD,,2027-01-04T09:21:00Z,,rejected,0
+-            R,2027-01,2027-01-31
+-            E,2027-01,MC-000001,-124
+-            END,5
+-            """;
+-
+-    /** With the right first line and the right END. */
+-    private static String state(String lines) {
+-        return "circle-state,1\n" + lines + "END," + (lines.lines().count() + 1) + "\n";
+-    }
+-
+-    private static StateFile read(String text) {
+-        return StateFile.read(text.getBytes(StandardCharsets.UTF_8));
+-    }
+-
+-    static Stream<String> goodStates() {
+-        return Stream.of(EXAMPLE, state(""), state(RUN), state(EARN + REDEEM + REVERSE),
+-                state(EARN + RUN + "R,2027-02,2027-02-28\n" + EXPIRY),
+-                state(EARN + "T,\uFFFD,x,,,,,,,rejected,0\nT,\uD83D\uDE00,x,,,,,,,rejected,0\n"));
+-    }
+-
+-    @ParameterizedTest
+-    @MethodSource("goodStates")
+-    void readAndWrittenAgain(String text) {
+-        assertThat(read(text).write()).isEqualTo(text);
+-    }
+-
+-    @Test
+-    void theLastLineFeedMayBeMissing() {
+-        assertThat(read(EXAMPLE.stripTrailing()).write()).isEqualTo(EXAMPLE);
+-    }
+-
+-    static Stream<String> badStates() {
+-        return Stream.of("", "circle-state,1\n", "END,0\n", EXAMPLE.replace("state,1", "state,2"),
+-                EXAMPLE.replace("END,5", "END,4"), EXAMPLE.replace("END,5", "END,05"),
+-                EXAMPLE.replace("END,5\n", ""), EXAMPLE + "\n", EXAMPLE + "END,6\n",
+-                EXAMPLE.replace("\n", "\r\n"), state("\n"), state("X,1\n"), state(EARN + EARN),
+-                state(REDEEM + EARN), state(RUN + EARN), state(RUN + RUN),
+-                state(EARN + RUN + EXPIRY + EXPIRY), state(EARN + EXPIRY), state(RUN + EXPIRY),
+-                state(EARN + RUN + EXPIRY.replace("-124", "0")),
+-                state(EARN + RUN + EXPIRY.replace("-124", "124")),
+-                state("R,2027-01,2027-02-01\n"), state("R,2027-02,2027-02-30\n"),
+-                state(EARN.replace("posted", "waiting")), state(EARN.replace(",124\n", ",x\n")),
+-                state(EARN.replace(",124\n", ",0124\n")), state(EARN.replace(",124\n", ",-124\n")),
+-                state(EARN.replace("T,A,", "T,,")), state(EARN.replace(",124\n", ",124,\n")),
+-                state(EARN.replace("posted", "rejected")),
+-                state(EARN.replace("MC-000001", "MC-1")), state(EARN.replace("EARN", "GIFT")),
+-                state(EARN.replace("2027-01-04", "2027-02-30")),
+-                state(REDEEM.replace(",-24\n", ",-25\n")), state(REVERSE),
+-                state(EARN + REVERSE.replace("-124", "-100")),
+-                state(EARN + REVERSE.replace("MC-000001", "MC-000002")),
+-                state(EARN + REVERSE + REVERSE.replace("T,C", "T,D")));
+-    }
+-
+-    @ParameterizedTest
+-    @MethodSource("badStates")
+-    void refused(String text) {
+-        assertThatThrownBy(() -> read(text)).isInstanceOfSatisfying(Refusal.class,
+-                refusal -> assertThat(refusal.code()).isEqualTo(Refusal.Code.BAD_STATE));
+-    }
+-}

@@ -1,0 +1,9 @@
+{
+  "scenario": "18", "stage": 26, "name": "legacy retirement",
+  "precondition": "Somebody asks to switch the old service off.",
+  "changed_input": {"still_open": "every_reader_moved"},
+  "expected": {"today": "refused", "with_one_open": "refused", "open": ["every_reader_moved"], "archive_restored": true,
+               "archive_gives_saved_answers": true},
+  "customer_impact": "None. The old service stays until every criterion is met.",
+  "recovery": "Restore the archive, check its checksums, and run it on Java 8. It gives the saved answers."
+}

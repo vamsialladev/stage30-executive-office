@@ -1,0 +1,120 @@
+{
+ "record_type": "consolidated_benefits",
+ "records": [
+  {
+   "benefit_id": "BEN-210001",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "entries": [
+    {
+     "amount_minor": 1540000000,
+     "cost_category": "value of time, not cash",
+     "entry_id": "FIN-210001",
+     "evidence_id": "EV-210001",
+     "kind": "forecast",
+     "scenario_id": "SCN-FY27-GROUP",
+     "status": "projected",
+     "unit": "US cents a year"
+    }
+   ],
+   "initiative_id": "INI-210001",
+   "is_cash": false,
+   "metric": "hours released",
+   "origin": "synthetic",
+   "owner": "Hospitality operations lead (simulated)",
+   "period": "FY2027",
+   "population": "hotel staff who use it",
+   "process": "hotel staff assistant",
+   "stage": 21,
+   "type": "time_released",
+   "verified": false
+  },
+  {
+   "benefit_id": "BEN-210002",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "entries": [
+    {
+     "amount_minor": 308000000,
+     "cost_category": "modelled cash",
+     "entry_id": "FIN-210002",
+     "evidence_id": "EV-210001",
+     "kind": "forecast",
+     "scenario_id": "SCN-FY27-GROUP",
+     "status": "projected",
+     "unit": "US cents a year"
+    }
+   ],
+   "initiative_id": "INI-210001",
+   "is_cash": true,
+   "metric": "cash no longer spent",
+   "origin": "synthetic",
+   "owner": "Hospitality finance partner (simulated)",
+   "period": "FY2027",
+   "population": "hotel staff who use it",
+   "process": "hotel staff assistant",
+   "stage": 21,
+   "type": "cash_saved",
+   "verified": false
+  },
+  {
+   "benefit_id": "BEN-230001",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "entries": [],
+   "initiative_id": "INI-230001",
+   "is_cash": false,
+   "metric": "analyst rework",
+   "origin": "synthetic",
+   "owner": "Reconciliation operations manager (simulated)",
+   "period": "FY2027",
+   "population": "Ledgerline customers",
+   "process": "payment reconciliation",
+   "stage": 23,
+   "type": "time_released",
+   "verified": false
+  },
+  {
+   "benefit_id": "BEN-230002",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "entries": [],
+   "initiative_id": "INI-230001",
+   "is_cash": true,
+   "metric": "billable resolved cases",
+   "origin": "synthetic",
+   "owner": "Head of Product (simulated)",
+   "period": "FY2027",
+   "population": "Ledgerline customers",
+   "process": "payment reconciliation",
+   "stage": 23,
+   "type": "revenue",
+   "verified": false
+  },
+  {
+   "benefit_id": "BEN-240001",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "entries": [
+    {
+     "amount_minor": 470147,
+     "cost_category": "analyst_and_reviewer_time_released",
+     "entry_id": "FIN-240001",
+     "evidence_id": "EV-240008",
+     "kind": "forecast",
+     "scenario_id": "SCN-FY27-VE60EF9A4",
+     "status": "projected",
+     "unit": "cents per month, time not cash"
+    }
+   ],
+   "initiative_id": "INI-240001",
+   "is_cash": false,
+   "metric": "analyst hours per month",
+   "origin": "synthetic",
+   "owner": "Head of Payments Operations (simulated)",
+   "period": "FY2027",
+   "population": "t-fins disputes",
+   "process": "payment disputes",
+   "stage": 24,
+   "type": "time_released",
+   "verified": false
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 21
+}

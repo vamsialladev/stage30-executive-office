@@ -1,0 +1,219 @@
+{
+ "grid": [
+  {
+   "cells": [
+    {
+     "candidate_cost_minor": 20,
+     "delta_minor": 157500,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 35,
+     "delta_minor": 82500,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 50,
+     "delta_minor": 7500,
+     "verdict": "hold"
+    },
+    {
+     "candidate_cost_minor": 65,
+     "delta_minor": -67500,
+     "verdict": "hold"
+    },
+    {
+     "candidate_cost_minor": 80,
+     "delta_minor": -142500,
+     "verdict": "hold"
+    }
+   ],
+   "rework_minor": 150
+  },
+  {
+   "cells": [
+    {
+     "candidate_cost_minor": 20,
+     "delta_minor": 225000,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 35,
+     "delta_minor": 150000,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 50,
+     "delta_minor": 75000,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 65,
+     "delta_minor": 0,
+     "verdict": "hold"
+    },
+    {
+     "candidate_cost_minor": 80,
+     "delta_minor": -75000,
+     "verdict": "hold"
+    }
+   ],
+   "rework_minor": 300
+  },
+  {
+   "cells": [
+    {
+     "candidate_cost_minor": 20,
+     "delta_minor": 292500,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 35,
+     "delta_minor": 217500,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 50,
+     "delta_minor": 142500,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 65,
+     "delta_minor": 67500,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 80,
+     "delta_minor": -7500,
+     "verdict": "hold"
+    }
+   ],
+   "rework_minor": 450
+  },
+  {
+   "cells": [
+    {
+     "candidate_cost_minor": 20,
+     "delta_minor": 360000,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 35,
+     "delta_minor": 285000,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 50,
+     "delta_minor": 210000,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 65,
+     "delta_minor": 135000,
+     "verdict": "limited_pilot"
+    },
+    {
+     "candidate_cost_minor": 80,
+     "delta_minor": 60000,
+     "verdict": "hold"
+    }
+   ],
+   "rework_minor": 600
+  }
+ ],
+ "label": "synthetic · projected",
+ "one_way": [
+  {
+   "assumption": "Candidate cost per attempt",
+   "cases": [
+    {
+     "delta_minor": 225000,
+     "value": 20,
+     "verdict": "limited_pilot"
+    },
+    {
+     "delta_minor": 0,
+     "value": 65,
+     "verdict": "hold"
+    },
+    {
+     "delta_minor": -175000,
+     "value": 100,
+     "verdict": "hold"
+    }
+   ],
+   "changes_verdict": true,
+   "key": "candidate_cost_per_attempt_minor",
+   "swing_minor": 400000
+  },
+  {
+   "assumption": "Rework per failure",
+   "cases": [
+    {
+     "delta_minor": -67500,
+     "value": 150,
+     "verdict": "hold"
+    },
+    {
+     "delta_minor": 0,
+     "value": 300,
+     "verdict": "hold"
+    },
+    {
+     "delta_minor": 135000,
+     "value": 600,
+     "verdict": "limited_pilot"
+    }
+   ],
+   "changes_verdict": true,
+   "key": "rework_per_failure_minor",
+   "swing_minor": 202500
+  },
+  {
+   "assumption": "Quality gain (points)",
+   "cases": [
+    {
+     "delta_minor": -100000,
+     "value": 5,
+     "verdict": "hold"
+    },
+    {
+     "delta_minor": 0,
+     "value": 9,
+     "verdict": "hold"
+    },
+    {
+     "delta_minor": 75000,
+     "value": 12,
+     "verdict": "limited_pilot"
+    }
+   ],
+   "changes_verdict": true,
+   "key": "candidate_success_bp",
+   "swing_minor": 175000
+  },
+  {
+   "assumption": "Price per success",
+   "cases": [
+    {
+     "delta_minor": -22500,
+     "value": 150,
+     "verdict": "hold"
+    },
+    {
+     "delta_minor": 0,
+     "value": 200,
+     "verdict": "hold"
+    },
+    {
+     "delta_minor": 22500,
+     "value": 250,
+     "verdict": "hold"
+    }
+   ],
+   "changes_verdict": false,
+   "key": "price_per_success_minor",
+   "swing_minor": 45000
+  }
+ ]
+}

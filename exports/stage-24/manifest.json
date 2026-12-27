@@ -1,0 +1,85 @@
+{
+ "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
+ "code_dirty": false,
+ "code_revision": "344ff605c9da9d676771da68bd5ea8bfe06e3fa8",
+ "currency": "USD",
+ "data_version": "disputes-1.0",
+ "files": [
+  {
+   "count": 29,
+   "name": "action_requests.json",
+   "record_type": "action_requests",
+   "sha256": "4db1b2491be77701cd606228bcddf8169be4d92b52e999cb41b9246bb6474284"
+  },
+  {
+   "count": 14,
+   "name": "receipts.json",
+   "record_type": "receipts",
+   "sha256": "df1649b12beef6b1beac8aa3f37e795c258629ba8ff068d5b82d19ec91dc98c6"
+  },
+  {
+   "count": 48,
+   "name": "recovery_timeline.json",
+   "record_type": "recovery_timeline",
+   "sha256": "1f655d6b70f26ce46cc86f00f488d21d5923dded828211900e7bacf459af94d4"
+  },
+  {
+   "count": 3,
+   "name": "agent_registry.json",
+   "record_type": "agent_registry",
+   "sha256": "7d699ff694a913b23a460cf8a92e6d44c3c74ab34d18d422caa08399f4ca3fec"
+  },
+  {
+   "count": 8,
+   "name": "workflow_metrics.json",
+   "record_type": "workflow_metrics",
+   "sha256": "114abe6532a1becf09606fb41769fbf629f188ac755c8c378d0a37c2f750be99"
+  },
+  {
+   "count": 22,
+   "name": "representative_tasks.json",
+   "record_type": "representative_tasks",
+   "sha256": "30cd621debc63cac76dee08f337869e1462f1f30115be9d9819fa460208a06ac"
+  },
+  {
+   "count": 2,
+   "name": "decisions.json",
+   "record_type": "decisions",
+   "sha256": "303e004e80f8fdfad99802203334fc5ee8e9fe2e9392ac1c5b51433b5b593693"
+  },
+  {
+   "count": 20,
+   "name": "evidence.json",
+   "record_type": "evidence",
+   "sha256": "bc0ca21e6f5d0d334d1028f4819fd372dbd546b2fd1a90ab54e7ceb6863d3b68"
+  }
+ ],
+ "fixture_inputs": [],
+ "generated_at": "2027-01-04T09:00:00Z",
+ "inputs": [
+  {
+   "files": [
+    {
+     "count": 106,
+     "name": "disputed_exceptions.json",
+     "sha256": "5b7ef250689a27dd0d0442af845856abb9f30e8f51419757c3b6bad754ae5f39"
+    },
+    {
+     "count": 53,
+     "name": "resolution_proposals.json",
+     "sha256": "acd65dc3e9738c4f410d679ab54956956aa7099d5e0412a66d4b3d734bcff958"
+    }
+   ],
+   "source": "exports/stage-23",
+   "stage": 23,
+   "status": "real local export"
+  }
+ ],
+ "period": "FY2027",
+ "policy_version": "refund-policy-1.0",
+ "producer_command": "python -m meridian demo",
+ "scenario_id": "SCN-FY27-BASE",
+ "schema_version": "1.0",
+ "seed": 20270104,
+ "stage": 24
+}

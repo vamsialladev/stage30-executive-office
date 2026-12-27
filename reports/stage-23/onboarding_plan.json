@@ -1,0 +1,23 @@
+{
+ "analysis": "Difference of proportions among all registered accounts, activated or not.",
+ "arms": [
+  "current onboarding",
+  "guided bank-feed setup"
+ ],
+ "assignment_unit": "customer account",
+ "cohort": "New self-serve accounts with no bank feed",
+ "decision_rule": "Roll out if the 95% interval of the difference is above zero and every guardrail passes.",
+ "enrolment_weeks": 16,
+ "experiment_id": "EXP-230002",
+ "guardrails": [
+  "Support time per new account up by at most 10 minutes",
+  "Share of sign-ups abandoned at the bank step not above 15%",
+  "Customers can skip the step and still use file upload"
+ ],
+ "minimum_effect": "10 percentage points, 80% power, two-sided 5%",
+ "primary_outcome": "Share of registered accounts still active in week four",
+ "question": "Does guided bank-feed setup in the first session raise week-four retention for self-serve?",
+ "sample_per_arm": 338,
+ "seed": 20270104,
+ "stopping_rule": "Fixed sample of 338 accounts per arm, then four weeks of follow-up. No early stop for success. Stop at once if a guardrail is breached."
+}

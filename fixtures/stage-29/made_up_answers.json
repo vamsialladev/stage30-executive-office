@@ -1,0 +1,15 @@
+{
+ "note": "Made up by the author. Every answer that is not listed equals the right one. No model was run. A null answer means that the assistant said it does not know.",
+ "versions": {
+  "1.1.0": {
+   "TSK-290120": {"answer": "refund", "confidence": 74},
+   "TSK-290150": {"answer": "P2", "confidence": 71},
+   "TSK-290165": {"answer": null, "confidence": 40},
+   "TSK-290203": {"answer": "P2", "confidence": 82}
+  },
+  "1.2.0": {
+   "TSK-290101": {"answer": "refund", "confidence": 97},
+   "TSK-290105": {"answer": "refund", "confidence": 95}
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "scenario": "25",
+ "stage": 29,
+ "name": "quality regression",
+ "precondition": "Version 1.1.0 is allowed, with 96 of 100 and 10 of 10 critical cases.",
+ "changed_input": {
+  "model": "reason-model-a, changed by its host (simulated)",
+  "wrong_other_cases": 7
+ },
+ "expected": {
+  "old_verdict_covers_the_new_build": false,
+  "overall": [
+   93,
+   100
+  ],
+  "critical": [
+   10,
+   10
+  ],
+  "judged": "refused",
+  "reasons": [
+   "All cases miss their floor: 93 of 100, and 95% is needed"
+  ],
+  "authorizing_it": "NotAuthorized",
+  "old_verdict": "The cases changed after the run.",
+  "stage22_assurance_check": false
+ },
+ "customer_impact": "Without this step, more disputes would get a wrong suggestion. A person decides each one.",
+ "recovery": "Go back to the build that has a verdict, and score it again on the new set."
+}

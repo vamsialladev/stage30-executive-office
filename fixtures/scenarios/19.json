@@ -1,0 +1,21 @@
+{
+ "scenario": "19",
+ "stage": 27,
+ "name": "higher prices",
+ "precondition": "Hybrid routing is approved and in the ledger. Another recommendation waits for the CFO.",
+ "changed_input": {
+  "price_change_bp": 7500
+ },
+ "expected": {
+  "price_lists": 2,
+  "ledger_changes": 1,
+  "change_minor": 17010000,
+  "approving_the_old_recommendation": "InvalidState",
+  "choice": "E",
+  "works": [
+   "E"
+  ]
+ },
+ "customer_impact": "None at once. The service stays the same while the CFO gets a new recommendation.",
+ "recovery": "Compare all options at the new prices and recommend again. At the old budget, local serving fits."
+}

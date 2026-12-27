@@ -1,0 +1,123 @@
+{
+ "note": "Every number here is a made-up planning input for a fictional company (origin synthetic), unless a comment says where it comes from.",
+ "data_version": "ops-1.0",
+ "policy_version": "s28-policy-1.0",
+ "seed": 20270104,
+ "fresh_hours": 48,
+ "divisions": {
+  "t-fins": {
+   "name": "Financial Services",
+   "problem": "A refund was paid, and it was short",
+   "owner": "Head of Payments Operations (simulated)",
+   "analyst": "Payments analyst (simulated)",
+   "operator": "Payments operator (simulated)",
+   "unit": "disputed payments",
+   "surge": {
+    "per_day": 120,
+    "capacity": 150
+   }
+  },
+  "t-hosp": {
+   "name": "Hospitality",
+   "problem": "A member says their points are missing",
+   "owner": "Loyalty Operations Lead (simulated)",
+   "analyst": "Loyalty analyst (simulated)",
+   "operator": "Loyalty desk (simulated)",
+   "unit": "missing credits",
+   "surge": {
+    "per_day": 40,
+    "capacity": 50
+   }
+  },
+  "t-como": {
+   "name": "Commerce & Operations",
+   "problem": "There is less stock than demand",
+   "owner": "Supply Planning Lead (simulated)",
+   "analyst": "Demand analyst (simulated)",
+   "operator": "Store replenishment desk (simulated)",
+   "unit": "stock orders",
+   "surge": {
+    "per_day": 200,
+    "capacity": 240
+   }
+  },
+  "t-etec": {
+   "name": "Enterprise Technology",
+   "problem": "An invoice does not fit its order",
+   "owner": "Shared Services Lead (simulated)",
+   "analyst": "Accounts payable analyst (simulated)",
+   "operator": "Accounts payable desk (simulated)",
+   "unit": "invoices",
+   "surge": {
+    "per_day": 60,
+    "capacity": 80
+   }
+  }
+ },
+ "surge": {
+  "multiplier": 3,
+  "days": 5,
+  "overtime_bp": 2500,
+  "high_impact_bp": 2000
+ },
+ "payments": {
+  "claims": [
+   "bank_fee"
+  ],
+  "max_claim_minor": 10000,
+  "second_approver_from_minor": 200000,
+  "approval_hours": 36,
+  "note": "The second approver starts at the same amount as Stage 24's refund policy."
+ },
+ "choice_rule": {
+  "note": "For loyalty and invoices, an option must get 70% right. Then the fewest wrong answers win, then the most right ones, and a tie goes to the simpler option. The forecast is chosen by the fewest units wrong, and the stock rule by the lowest cost. The author wrote this down before the first comparison ran. The Git history cannot show that, because the rule and the results were committed together.",
+  "floor_right_bp": 7000
+ },
+ "loyalty": {
+  "cases": 120,
+  "properties": {
+   "Beach Resort": {
+    "window_days": 30,
+    "posting_days": 5
+   },
+   "Mountain Lodge": {
+    "window_days": 60,
+    "posting_days": 7
+   }
+  },
+  "as_of": "2027-01-04",
+  "share_note_right_bp": 8000,
+  "share_job_log_missing_bp": 1200,
+  "share_rate_record_wrong_bp": 600
+ },
+ "demand": {
+  "weeks": 156,
+  "final_weeks": 26,
+  "selection_weeks": 26,
+  "lead_weeks": 4,
+  "season": 52
+ },
+ "stock": {
+  "supply_bp_of_forecast": 9000,
+  "minimum_fill_bp": 5000,
+  "holding_minor_per_unit": 150,
+  "stores": {
+   "Harbor": {
+    "share_bp": 5200,
+    "margin_minor": 1200
+   },
+   "Hillside": {
+    "share_bp": 2800,
+    "margin_minor": 1500
+   },
+   "Station": {
+    "share_bp": 2000,
+    "margin_minor": 900
+   }
+  }
+ },
+ "invoices": {
+  "count": 40,
+  "tolerance_bp": 200
+ }
+}

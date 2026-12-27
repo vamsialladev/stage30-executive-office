@@ -1,0 +1,234 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 26 export: wave plan",
+ "description": "Producer: Stage 26. Reader: Stage 30. See docs/API_CONTRACT.md.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 26
+  },
+  "record_type": {
+   "const": "wave_plan"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "active",
+     "critical_tests",
+     "evidence_id",
+     "free_weeks_in_the_test_quarter",
+     "input_status",
+     "origin",
+     "plan_id",
+     "plan_name",
+     "requests_for_approval",
+     "retirement",
+     "scenario_id",
+     "scope",
+     "status",
+     "steps",
+     "tenant",
+     "what_happens"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "const": "t-etec"
+     },
+     "origin": {
+      "const": "synthetic"
+     },
+     "evidence_id": {
+      "type": "string",
+      "pattern": "^EV-26[0-9]{4}$"
+     },
+     "plan_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "plan_name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "active": {
+      "type": "boolean"
+     },
+     "scope": {
+      "enum": [
+       "all_members",
+       "wave_1_only",
+       "tests_only"
+      ]
+     },
+     "what_happens": {
+      "type": "string",
+      "minLength": 1
+     },
+     "steps": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "moved",
+        "objective_id",
+        "planned_quarter",
+        "protected",
+        "quarter",
+        "status",
+        "step",
+        "weeks_by_skill"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "step": {
+         "enum": [
+          "parity_tests",
+          "wave_1",
+          "wave_2"
+         ]
+        },
+        "objective_id": {
+         "type": "string",
+         "pattern": "^OBJ-[0-9]{2}$"
+        },
+        "protected": {
+         "type": "boolean"
+        },
+        "planned_quarter": {
+         "anyOf": [
+          {
+           "type": "integer",
+           "minimum": 1,
+           "maximum": 4
+          },
+          {
+           "type": "string",
+           "minLength": 1
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "quarter": {
+         "anyOf": [
+          {
+           "type": "integer",
+           "minimum": 1,
+           "maximum": 4
+          },
+          {
+           "type": "string",
+           "minLength": 1
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "status": {
+         "type": "string",
+         "minLength": 1
+        },
+        "moved": {
+         "type": "boolean"
+        },
+        "weeks_by_skill": {
+         "type": "object",
+         "additionalProperties": {
+          "type": "number",
+          "minimum": 0
+         }
+        }
+       }
+      },
+      "minItems": 3,
+      "maxItems": 3
+     },
+     "requests_for_approval": {
+      "type": "object",
+      "required": [
+       "cover_needed_now",
+       "cover_to_agree_in_advance",
+       "if_work_takes_longer_pct"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "cover_needed_now": {
+        "type": "object",
+        "additionalProperties": {
+         "type": "number",
+         "minimum": 0
+        }
+       },
+       "cover_to_agree_in_advance": {
+        "type": "object"
+       },
+       "if_work_takes_longer_pct": {
+        "type": [
+         "number",
+         "null"
+        ]
+       }
+      }
+     },
+     "free_weeks_in_the_test_quarter": {
+      "type": "object"
+     },
+     "retirement": {
+      "type": "string",
+      "minLength": 1
+     },
+     "critical_tests": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "file",
+        "sha256"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "file": {
+         "type": "string",
+         "minLength": 1
+        },
+        "sha256": {
+         "type": "string",
+         "pattern": "^[0-9a-f]{64}$"
+        }
+       }
+      },
+      "minItems": 1
+     },
+     "input_status": {
+      "enum": [
+       "real local export",
+       "SIMULATED ONLY"
+      ]
+     },
+     "status": {
+      "const": "projected"
+     }
+    }
+   },
+   "minItems": 1
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "schema_version": "1.0",
+ "stage": 29,
+ "record_type": "release_verdicts",
+ "fixture": true,
+ "label": "SIMULATED ONLY",
+ "note": "A stand-in until Stage 29 is built. The figures come from its plan and were not measured.",
+ "records": [
+  {
+   "verdict_id": "VRD-290001",
+   "subject": "payment-assistant",
+   "version": "1.1.0",
+   "artifact_hash": "1117c173e352d67254b165b2497227e1ec233e389ee9ead4b9cc4e0958517ee9",
+   "verdict": "allowed",
+   "test_set": "sealed-set-1.0",
+   "overall": {
+    "passed": 96,
+    "cases": 100
+   },
+   "critical": {
+    "passed": 10,
+    "cases": 10
+   },
+   "floors_bp": {
+    "overall": 9500,
+    "critical": 9500
+   },
+   "reason": "Both floors are met",
+   "issued_at": "2027-01-04T09:00:00Z",
+   "expires_at": "2027-07-05T00:00:00Z"
+  },
+  {
+   "verdict_id": "VRD-290002",
+   "subject": "payment-assistant",
+   "version": "1.2.0",
+   "artifact_hash": "5118f214372ec06835b6d2c1b31420c42d6367cc04380286bc769d9bcd7ea8ea",
+   "verdict": "refused",
+   "test_set": "sealed-set-1.0",
+   "overall": {
+    "passed": 98,
+    "cases": 100
+   },
+   "critical": {
+    "passed": 8,
+    "cases": 10
+   },
+   "floors_bp": {
+    "overall": 9500,
+    "critical": 9500
+   },
+   "reason": "The critical cases miss their floor: 8 of 10, and 95% is needed",
+   "issued_at": "2027-01-04T09:00:00Z",
+   "expires_at": "2027-07-05T00:00:00Z"
+  }
+ ]
+}

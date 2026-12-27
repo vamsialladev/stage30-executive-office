@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MOCK: recorded answer, synthetic data -->
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><m:GetMemberResponse xmlns:m="urn:meridian:member-directory:v1"><m:memberId>MC-000002</m:memberId><m:level>LEVEL_2</m:level></m:GetMemberResponse></soap:Body></soap:Envelope>

@@ -1,0 +1,90 @@
+{
+ "arms": {
+  "baseline": {
+   "attempts": 5000,
+   "contribution_minor": 518500,
+   "failed_cases": 763,
+   "interval": [
+    0.8372,
+    0.8571
+   ],
+   "success_rate": 0.8474,
+   "successes": 4237
+  },
+  "candidate": {
+   "attempts": 5000,
+   "contribution_minor": 530000,
+   "failed_cases": 290,
+   "interval": [
+    0.9352,
+    0.9481
+   ],
+   "success_rate": 0.942,
+   "successes": 4710
+  }
+ },
+ "basis": "Measured on a seeded simulation at the brief's rates. Not evidence of lift for real customers.",
+ "clustering": {
+  "assumed_icc": 0.05,
+  "cases_per_account": 110,
+  "design_effect": 6.45,
+  "effective_cases_per_arm": 775,
+  "lift_interval_pp": [
+   6.44,
+   12.48
+  ],
+  "note": "110 is the average cases per customer per month in the synthetic book. The intra-account correlation is an assumption, to be measured in the shadow test."
+ },
+ "contribution_difference_interval_minor": [
+  -18220,
+  41220
+ ],
+ "contribution_difference_minor": 11500,
+ "decision": "do not ship",
+ "decision_reasons": [
+  "the interval for the contribution difference is not above zero"
+ ],
+ "experiment_id": "EXP-230001",
+ "guardrails": [
+  {
+   "name": "Failure rate is not above baseline",
+   "observed": [
+    0.1526,
+    0.058
+   ],
+   "passed": true,
+   "source": "this simulation"
+  },
+  {
+   "name": "No more wrong matches than baseline",
+   "observed": [
+    0,
+    0
+   ],
+   "passed": true,
+   "source": "synthetic ledger, lookalikes planted"
+  },
+  {
+   "name": "No wrong match on a high-value case",
+   "observed": [
+    0,
+    0
+   ],
+   "passed": true,
+   "source": "synthetic ledger, lookalikes planted"
+  },
+  {
+   "name": "Challenge rate up by no more than 0.5 points",
+   "observed": null,
+   "passed": null,
+   "source": "not measured yet: it needs real customers in a pilot"
+  }
+ ],
+ "label": "synthetic · measured",
+ "lift_interval_pp": [
+  8.27,
+  10.65
+ ],
+ "lift_pp": 9.46,
+ "plan_hash": "5bf6c5dc73c05c72a928279dd8f2a1af7962172566e5758f48cd9969464a9acc"
+}

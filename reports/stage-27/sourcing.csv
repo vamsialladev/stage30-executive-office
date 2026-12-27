@@ -1,0 +1,4 @@
+offer,region,allowed,price_protection,reserved_capacity,exit,replacement_time,points of 500,exit_cost_minor,replace_days,label
+Alder Cloud AI (fictional),United States,yes,1,4,3,3,265,3000000,45,synthetic · unverified (assumption)
+Birch Compute (fictional),outside the United States,no,4,4,4,4,,2000000,30,synthetic · unverified (assumption)
+Private hosting,United States,yes,5,3,2,2,315,6000000,60,synthetic · unverified (assumption)

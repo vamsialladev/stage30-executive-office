@@ -1,0 +1,499 @@
+{
+ "record_type": "disputed_exceptions",
+ "records": [
+  {
+   "case_id": "CASE-230901",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230901:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230901",
+     "payload_hash": "3f2ee84f5e096c34e1b12c06617df2e97ae691d91066a65d75e146e545161b6c",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 4200,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230901",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 4200
+  },
+  {
+   "case_id": "CASE-230902",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230902:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230902",
+     "payload_hash": "e5fc5bf48d38c407b78a99330afcd8f8a6e1c39d7fdb62bec2d68c08419327ef",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 18750,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230902",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 18750
+  },
+  {
+   "case_id": "CASE-230903",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230903:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230903",
+     "payload_hash": "0d4defea37354ba501b52521afe9a3731561fed8d5c9203c95e47af1bd14f180",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 61300,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230903",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 61300
+  },
+  {
+   "case_id": "CASE-230904",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230904:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230904",
+     "payload_hash": "e5e9c76673905deb818006f83f3e56a8a797567f1c050a6787f9b25160797340",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 99900,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230904",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 99900
+  },
+  {
+   "case_id": "CASE-230905",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230905:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230905",
+     "payload_hash": "4b57680d9083a1bc152c38b60d05ac4ee4a32b697089d9939a8a1f501a14d2c3",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 125000,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230905",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 125000
+  },
+  {
+   "case_id": "CASE-230906",
+   "currency": "USD",
+   "customer_id": "CUS-000006",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230906:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230906",
+     "payload_hash": "ddb0c9a1b14c00cc854d358dfdc300ee6d2ec43e9d86c7588a5c34866f013d64",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 215500,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230906",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 215500
+  },
+  {
+   "case_id": "CASE-230907",
+   "currency": "USD",
+   "customer_id": "CUS-000007",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230907:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230907",
+     "payload_hash": "c49f3826967c9e14d33c0a98f3c6d21523a843f602212852e28e74fe4e8b169a",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 340000,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230907",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 340000
+  },
+  {
+   "case_id": "CASE-230908",
+   "currency": "USD",
+   "customer_id": "CUS-000008",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230908:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230908",
+     "payload_hash": "99a14e738ec186653d979fd16b5f436b338da441fc3805987acba4240999e474",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 27500,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000008",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230908",
+     "reference": ""
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 27500
+  },
+  {
+   "case_id": "CASE-230909",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230909:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230909",
+     "payload_hash": "614a54c8f54ebc3f07388c54efd97b8df872b106b5b774574d53938411de04d6",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 88000,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230909",
+     "reference": ""
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 88000
+  },
+  {
+   "case_id": "CASE-230910",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230910:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230910",
+     "payload_hash": "a783980383e53051b18547064e1a62b881951514ef2b3f09e6b8cb1db91508cf",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 15600,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230910",
+     "reference": ""
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 15600
+  },
+  {
+   "case_id": "CASE-230911",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230911:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230911",
+     "payload_hash": "e95b9c9be93bdaaada41e59c121a54830f572c9c9adfa5a09855f0d861e3e1c6",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "reversal_without_settlement",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": -42000,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230911",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 42000
+  },
+  {
+   "case_id": "CASE-230912",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-230912:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-230912",
+     "payload_hash": "e84ee777605680736bebba54860d2bc1e233a1615f6ba682c2cfac6cfae3293b",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "fixture": true,
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 73400,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FIXTURE PAYEE",
+     "record_id": "BNK-230912",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 73400
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 23
+}

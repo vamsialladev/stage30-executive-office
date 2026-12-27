@@ -1,0 +1,120 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 21 export: pilot_bridge",
+ "description": "Stage 21: the hotel pilot from hours to cash. Modelled and verified cash are two fields",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 21
+  },
+  "record_type": {
+   "const": "pilot_bridge"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "active",
+     "adoption_bp",
+     "case",
+     "cash_bp",
+     "cost_minor",
+     "currency",
+     "disclosure",
+     "first_year_minor",
+     "hours",
+     "label",
+     "modelled_cash_minor",
+     "origin",
+     "people",
+     "roi_bp",
+     "scenario_id",
+     "time_value_is",
+     "time_value_minor",
+     "verified",
+     "verified_cash_minor"
+    ],
+    "properties": {
+     "active": {
+      "type": "integer"
+     },
+     "adoption_bp": {
+      "type": "integer"
+     },
+     "case": {
+      "type": "string",
+      "minLength": 1
+     },
+     "cash_bp": {
+      "type": "integer"
+     },
+     "cost_minor": {
+      "type": "integer"
+     },
+     "currency": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "first_year_minor": {
+      "type": "integer"
+     },
+     "hours": {
+      "type": "integer"
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1
+     },
+     "modelled_cash_minor": {
+      "type": "integer"
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "people": {
+      "type": "integer"
+     },
+     "roi_bp": {
+      "type": "integer"
+     },
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "time_value_is": {
+      "type": "string",
+      "minLength": 1
+     },
+     "time_value_minor": {
+      "type": "integer"
+     },
+     "verified": {
+      "type": "string",
+      "minLength": 1
+     },
+     "verified_cash_minor": {
+      "type": "null"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

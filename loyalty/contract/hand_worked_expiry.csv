@@ -1,0 +1,11 @@
+case,member_id,last_activity,balance,run_date,expected_expired_points,working
+HX-01,MC-000001,2027-03-15,140,2029-03-14,0,due 2029-03-15; the run is 730 days after the activity because 29 February 2028 lies between; a 730-day rule would wrongly expire 140
+HX-02,MC-000001,2027-03-15,140,2029-03-15,140,due 2029-03-15; the run is on the due date
+HX-03,MC-000003,2028-02-29,310,2030-02-28,310,29 February 2030 does not exist so the due date is 2030-02-28
+HX-04,MC-000003,2028-02-29,310,2030-02-27,0,due 2030-02-28; the run is one day early
+HX-05,MC-000004,2026-02-28,75,2028-02-28,75,28 February 2028 exists so it is the due date; not 29 February
+HX-06,MC-000005,2027-02-10,200,2029-02-10,200,earned 200 on 2027-01-10; redeemed 50 on 2027-02-10; that was reversed on 2028-06-01; a reversal is not activity; due 2029-02-10
+HX-07,MC-000006,2027-05-20,90,2029-02-28,0,earned 90 on 2027-01-05 and 40 on 2027-05-20; the 40 were reversed on 2027-06-01; the reversed earning still counts as activity; due 2029-05-20
+HX-08,MC-000006,2027-05-20,90,2029-05-31,90,same history as HX-07; due 2029-05-20; the run is after it
+HX-09,MC-000008,2026-01-15,-120,2028-06-30,0,due 2028-01-15 but a negative balance is left alone
+HX-10,MC-000009,2026-01-15,0,2028-06-30,0,due 2028-01-15 but a zero balance is left alone

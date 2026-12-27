@@ -1,0 +1,9 @@
+{
+  "scenario": "16", "stage": 26, "name": "generated-code regression",
+  "precondition": "The new service gives the same answers as the old one.",
+  "changed_input": {"patch": "loyalty/contract/patches/generated-change.patch", "written_by": "an AI model, planted on purpose"},
+  "expected": {"verdict": "stopped", "both_services_reconcile": true, "every_difference_named": true,
+               "after_going_back": "ready for approval", "differences_after_going_back": 0, "stopped_run_is_kept": true},
+  "customer_impact": "None. The change never reached a member, because the gate stopped it first.",
+  "recovery": "Go back to the earlier source, run the gate again, and keep the stopped run on record."
+}

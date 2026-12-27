@@ -1,0 +1,70 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 28 outcome counts",
+ "description": "Cases per state.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 28
+  },
+  "record_type": {
+   "const": "outcome_counts"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "origin",
+     "tenant",
+     "status",
+     "state",
+     "count"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "origin": {
+      "const": "synthetic"
+     },
+     "tenant": {
+      "enum": [
+       "t-fins",
+       "t-hosp",
+       "t-como",
+       "t-etec"
+      ]
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "not_measured"
+      ]
+     },
+     "state": {
+      "type": "string",
+      "minLength": 1
+     },
+     "count": {
+      "type": "integer"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

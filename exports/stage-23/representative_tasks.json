@@ -1,0 +1,2194 @@
+{
+ "record_type": "representative_tasks",
+ "records": [
+  {
+   "bank_record": {
+    "amount_minor": 16697,
+    "booked_on": "2027-01-04",
+    "currency": "USD",
+    "customer_id": "CUS-000003",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "HARVEST FABRICS",
+    "record_id": "BNK-000001",
+    "reference": "INV-261118-086"
+   },
+   "expected_b_ids": [
+    "STL-000079"
+   ],
+   "kind": "exact",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 16697,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Fabrics Ltd",
+     "record_id": "STL-000079",
+     "reference": "INV-261118-086"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230001",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 149000,
+    "booked_on": "2027-01-04",
+    "currency": "USD",
+    "customer_id": "CUS-000007",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "REDWOOD FREIGHT",
+    "record_id": "BNK-000002",
+    "reference": "INV-262834-218"
+   },
+   "expected_b_ids": [
+    "STL-000001"
+   ],
+   "kind": "exact",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 149000,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Freight Ltd",
+     "record_id": "STL-000001",
+     "reference": "INV-262834-218"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230002",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 229472,
+    "booked_on": "2027-01-04",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "FALCON HARDWARE",
+    "record_id": "BNK-000003",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000052",
+    "STL-000082"
+   ],
+   "kind": "partial_noref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 94084,
+     "booked_on": "2027-01-03",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Falcon Hardware LLC",
+     "record_id": "STL-000052",
+     "reference": "INV-263653-281"
+    },
+    {
+     "amount_minor": 135388,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Falcon Hardware LLC",
+     "record_id": "STL-000082",
+     "reference": "INV-263653-281"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230003",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 14023,
+    "booked_on": "2027-01-04",
+    "currency": "USD",
+    "customer_id": "CUS-000007",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "COBALT FREIGHT",
+    "record_id": "BNK-000004",
+    "reference": "INV-261586-122"
+   },
+   "expected_b_ids": [
+    "STL-000361"
+   ],
+   "kind": "exact",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 14023,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Freight LLC",
+     "record_id": "STL-000361",
+     "reference": "INV-261586-122"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230004",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 294876,
+    "booked_on": "2027-01-04",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MAPLE FABRICS",
+    "record_id": "BNK-000005",
+    "reference": "INV-261443-111"
+   },
+   "expected_b_ids": [
+    "STL-000101"
+   ],
+   "kind": "exact",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 294876,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Fabrics Inc",
+     "record_id": "STL-000101",
+     "reference": "INV-261443-111"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230005",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 53610,
+    "booked_on": "2027-01-04",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "HARVEST FREIGHT",
+    "record_id": "BNK-000006",
+    "reference": "INV-262262-174"
+   },
+   "expected_b_ids": [
+    "STL-000038"
+   ],
+   "kind": "exact",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 53610,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Freight Ltd",
+     "record_id": "STL-000038",
+     "reference": "INV-262262-174"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230006",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 18581,
+    "booked_on": "2027-01-04",
+    "currency": "USD",
+    "customer_id": "CUS-000005",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "BEACO CONSU",
+    "record_id": "BNK-000007",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000035",
+    "STL-000337"
+   ],
+   "kind": "partial_noref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 11149,
+     "booked_on": "2027-01-03",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Consulting Ltd",
+     "record_id": "STL-000035",
+     "reference": "INV-263692-284"
+    },
+    {
+     "amount_minor": 7432,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Consulting Ltd",
+     "record_id": "STL-000337",
+     "reference": "INV-263692-284"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230007",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 18358,
+    "booked_on": "2027-01-04",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "LAKESHORE PRODUCE",
+    "record_id": "BNK-000008",
+    "reference": "INV-264927-379"
+   },
+   "expected_b_ids": [],
+   "kind": "no_counterpart",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [],
+   "status": "measured",
+   "task_id": "TSK-230008",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 41182,
+    "booked_on": "2027-01-04",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MEADOW LOGISTICS",
+    "record_id": "BNK-000012",
+    "reference": "INV-263380-260"
+   },
+   "expected_b_ids": [
+    "STL-000015"
+   ],
+   "kind": "fee",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 42443,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 1261,
+     "feed": "B",
+     "payee": "Meadow Logistics LLC",
+     "record_id": "STL-000015",
+     "reference": "INV-263380-260"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230009",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 19023,
+    "booked_on": "2027-01-05",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MAPLE PRINTING",
+    "record_id": "BNK-000014",
+    "reference": "INV-265018-386"
+   },
+   "expected_b_ids": [],
+   "kind": "no_counterpart",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [],
+   "status": "measured",
+   "task_id": "TSK-230010",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 22914,
+    "booked_on": "2027-01-05",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "PRAIRIE CONSULTING",
+    "record_id": "BNK-000017",
+    "reference": "INV-263328-256"
+   },
+   "expected_b_ids": [
+    "STL-000369"
+   ],
+   "kind": "fee",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 23629,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 715,
+     "feed": "B",
+     "payee": "Prairie Consulting Inc",
+     "record_id": "STL-000369",
+     "reference": "INV-263328-256"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230011",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 34847,
+    "booked_on": "2027-01-05",
+    "currency": "USD",
+    "customer_id": "CUS-000003",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "STERLING FREIGHT",
+    "record_id": "BNK-000019",
+    "reference": "INV-263536-272"
+   },
+   "expected_b_ids": [
+    "STL-000039",
+    "STL-000297"
+   ],
+   "kind": "partial_ref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 11500,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Sterling Freight LLC",
+     "record_id": "STL-000039",
+     "reference": "INV-263536-272"
+    },
+    {
+     "amount_minor": 23347,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Sterling Freight LLC",
+     "record_id": "STL-000297",
+     "reference": "INV-263536-272"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230012",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 9892,
+    "booked_on": "2027-01-05",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "COBALT KITCHENS",
+    "record_id": "BNK-000025",
+    "reference": "INV-263159-243"
+   },
+   "expected_b_ids": [
+    "STL-000266"
+   ],
+   "kind": "fee",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 10218,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 326,
+     "feed": "B",
+     "payee": "Cobalt Kitchens Inc",
+     "record_id": "STL-000266",
+     "reference": "INV-263159-243"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230013",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 25834,
+    "booked_on": "2027-01-06",
+    "currency": "USD",
+    "customer_id": "CUS-000003",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "HRVST ELCTRC",
+    "record_id": "BNK-000027",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000033"
+   ],
+   "kind": "stripped",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 25834,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Electric Inc",
+     "record_id": "STL-000033",
+     "reference": "INV-263939-303"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230014",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 28906,
+    "booked_on": "2027-01-06",
+    "currency": "USD",
+    "customer_id": "CUS-000003",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "COBALT TEXTILES",
+    "record_id": "BNK-000030",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "no_counterpart",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [],
+   "status": "measured",
+   "task_id": "TSK-230015",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 5750,
+    "booked_on": "2027-01-06",
+    "currency": "USD",
+    "customer_id": "CUS-000003",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MPL FBRCS",
+    "record_id": "BNK-000033",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000426"
+   ],
+   "kind": "stripped",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 5750,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Fabrics Inc",
+     "record_id": "STL-000426",
+     "reference": "INV-264043-311"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230016",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 54669,
+    "booked_on": "2027-01-06",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "RIVERBEND PACKAGING",
+    "record_id": "BNK-000038",
+    "reference": "INV-264537-349"
+   },
+   "expected_b_ids": [],
+   "kind": "duplicate",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 54669,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Riverbend Packaging Co",
+     "record_id": "STL-000314",
+     "reference": "INV-264537-349"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230017",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 84883,
+    "booked_on": "2027-01-06",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "ORCHARD HARDWARE",
+    "record_id": "BNK-000041",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "decoy",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 84883,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Software Co",
+     "record_id": "STL-000164",
+     "reference": "INV-265109-393"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230018",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 75538,
+    "booked_on": "2027-01-07",
+    "currency": "USD",
+    "customer_id": "CUS-000005",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "RDWD FRGHT",
+    "record_id": "BNK-000043",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000020"
+   ],
+   "kind": "ambiguous",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 75538,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Freight Ltd",
+     "record_id": "STL-000020",
+     "reference": "INV-264394-338B"
+    },
+    {
+     "amount_minor": 75538,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Freight Ltd",
+     "record_id": "STL-000116",
+     "reference": "INV-264394-338A"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230019",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 76194,
+    "booked_on": "2027-01-07",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "IRONWOOD HARDWARE",
+    "record_id": "BNK-000044",
+    "reference": "INV-263289-253"
+   },
+   "expected_b_ids": [
+    "STL-000251"
+   ],
+   "kind": "fee",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 78501,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 2307,
+     "feed": "B",
+     "payee": "Ironwood Hardware Inc",
+     "record_id": "STL-000251",
+     "reference": "INV-263289-253"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230020",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 216411,
+    "booked_on": "2027-01-07",
+    "currency": "USD",
+    "customer_id": "CUS-000007",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MAPLE PRINT",
+    "record_id": "BNK-000045",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000166"
+   ],
+   "kind": "ambiguous",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 216411,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Printing LLC",
+     "record_id": "STL-000097",
+     "reference": "INV-264498-346A"
+    },
+    {
+     "amount_minor": 216411,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Printing LLC",
+     "record_id": "STL-000166",
+     "reference": "INV-264498-346B"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230021",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 9035,
+    "booked_on": "2027-01-07",
+    "currency": "USD",
+    "customer_id": "CUS-000005",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "LAKESHORE PRODUCE",
+    "record_id": "BNK-000048",
+    "reference": "INV-263367-259"
+   },
+   "expected_b_ids": [
+    "STL-000364"
+   ],
+   "kind": "fee",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 9336,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 301,
+     "feed": "B",
+     "payee": "Lakeshore Produce Co",
+     "record_id": "STL-000364",
+     "reference": "INV-263367-259"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230022",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 51836,
+    "booked_on": "2027-01-07",
+    "currency": "USD",
+    "customer_id": "CUS-000004",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "BEAC K",
+    "record_id": "BNK-000051",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000030"
+   ],
+   "kind": "stripped",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 51836,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Kitchens Inc",
+     "record_id": "STL-000030",
+     "reference": "INV-264160-320"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230023",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 37713,
+    "booked_on": "2027-01-07",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "HARVEST LOGISTICS",
+    "record_id": "BNK-000052",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000388"
+   ],
+   "kind": "stripped",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 37713,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Logistics Inc",
+     "record_id": "STL-000388",
+     "reference": "INV-264225-325"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230024",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 44833,
+    "booked_on": "2027-01-07",
+    "currency": "USD",
+    "customer_id": "CUS-000006",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "RIVERBEND PACKAGING",
+    "record_id": "BNK-000054",
+    "reference": "INV-263497-269"
+   },
+   "expected_b_ids": [
+    "STL-000229",
+    "STL-000268"
+   ],
+   "kind": "partial_ref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 20624,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Riverbend Packaging Co",
+     "record_id": "STL-000229",
+     "reference": "INV-263497-269"
+    },
+    {
+     "amount_minor": 24209,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Riverbend Packaging Co",
+     "record_id": "STL-000268",
+     "reference": "INV-263497-269"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230025",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 121758,
+    "booked_on": "2027-01-08",
+    "currency": "USD",
+    "customer_id": "CUS-000007",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MEADOW ELECTRIC",
+    "record_id": "BNK-000059",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000342",
+    "STL-000418"
+   ],
+   "kind": "partial_noref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 64531,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Electric LLC",
+     "record_id": "STL-000342",
+     "reference": "INV-263614-278"
+    },
+    {
+     "amount_minor": 57227,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Electric LLC",
+     "record_id": "STL-000418",
+     "reference": "INV-263614-278"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230026",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 28506,
+    "booked_on": "2027-01-08",
+    "currency": "USD",
+    "customer_id": "CUS-000005",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "PRAIRIE CONSULTING",
+    "record_id": "BNK-000062",
+    "reference": "INV-264888-376"
+   },
+   "expected_b_ids": [],
+   "kind": "no_counterpart",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [],
+   "status": "measured",
+   "task_id": "TSK-230027",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 13165,
+    "booked_on": "2027-01-08",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "HARVEST HARDWARE",
+    "record_id": "BNK-000065",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "lookalike",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 13165,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Hardware LLC",
+     "record_id": "STL-000066",
+     "reference": "INV-265135-395"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230028",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 63142,
+    "booked_on": "2027-01-08",
+    "currency": "USD",
+    "customer_id": "CUS-000005",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "REDWO FREIG",
+    "record_id": "BNK-000072",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000160"
+   ],
+   "kind": "stripped",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 63142,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Freight Ltd",
+     "record_id": "STL-000160",
+     "reference": "INV-263874-298"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230029",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 9441,
+    "booked_on": "2027-01-09",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "EVRGRN CNSLTNG",
+    "record_id": "BNK-000076",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000193"
+   ],
+   "kind": "ambiguous",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 9441,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Evergreen Consulting LLC",
+     "record_id": "STL-000193",
+     "reference": "INV-264472-344B"
+    },
+    {
+     "amount_minor": 9441,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Evergreen Consulting LLC",
+     "record_id": "STL-000304",
+     "reference": "INV-264472-344A"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230030",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 20585,
+    "booked_on": "2027-01-10",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "STERLING FREIGHT",
+    "record_id": "BNK-000090",
+    "reference": "INV-264576-352"
+   },
+   "expected_b_ids": [],
+   "kind": "duplicate",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 20585,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Sterling Freight LLC",
+     "record_id": "STL-000288",
+     "reference": "INV-264576-352"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230031",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 180195,
+    "booked_on": "2027-01-10",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "COBAL FREIG",
+    "record_id": "BNK-000092",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000028",
+    "STL-000046"
+   ],
+   "kind": "partial_noref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 124335,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Freight LLC",
+     "record_id": "STL-000028",
+     "reference": "INV-263666-282"
+    },
+    {
+     "amount_minor": 55860,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Freight LLC",
+     "record_id": "STL-000046",
+     "reference": "INV-263666-282"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230032",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 79590,
+    "booked_on": "2027-01-10",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MAPLE SUPPLY",
+    "record_id": "BNK-000101",
+    "reference": "INV-263588-276"
+   },
+   "expected_b_ids": [
+    "STL-000018",
+    "STL-000353"
+   ],
+   "kind": "partial_ref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 48549,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Supply Co",
+     "record_id": "STL-000018",
+     "reference": "INV-263588-276"
+    },
+    {
+     "amount_minor": 31041,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Supply Co",
+     "record_id": "STL-000353",
+     "reference": "INV-263588-276"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230033",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 27933,
+    "booked_on": "2027-01-10",
+    "currency": "USD",
+    "customer_id": "CUS-000006",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "REDWOOD FREIGHT",
+    "record_id": "BNK-000103",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "no_counterpart",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [],
+   "status": "measured",
+   "task_id": "TSK-230034",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 14469,
+    "booked_on": "2027-01-10",
+    "currency": "USD",
+    "customer_id": "CUS-000006",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "CASCADE SUPPLY",
+    "record_id": "BNK-000104",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "decoy",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 14469,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Freight Inc",
+     "record_id": "STL-000312",
+     "reference": "INV-265122-394"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230035",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 40820,
+    "booked_on": "2027-01-11",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "BEACON LOGISTICS",
+    "record_id": "BNK-000114",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000037"
+   ],
+   "kind": "ambiguous",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 40820,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Logistics Co",
+     "record_id": "STL-000037",
+     "reference": "INV-264485-345A"
+    },
+    {
+     "amount_minor": 40820,
+     "booked_on": "2027-01-11",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Logistics Co",
+     "record_id": "STL-000062",
+     "reference": "INV-264485-345B"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230036",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 12806,
+    "booked_on": "2027-01-12",
+    "currency": "USD",
+    "customer_id": "CUS-000004",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "HARVEST HARDWARE",
+    "record_id": "BNK-000128",
+    "reference": "INV-264615-355"
+   },
+   "expected_b_ids": [],
+   "kind": "duplicate",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 12806,
+     "booked_on": "2027-01-11",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Hardware Inc",
+     "record_id": "STL-000340",
+     "reference": "INV-264615-355"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230037",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 50517,
+    "booked_on": "2027-01-12",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "IRONWOOD HARDWARE",
+    "record_id": "BNK-000132",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000274"
+   ],
+   "kind": "ambiguous",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 50517,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Ironwood Hardware Inc",
+     "record_id": "STL-000274",
+     "reference": "INV-264329-333B"
+    },
+    {
+     "amount_minor": 50517,
+     "booked_on": "2027-01-11",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Ironwood Hardware Inc",
+     "record_id": "STL-000376",
+     "reference": "INV-264329-333A"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230038",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 49272,
+    "booked_on": "2027-01-13",
+    "currency": "USD",
+    "customer_id": "CUS-000004",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MAPLE SUPPLY",
+    "record_id": "BNK-000155",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "lookalike",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 49272,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Supply Inc",
+     "record_id": "STL-000017",
+     "reference": "INV-265148-396"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230039",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 61371,
+    "booked_on": "2027-01-13",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "BEACON LOGISTICS",
+    "record_id": "BNK-000156",
+    "reference": "INV-263445-265"
+   },
+   "expected_b_ids": [
+    "STL-000169",
+    "STL-000225"
+   ],
+   "kind": "partial_ref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 35596,
+     "booked_on": "2027-01-11",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Logistics Co",
+     "record_id": "STL-000169",
+     "reference": "INV-263445-265"
+    },
+    {
+     "amount_minor": 25775,
+     "booked_on": "2027-01-13",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Logistics Co",
+     "record_id": "STL-000225",
+     "reference": "INV-263445-265"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230040",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 167778,
+    "booked_on": "2027-01-13",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "HARVEST HARDWARE",
+    "record_id": "BNK-000159",
+    "reference": "INV-263575-275"
+   },
+   "expected_b_ids": [
+    "STL-000117",
+    "STL-000319"
+   ],
+   "kind": "partial_ref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 104023,
+     "booked_on": "2027-01-11",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Hardware Inc",
+     "record_id": "STL-000117",
+     "reference": "INV-263575-275"
+    },
+    {
+     "amount_minor": 63755,
+     "booked_on": "2027-01-13",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Hardware Inc",
+     "record_id": "STL-000319",
+     "reference": "INV-263575-275"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230041",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 50310,
+    "booked_on": "2027-01-13",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "EVERGREEN HARDWARE",
+    "record_id": "BNK-000162",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "lookalike",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 50310,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Evergreen Hardwares Ltd",
+     "record_id": "STL-000173",
+     "reference": "INV-265161-397"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230042",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": -78641,
+    "booked_on": "2027-01-14",
+    "currency": "USD",
+    "customer_id": "CUS-000005",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "BEACON SOFTWARE",
+    "record_id": "BNK-000165",
+    "reference": "INV-264823-371"
+   },
+   "expected_b_ids": [],
+   "kind": "reversal_unpaired",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 78641,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Software Ltd",
+     "record_id": "STL-000149",
+     "reference": "INV-264823-371"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230043",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": -257038,
+    "booked_on": "2027-01-14",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "COBALT FREIGHT",
+    "record_id": "BNK-000182",
+    "reference": "INV-264706-362"
+   },
+   "expected_b_ids": [
+    "STL-000389"
+   ],
+   "kind": "reversal_paired",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 257038,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Freight LLC",
+     "record_id": "STL-000263",
+     "reference": "INV-264706-362"
+    },
+    {
+     "amount_minor": -257038,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Freight LLC",
+     "record_id": "STL-000389",
+     "reference": "INV-264706-362"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230044",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 398445,
+    "booked_on": "2027-01-16",
+    "currency": "USD",
+    "customer_id": "CUS-000003",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MAPLE SUPPLY",
+    "record_id": "BNK-000207",
+    "reference": "INV-264628-356"
+   },
+   "expected_b_ids": [],
+   "kind": "duplicate",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 398445,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Supply Co",
+     "record_id": "STL-000014",
+     "reference": "INV-264628-356"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230045",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 30031,
+    "booked_on": "2027-01-16",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "CASCADE SUPPLY",
+    "record_id": "BNK-000209",
+    "reference": "INV-264602-354"
+   },
+   "expected_b_ids": [],
+   "kind": "duplicate",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 30031,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cascade Supply Co",
+     "record_id": "STL-000212",
+     "reference": "INV-264602-354"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230046",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 87450,
+    "booked_on": "2027-01-16",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "EVERG HARDW",
+    "record_id": "BNK-000213",
+    "reference": ""
+   },
+   "expected_b_ids": [
+    "STL-000214",
+    "STL-000281"
+   ],
+   "kind": "partial_noref",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 55968,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Evergreen Hardware Ltd",
+     "record_id": "STL-000214",
+     "reference": "INV-263601-277"
+    },
+    {
+     "amount_minor": 31482,
+     "booked_on": "2027-01-16",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Evergreen Hardware Ltd",
+     "record_id": "STL-000281",
+     "reference": "INV-263601-277"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230047",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": -53284,
+    "booked_on": "2027-01-16",
+    "currency": "USD",
+    "customer_id": "CUS-000004",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "COBALT KITCHENS",
+    "record_id": "BNK-000223",
+    "reference": "INV-264719-363"
+   },
+   "expected_b_ids": [
+    "STL-000109"
+   ],
+   "kind": "reversal_paired",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": -53284,
+     "booked_on": "2027-01-16",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Kitchens Inc",
+     "record_id": "STL-000109",
+     "reference": "INV-264719-363"
+    },
+    {
+     "amount_minor": 53284,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Kitchens Inc",
+     "record_id": "STL-000356",
+     "reference": "INV-264719-363"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230048",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": -4084,
+    "booked_on": "2027-01-18",
+    "currency": "USD",
+    "customer_id": "CUS-000003",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "BEACON CONSULTING",
+    "record_id": "BNK-000246",
+    "reference": "INV-264732-364"
+   },
+   "expected_b_ids": [
+    "STL-000239"
+   ],
+   "kind": "reversal_paired",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 4084,
+     "booked_on": "2027-01-16",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Consulting Ltd",
+     "record_id": "STL-000190",
+     "reference": "INV-264732-364"
+    },
+    {
+     "amount_minor": -4084,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Consulting Ltd",
+     "record_id": "STL-000239",
+     "reference": "INV-264732-364"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230049",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": -56078,
+    "booked_on": "2027-01-19",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "CASCADE SOFTWARE",
+    "record_id": "BNK-000260",
+    "reference": "INV-264771-367"
+   },
+   "expected_b_ids": [
+    "STL-000132"
+   ],
+   "kind": "reversal_paired",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 56078,
+     "booked_on": "2027-01-17",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cascade Software LLC",
+     "record_id": "STL-000122",
+     "reference": "INV-264771-367"
+    },
+    {
+     "amount_minor": -56078,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cascade Software LLC",
+     "record_id": "STL-000132",
+     "reference": "INV-264771-367"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230050",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 78383,
+    "booked_on": "2027-01-19",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "BEACON KITCHENS",
+    "record_id": "BNK-000269",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "lookalike",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 78383,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Kitchenware Inc",
+     "record_id": "STL-000347",
+     "reference": "INV-265200-400"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230051",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 51314,
+    "booked_on": "2027-01-20",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MAPLE FABRICS",
+    "record_id": "BNK-000281",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "decoy",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 51314,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Falcon Logistics LLC",
+     "record_id": "STL-000425",
+     "reference": "INV-265083-391"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230052",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": -34025,
+    "booked_on": "2027-01-20",
+    "currency": "USD",
+    "customer_id": "CUS-000005",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "NORTHWIND FABRICS",
+    "record_id": "BNK-000287",
+    "reference": "INV-264797-369"
+   },
+   "expected_b_ids": [],
+   "kind": "reversal_unpaired",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 34025,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Northwind Fabrics Ltd",
+     "record_id": "STL-000167",
+     "reference": "INV-264797-369"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230053",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": -16883,
+    "booked_on": "2027-01-21",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "IRONWOOD INTERIORS",
+    "record_id": "BNK-000314",
+    "reference": "INV-264810-370"
+   },
+   "expected_b_ids": [],
+   "kind": "reversal_unpaired",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 16883,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Ironwood Interiors LLC",
+     "record_id": "STL-000012",
+     "reference": "INV-264810-370"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230054",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": -20670,
+    "booked_on": "2027-01-21",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "FALCON HARDWARE",
+    "record_id": "BNK-000316",
+    "reference": "INV-264693-361"
+   },
+   "expected_b_ids": [
+    "STL-000010"
+   ],
+   "kind": "reversal_paired",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": -20670,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Falcon Hardware LLC",
+     "record_id": "STL-000010",
+     "reference": "INV-264693-361"
+    },
+    {
+     "amount_minor": 20670,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Falcon Hardware LLC",
+     "record_id": "STL-000191",
+     "reference": "INV-264693-361"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230055",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 59156,
+    "booked_on": "2027-01-22",
+    "currency": "USD",
+    "customer_id": "CUS-000002",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "MEADOW PRODUCE",
+    "record_id": "BNK-000337",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "lookalike",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 59156,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Produces LLC",
+     "record_id": "STL-000134",
+     "reference": "INV-265187-399"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230056",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": -38770,
+    "booked_on": "2027-01-23",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "REDWOOD CONSULTING",
+    "record_id": "BNK-000345",
+    "reference": "INV-264836-372"
+   },
+   "expected_b_ids": [],
+   "kind": "reversal_unpaired",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 38770,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Consulting Co",
+     "record_id": "STL-000354",
+     "reference": "INV-264836-372"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230057",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 25286,
+    "booked_on": "2027-01-24",
+    "currency": "USD",
+    "customer_id": "CUS-000005",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "RIVERBEND HARDWARE",
+    "record_id": "BNK-000364",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "decoy",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 25286,
+     "booked_on": "2027-01-23",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Orchard Electric Inc",
+     "record_id": "STL-000313",
+     "reference": "INV-265031-387"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230058",
+   "tenant": "t-fins"
+  },
+  {
+   "bank_record": {
+    "amount_minor": 135034,
+    "booked_on": "2027-01-25",
+    "currency": "USD",
+    "customer_id": "CUS-000001",
+    "fee_minor": 0,
+    "feed": "A",
+    "payee": "HARVEST CONSULTING",
+    "record_id": "BNK-000377",
+    "reference": ""
+   },
+   "expected_b_ids": [],
+   "kind": "decoy",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "settlement_records": [
+    {
+     "amount_minor": 135034,
+     "booked_on": "2027-01-23",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Silverleaf Hardware Co",
+     "record_id": "STL-000098",
+     "reference": "INV-265044-388"
+    }
+   ],
+   "status": "measured",
+   "task_id": "TSK-230059",
+   "tenant": "t-fins"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 23
+}

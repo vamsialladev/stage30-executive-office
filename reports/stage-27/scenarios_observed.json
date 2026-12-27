@@ -1,0 +1,64 @@
+{
+ "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+ "passed": 3,
+ "results": [
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "None at once. The service stays the same while the CFO gets a new recommendation.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/19.json",
+   "label": "synthetic · measured",
+   "name": "higher prices",
+   "observed": {
+    "approving_the_old_recommendation": "InvalidState",
+    "change_minor": 17010000,
+    "choice": "E",
+    "ledger_changes": 1,
+    "price_lists": 2,
+    "works": [
+     "E"
+    ]
+   },
+   "passed": true,
+   "recovery": "Compare all options at the new prices and recommend again. At the old budget, local serving fits.",
+   "scenario": "19"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "Some requests are refused and the sender has to try again. Critical ones go to a person.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/20.json",
+   "label": "synthetic · measured",
+   "name": "capacity shortage",
+   "observed": {
+    "limit_an_hour": 300,
+    "normal_refused": 0,
+    "people_for_critical_tasks": 3,
+    "slower_p95": true,
+    "tasks_are_refused": true
+   },
+   "passed": true,
+   "recovery": "Send critical tasks to three people, slow the other senders down, and bring the second worker back.",
+   "scenario": "20"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "None. The quality is good enough either way.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/21.json",
+   "label": "synthetic · measured",
+   "name": "private hosting request",
+   "observed": {
+    "cheaper": "common",
+    "good_enough": true,
+    "private_minor": 39600000,
+    "share_of_the_common_way_minor": 11355000
+   },
+   "passed": true,
+   "recovery": "Say no to private machines for one division. Look again when several divisions move together.",
+   "scenario": "21"
+  }
+ ],
+ "stage": 27,
+ "total": 3
+}

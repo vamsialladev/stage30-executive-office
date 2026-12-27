@@ -1,0 +1,67 @@
+{
+ "passed": 3,
+ "results": [
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "None. The new version waits.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/04.json",
+   "label": "synthetic · measured",
+   "name": "policy change",
+   "observed": {
+    "after_a_better_test": [
+     "approval"
+    ],
+    "after_a_new_review": [],
+    "after_the_change": [
+     "tests",
+     "approval"
+    ],
+    "before": [],
+    "release": "Blocked"
+   },
+   "passed": true,
+   "recovery": "Test again, and have the reviewer approve under the new policy.",
+   "scenario": "04"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "None. The finding came before the release.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/05.json",
+   "label": "synthetic · measured",
+   "name": "audit finding",
+   "observed": {
+    "open_item": [
+     "findings"
+    ],
+    "release_after_fix": "allowed",
+    "release_while_open": "Blocked"
+   },
+   "passed": true,
+   "recovery": "Resolve the finding with its cause and its fix, then release.",
+   "scenario": "05"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "Old notes are deleted, and a customer who asks gets that answer.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/06.json",
+   "label": "synthetic · measured",
+   "name": "retention change",
+   "observed": {
+    "approval_still_covers_it": false,
+    "deleted": 6,
+    "kept": 9,
+    "left_too_old": 0,
+    "too_old_after": 6,
+    "too_old_before": 0
+   },
+   "passed": true,
+   "recovery": "Delete the rows, count what is left, and review the release again.",
+   "scenario": "06"
+  }
+ ],
+ "stage": 22,
+ "total": 3
+}

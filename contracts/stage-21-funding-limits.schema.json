@@ -1,0 +1,95 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 21 export: funding_limits",
+ "description": "Stage 21: the running budget and the funding for change of each division. Stage 25 reads the first",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 21
+  },
+  "record_type": {
+   "const": "funding_limits"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "allocation_minor",
+     "change_funding_minor",
+     "currency",
+     "disclosure",
+     "division",
+     "inputs",
+     "label",
+     "origin",
+     "scenario_id",
+     "what",
+     "why_missing"
+    ],
+    "properties": {
+     "allocation_minor": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "change_funding_minor": {
+      "type": "integer"
+     },
+     "currency": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "division": {
+      "type": "string",
+      "minLength": 1
+     },
+     "inputs": {
+      "type": "string",
+      "minLength": 1
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "what": {
+      "type": "string",
+      "minLength": 1
+     },
+     "why_missing": {
+      "type": [
+       "null",
+       "string"
+      ],
+      "minLength": 1
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

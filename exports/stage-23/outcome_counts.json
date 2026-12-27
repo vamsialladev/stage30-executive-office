@@ -1,0 +1,40 @@
+{
+ "record_type": "outcome_counts",
+ "records": [
+  {
+   "by_state": {
+    "challenged": 1,
+    "corrected": 2,
+    "duplicate_closed": 12,
+    "exception": 30,
+    "in_review": 22,
+    "matched": 318,
+    "resolved": 38,
+    "upheld": 1
+   },
+   "cases": 424,
+   "challenged": 4,
+   "corrected": 2,
+   "currency": "USD",
+   "evidence_id": "EV-230012",
+   "exceptions": 38,
+   "ledger": "one synthetic ledger, one scripted working day",
+   "matched_automatically": 320,
+   "note": "After one scripted working day. The script chose which cases people worked.",
+   "origin": "synthetic",
+   "period": "FY2027",
+   "rejected_rows": 3,
+   "reviewed": 45,
+   "routed_to_review": 66,
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "total_value_minor": 29488286,
+   "unresolved_cases": 53,
+   "unresolved_value_minor": 3239939,
+   "upheld": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 23
+}

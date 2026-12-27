@@ -1,0 +1,19 @@
+{
+ "schema_version": "1.0",
+ "stage": 28,
+ "record_type": "loyalty_cases",
+ "fixture": true,
+ "status": "SIMULATED ONLY",
+ "note": "Stage 28 is not merged yet. This one made-up record stands in for its export and has the same field names. Stage 26 reads only case_id and points, and rewrites the missing credit as a store purchase.",
+ "records": [
+  {
+   "case_id": "CASE-280003",
+   "tenant": "t-hosp",
+   "cause": "failed_posting_job",
+   "state": "credited",
+   "points": 3200,
+   "origin": "synthetic",
+   "fixture": true
+  }
+ ]
+}

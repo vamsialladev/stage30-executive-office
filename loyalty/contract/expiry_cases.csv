@@ -1,0 +1,9 @@
+case,balance,last_activity,run_date,expected_expired_points,why
+X-01,500,2025-01-15,2027-01-31,500,past 24 months
+X-02,500,2025-01-31,2027-01-31,500,exactly 24 months
+X-03,500,2025-02-01,2027-01-31,0,one day short
+X-04,0,2024-01-15,2027-01-31,0,nothing to expire
+X-05,-120,2024-01-15,2027-01-31,0,negative balance is left alone
+X-06,75,2024-02-29,2026-02-28,75,29 February becomes 28 February
+X-07,75,2024-02-29,2026-02-27,0,the day before
+X-08,1,2026-12-31,2027-01-31,0,active last month

@@ -1,0 +1,25 @@
+{
+ "record_type": "policy_versions",
+ "records": [
+  {
+   "in_force_from": "2027-01-04T09:55:00Z",
+   "marks_bp": {
+    "elevated": 9800,
+    "high": 9900,
+    "moderate": 9500
+   },
+   "may_be_excepted": [
+    "monitoring_plan",
+    "vendor_review"
+   ],
+   "origin": "synthetic",
+   "policy_version": "release-policy-1.0",
+   "reason": "First release policy",
+   "review_by": "2027-07-01T00:00:00Z",
+   "scenario_id": "SCN-FY27-BASE",
+   "set_by": "u-group-comm"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 22
+}

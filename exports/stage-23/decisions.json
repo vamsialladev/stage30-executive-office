@@ -1,0 +1,160 @@
+{
+ "record_type": "decisions",
+ "records": [
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Hold the upgrade, and test it unseen on the cases rules cannot decide",
+     "reason": "At $0.65 an attempt both models contribute $5,250 per 5,000 cases. A 4-week shadow test costs $20,491 and settles the two unknowns: the gain on leftovers, and the wrong matches."
+    },
+    {
+     "chosen": false,
+     "name": "Send today's model only the payments rules cannot decide",
+     "reason": "Worth $9,170 a month in cash with no change in quality, if the vendor bills per call. It does not need the new model, so it goes first, as soon as the vendor confirms."
+    },
+    {
+     "chosen": false,
+     "name": "Launch the premium model now, on every case",
+     "reason": "It adds $0 of contribution at the planning rates and -$2,943 a month at measured rates, before one-time costs. It also fails the held-out lookalike test."
+    },
+    {
+     "chosen": false,
+     "name": "Limited pilot once the cost per attempt is $0.59 or less",
+     "reason": "This is the re-open rule, not today's action: the price today is above the trigger."
+    },
+    {
+     "chosen": false,
+     "name": "Drop the candidate model",
+     "reason": "Saves nothing now and gives up an option worth $2,612 to $17,802 a month, depending on the wrong matches."
+    },
+    {
+     "chosen": false,
+     "name": "Change the price instead of the model",
+     "reason": "$5,712 of the premium offer's $6,317 a month comes from the price rise alone, and no customer has been asked. It gets its own test, in DEC-230003."
+    }
+   ],
+   "appeal_owner": "Customer resolution lead (simulated)",
+   "approver": "Head of Product, Ledgerline (simulated)",
+   "customer_impact": "If a payment is matched wrongly, the customer sees it on the case page, challenges it in English or Spanish, and a reviewer who did not make the match decides. The first decision stays on record and the correction is added beside it.",
+   "decision_id": "DEC-230001",
+   "dissent": "The growth lead wanted the premium now for its $6,317 a month. The answer: that gain is a price rise, not a model gain, and it can be tested on its own. The growth lead accepted a dated price test and kept the objection on record that waiting costs a quarter.",
+   "evidence_ids": [
+    "EV-230001",
+    "EV-230002",
+    "EV-230004",
+    "EV-230005",
+    "EV-230006",
+    "EV-230007",
+    "EV-230008",
+    "EV-230016",
+    "EV-230017",
+    "EV-230018"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "guardrails": [
+    "Failure rate not above baseline",
+    "No more wrong matches than baseline",
+    "No wrong match on a case of $2,000 or more",
+    "Challenge rate up by at most 0.5 points"
+   ],
+   "operator": "Reconciliation operations manager (simulated)",
+   "question": "Should Ledgerline sell a more accurate matching model at a premium?",
+   "rationale": "The extra quality is worth exactly what it costs. 324 of 424 test payments were decided by rules alone, so paying for the model on every payment buys nothing on most of them. The controls also hold it: matcher v1.0 fell for every planted lookalike, v1.1 stopped 4 of the 6 and still fell for 2, then fell for 84 of 180 held-out lookalikes it had never seen.",
+   "recommendation": "Hold the upgrade.",
+   "recommender": "Product analytics lead (simulated)",
+   "reopen_trigger": "Break-even is $0.65 an attempt. Re-open for a limited pilot at $0.59 or less, which still pays if the quality gain is at the low end of its range. That range treats payments as independent. The shadow test sets it again, and a pilot also needs no more wrong matches than today. The held-out lookalike test fails that today.",
+   "review_date": "2027-02-15",
+   "rollback_trigger": "In the shadow test nothing reaches a customer, so a wrong match is counted and not rolled back. In a pilot, any guardrail breach stops it the same day: the baseline matcher takes over new payments, and people check the matches the pilot already made.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 23,
+   "supersedes": null,
+   "verdict": "hold",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Run the guided bank-feed onboarding experiment",
+     "reason": "380 of the 400 accounts lost by week four are self-serve. Each point of retention lowers a $333 cost per kept customer."
+    },
+    {
+     "chosen": false,
+     "name": "Spend more on sign-ups",
+     "reason": "Sign-ups already doubled over twelve weeks. More of them would mostly add to the loss."
+    },
+    {
+     "chosen": false,
+     "name": "Cut the self-serve price",
+     "reason": "Nothing in the usage data points at price, and the plan earns only $33 per customer a month."
+    }
+   ],
+   "appeal_owner": "Customer resolution lead (simulated)",
+   "approver": "Head of Product, Ledgerline (simulated)",
+   "customer_impact": "Customers can skip the bank step and keep uploading files. Nobody loses a feature.",
+   "decision_id": "DEC-230002",
+   "dissent": "The finance partner noted that ten points is the size the test can detect, not a forecast, and that first-year value ($36,694) only just covers the $36,000 cost.",
+   "evidence_ids": [
+    "EV-230003",
+    "EV-230009",
+    "EV-230015"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Customer onboarding manager (simulated)",
+   "question": "Where should the next product dollar go: a better model or a better first month?",
+   "rationale": "The loss is concentrated in one segment and most of it is accounts that never got a first reconciled statement. That shows where to look, not why they left, so the answer is a test.",
+   "recommendation": "Run the onboarding experiment.",
+   "recommender": "Product analytics lead (simulated)",
+   "reopen_trigger": "The May review checks safety only. The result needs 16 weeks of sign-ups and 4 weeks of follow-up.",
+   "review_date": "2027-05-10",
+   "rollback_trigger": "Stop if more than 15% of new accounts leave at the bank step.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 23,
+   "supersedes": null,
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Ask first: an opt-in price test at renewal",
+     "reason": "The rise pays unless more than 35% of these 14 customers leave. We have asked none of them."
+    },
+    {
+     "chosen": false,
+     "name": "Raise the price now",
+     "reason": "With this few customers, one or two departures would teach us more than we want to pay for."
+    },
+    {
+     "chosen": false,
+     "name": "Leave prices alone",
+     "reason": "The product does not cover its overhead yet, so price has to be on the table."
+    }
+   ],
+   "appeal_owner": "Customer resolution lead (simulated)",
+   "approver": "Head of Product, Ledgerline (simulated)",
+   "customer_impact": "Nobody is moved to a new price without agreeing to it.",
+   "decision_id": "DEC-230003",
+   "dissent": "Customer success expects renewal talks to get harder. They asked for a script and a floor price.",
+   "evidence_ids": [
+    "EV-230009",
+    "EV-230010"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Customer success manager (simulated)",
+   "question": "Should enterprise customers pay 20% more per resolved case?",
+   "rationale": "Keeping the price test apart from the model test means either answer can be read on its own.",
+   "recommendation": "Test the price separately from the model.",
+   "recommender": "Growth lead (simulated)",
+   "review_date": "2027-04-05",
+   "rollback_trigger": "Stop the test if two customers give notice and name the price.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 23,
+   "supersedes": null,
+   "version": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 23
+}

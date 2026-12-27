@@ -1,0 +1,118 @@
+{
+ "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
+ "code_dirty": false,
+ "code_revision": "540ce0e708f6fc303b1e09851e60fb128445773b",
+ "currency": "USD",
+ "data_version": "ops-1.0",
+ "files": [
+  {
+   "count": 15,
+   "name": "first_path_trace.json",
+   "record_type": "first_path_trace",
+   "sha256": "395b21c4b75419e3824898abeb90035e62aa82017e12641c5636a70a83ef4266"
+  },
+  {
+   "count": 4,
+   "name": "division_summaries.json",
+   "record_type": "division_summaries",
+   "sha256": "a0ef661126e116fbf18ea886492dbe3b4dcecab382423264dbbb67ab53543d1f"
+  },
+  {
+   "count": 120,
+   "name": "loyalty_cases.json",
+   "record_type": "loyalty_cases",
+   "sha256": "7a9dfd27970c4237945782a901051df15b4b4a17a6922ea70de8c4f85af51107"
+  },
+  {
+   "count": 12,
+   "name": "outcome_counts.json",
+   "record_type": "outcome_counts",
+   "sha256": "924553fc16a48f160b91cd4febcaef9ee32d67162eaf7fc367addb73dc31c0e6"
+  },
+  {
+   "count": 24,
+   "name": "representative_tasks.json",
+   "record_type": "representative_tasks",
+   "sha256": "50e5224774d0a10b581dea3486f290c782a2ab388e59741862d50bb44738661a"
+  },
+  {
+   "count": 4,
+   "name": "decisions.json",
+   "record_type": "decisions",
+   "sha256": "0c9bde58fb2ab0090b8754992f1d28b2eb5bd81873fa5d16438d43fde5d297a9"
+  },
+  {
+   "count": 14,
+   "name": "evidence.json",
+   "record_type": "evidence",
+   "sha256": "a0c219c7141c014425e0588ff7d6b801538b0a1bf36e3d8872294d27a8279230"
+  }
+ ],
+ "fixture_inputs": [],
+ "generated_at": "2027-01-04T09:00:00Z",
+ "inputs": [
+  {
+   "code_revision": "5cc78a9d3940197ca2d6823d9fed3b216acbfe32",
+   "files": [
+    {
+     "count": 106,
+     "name": "disputed_exceptions.json",
+     "sha256": "5b7ef250689a27dd0d0442af845856abb9f30e8f51419757c3b6bad754ae5f39"
+    },
+    {
+     "count": 53,
+     "name": "resolution_proposals.json",
+     "sha256": "acd65dc3e9738c4f410d679ab54956956aa7099d5e0412a66d4b3d734bcff958"
+    },
+    {
+     "count": 4,
+     "name": "appeals.json",
+     "sha256": "e85754adedf6c640c46179cc97d46f521900014ab9826926965375228ddfc30a"
+    },
+    {
+     "count": 1,
+     "name": "outcome_counts.json",
+     "sha256": "1b1af11693b30f9633db8edc64ae019aed37ad029b0298189a9f5447e782bc44"
+    },
+    {
+     "count": 59,
+     "name": "representative_tasks.json",
+     "sha256": "40385ba1f138ab17c6c2f7d7d6b151f9e529cc4da44d354c8e7f658e51b6d847"
+    }
+   ],
+   "source": "exports/stage-23",
+   "stage": 23,
+   "status": "real local export"
+  },
+  {
+   "code_revision": "344ff605c9da9d676771da68bd5ea8bfe06e3fa8",
+   "files": [
+    {
+     "count": 29,
+     "name": "action_requests.json",
+     "sha256": "4db1b2491be77701cd606228bcddf8169be4d92b52e999cb41b9246bb6474284"
+    },
+    {
+     "count": 14,
+     "name": "receipts.json",
+     "sha256": "df1649b12beef6b1beac8aa3f37e795c258629ba8ff068d5b82d19ec91dc98c6"
+    },
+    {
+     "count": 48,
+     "name": "recovery_timeline.json",
+     "sha256": "1f655d6b70f26ce46cc86f00f488d21d5923dded828211900e7bacf459af94d4"
+    }
+   ],
+   "source": "exports/stage-24",
+   "stage": 24,
+   "status": "real local export"
+  }
+ ],
+ "period": "FY2027",
+ "policy_version": "s28-policy-1.0",
+ "producer_command": "python -m meridian demo",
+ "scenario_id": "SCN-FY27-BASE",
+ "schema_version": "1.0",
+ "seed": 20270104,
+ "stage": 28
+}

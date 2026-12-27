@@ -1,0 +1,158 @@
+{
+ "inputs": "synthetic · unverified (assumption)",
+ "label": "synthetic · projected",
+ "learning": [
+  {
+   "completed": 0,
+   "completed_but_not_proficient": 0,
+   "enrolled": 1,
+   "proficient": 0,
+   "programme": "Succession exercise: identity service",
+   "skill": "platform",
+   "team": "Platform"
+  },
+  {
+   "completed": 0,
+   "completed_but_not_proficient": 0,
+   "enrolled": 1,
+   "proficient": 0,
+   "programme": "Backend work for data engineers",
+   "skill": "data",
+   "team": "Data"
+  },
+  {
+   "completed": 2,
+   "completed_but_not_proficient": 1,
+   "enrolled": 2,
+   "proficient": 1,
+   "programme": "Release testing for machine learning engineers",
+   "skill": "ml",
+   "team": "Machine learning"
+  }
+ ],
+ "models": [
+  {
+   "divisions_with_their_own_engineers": 0,
+   "label": "synthetic · projected",
+   "largest_unit": 12,
+   "model": "central",
+   "name": "Centralized",
+   "seats": 12,
+   "services": 5,
+   "services_with_a_backup_in_the_unit": 5,
+   "skills_that_rest_on_one_seat": 0,
+   "smallest_unit": 12,
+   "unit_leads_who_must_agree_a_shared_change": 1,
+   "units": 1
+  },
+  {
+   "divisions_with_their_own_engineers": 4,
+   "label": "synthetic · projected",
+   "largest_unit": 3,
+   "model": "federated",
+   "name": "Federated",
+   "seats": 12,
+   "services": 5,
+   "services_with_a_backup_in_the_unit": 5,
+   "skills_that_rest_on_one_seat": 3,
+   "smallest_unit": 3,
+   "unit_leads_who_must_agree_a_shared_change": 4,
+   "units": 4
+  },
+  {
+   "divisions_with_their_own_engineers": 2,
+   "label": "synthetic · projected",
+   "largest_unit": 10,
+   "model": "hub",
+   "name": "Hub-and-spoke",
+   "seats": 12,
+   "services": 5,
+   "services_with_a_backup_in_the_unit": 5,
+   "skills_that_rest_on_one_seat": 2,
+   "smallest_unit": 1,
+   "unit_leads_who_must_agree_a_shared_change": 1,
+   "units": 3
+  },
+  {
+   "divisions_with_their_own_engineers": 0,
+   "label": "synthetic · projected",
+   "largest_unit": 39,
+   "model": "central",
+   "name": "Centralized",
+   "seats": 39,
+   "services": 5,
+   "services_with_a_backup_in_the_unit": 5,
+   "skills_that_rest_on_one_seat": 0,
+   "smallest_unit": 39,
+   "unit_leads_who_must_agree_a_shared_change": 1,
+   "units": 1
+  },
+  {
+   "divisions_with_their_own_engineers": 4,
+   "label": "synthetic · projected",
+   "largest_unit": 10,
+   "model": "federated",
+   "name": "Federated",
+   "seats": 39,
+   "services": 5,
+   "services_with_a_backup_in_the_unit": 5,
+   "skills_that_rest_on_one_seat": 3,
+   "smallest_unit": 9,
+   "unit_leads_who_must_agree_a_shared_change": 4,
+   "units": 4
+  },
+  {
+   "divisions_with_their_own_engineers": 4,
+   "label": "synthetic · projected",
+   "largest_unit": 22,
+   "model": "hub",
+   "name": "Hub-and-spoke",
+   "seats": 39,
+   "services": 5,
+   "services_with_a_backup_in_the_unit": 5,
+   "skills_that_rest_on_one_seat": 0,
+   "smallest_unit": 4,
+   "unit_leads_who_must_agree_a_shared_change": 1,
+   "units": 5
+  }
+ ],
+ "scenario_id": "SCN-FY27-VB69951F1",
+ "stage": 25,
+ "team_health": [
+  {
+   "seats_now": 4,
+   "service_roles_held": 5,
+   "service_roles_per_seat": 1.25,
+   "services_that_rest_on_one_seat": 0,
+   "team": "Platform"
+  },
+  {
+   "seats_now": 2,
+   "service_roles_held": 0,
+   "service_roles_per_seat": 0.0,
+   "services_that_rest_on_one_seat": 0,
+   "team": "Machine learning"
+  },
+  {
+   "seats_now": 2,
+   "service_roles_held": 2,
+   "service_roles_per_seat": 1.0,
+   "services_that_rest_on_one_seat": 0,
+   "team": "Data"
+  },
+  {
+   "seats_now": 2,
+   "service_roles_held": 1,
+   "service_roles_per_seat": 0.5,
+   "services_that_rest_on_one_seat": 0,
+   "team": "Backend services"
+  },
+  {
+   "seats_now": 2,
+   "service_roles_held": 2,
+   "service_roles_per_seat": 1.0,
+   "services_that_rest_on_one_seat": 0,
+   "team": "Quality"
+  }
+ ]
+}

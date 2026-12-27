@@ -1,0 +1,26 @@
+{
+ "active_plan_id": "PLN-250001",
+ "currency": "USD",
+ "files": [
+  {
+   "count": 5,
+   "name": "capacity_plan.json",
+   "record_type": "capacity_plan",
+   "sha256": "2d6cf8337e84022192a3fd587c1cfe7846b8512af9e0eed050053003622650ad"
+  },
+  {
+   "count": 9,
+   "name": "evidence.json",
+   "record_type": "evidence",
+   "sha256": "cd70b0dd93d6d7eec9e3d5f7cb3b5c25288f682f8d5873e32e75b2dec8178057"
+  }
+ ],
+ "fixture": true,
+ "note": "Stage 25 is not merged yet. These are the plans from its prototype, cut down to the fields that Stage 26 reads. The real export replaces them.",
+ "parent_id": "SCN-FY27-BASE",
+ "period": "FY2027",
+ "scenario_id": "SCN-FY27-V18584D72",
+ "schema_version": "1.0",
+ "stage": 25,
+ "status": "SIMULATED ONLY"
+}

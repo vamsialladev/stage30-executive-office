@@ -1,0 +1,71 @@
+{
+ "fixture": true,
+ "record_type": "evidence",
+ "records": [
+  {
+   "evidence_id": "EV-250001",
+   "expires_at": "2027-07-01T00:00:00Z",
+   "origin": "synthetic",
+   "status": "projected",
+   "validity": "current"
+  },
+  {
+   "evidence_id": "EV-250002",
+   "expires_at": "2027-07-01T00:00:00Z",
+   "origin": "synthetic",
+   "status": "projected",
+   "validity": "current"
+  },
+  {
+   "evidence_id": "EV-250003",
+   "expires_at": "2027-07-01T00:00:00Z",
+   "origin": "synthetic",
+   "status": "projected",
+   "validity": "current"
+  },
+  {
+   "evidence_id": "EV-250004",
+   "expires_at": "2027-07-01T00:00:00Z",
+   "origin": "synthetic",
+   "status": "projected",
+   "validity": "current"
+  },
+  {
+   "evidence_id": "EV-250005",
+   "expires_at": "2027-07-01T00:00:00Z",
+   "origin": "synthetic",
+   "status": "projected",
+   "validity": "current"
+  },
+  {
+   "evidence_id": "EV-250006",
+   "expires_at": "2027-07-01T00:00:00Z",
+   "origin": "synthetic",
+   "status": "projected",
+   "validity": "current"
+  },
+  {
+   "evidence_id": "EV-250007",
+   "expires_at": "2027-07-01T00:00:00Z",
+   "origin": "synthetic",
+   "status": "projected",
+   "validity": "current"
+  },
+  {
+   "evidence_id": "EV-250008",
+   "expires_at": "2027-07-01T00:00:00Z",
+   "origin": "synthetic",
+   "status": "projected",
+   "validity": "current"
+  },
+  {
+   "evidence_id": "EV-250009",
+   "expires_at": "2027-07-01T00:00:00Z",
+   "origin": "synthetic",
+   "status": "projected",
+   "validity": "current"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 25
+}

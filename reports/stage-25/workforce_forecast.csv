@@ -1,0 +1,5 @@
+plan,q1_seats,q2_seats,q3_seats,q4_seats,full_year_usd,this_year_usd,ceiling_usd,label
+"39 seats, hired in waves",12,21,30,39,9366000,6801000,9500000,synthetic · projected
+Freeze at 12,12,12,12,12,4128000,4128000,9500000,synthetic · projected
+"Two leave, replaced",12,19,30,39,9366000,6714000,9500000,synthetic · projected
+Two leave in a freeze,12,10,10,10,3740000,3843000,9500000,synthetic · projected

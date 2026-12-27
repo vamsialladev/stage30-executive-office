@@ -1,0 +1,80 @@
+{
+ "criteria": {
+  "exit": 25,
+  "price_protection": 30,
+  "replacement_time": 20,
+  "reserved_capacity": 25
+ },
+ "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+ "label": "synthetic · unverified (assumption)",
+ "most_points": 500,
+ "order": [
+  "private",
+  "alder"
+ ],
+ "rows": [
+  {
+   "allowed": true,
+   "attempt_minor": 40,
+   "exit_cost_minor": 3000000,
+   "id": "alder",
+   "kind": "hosted API",
+   "name": "Alder Cloud AI (fictional)",
+   "notice_days": 30,
+   "points": 265,
+   "price_cap_bp": null,
+   "region": "United States",
+   "replace_days": 45,
+   "reserved_capacity_minor": 2400000,
+   "scores": {
+    "exit": 3,
+    "price_protection": 1,
+    "replacement_time": 3,
+    "reserved_capacity": 4
+   },
+   "why_out": null
+  },
+  {
+   "allowed": false,
+   "attempt_minor": 30,
+   "exit_cost_minor": 2000000,
+   "id": "birch",
+   "kind": "hosted API",
+   "name": "Birch Compute (fictional)",
+   "notice_days": 90,
+   "points": null,
+   "price_cap_bp": 1000,
+   "region": "outside the United States",
+   "replace_days": 30,
+   "reserved_capacity_minor": 1200000,
+   "scores": {
+    "exit": 4,
+    "price_protection": 4,
+    "replacement_time": 4,
+    "reserved_capacity": 4
+   },
+   "why_out": "It works outside the United States, and our data must stay in the United States"
+  },
+  {
+   "allowed": true,
+   "attempt_minor": null,
+   "exit_cost_minor": 6000000,
+   "id": "private",
+   "kind": "our own machines",
+   "name": "Private hosting",
+   "notice_days": 365,
+   "points": 315,
+   "price_cap_bp": 0,
+   "region": "United States",
+   "replace_days": 60,
+   "reserved_capacity_minor": 0,
+   "scores": {
+    "exit": 2,
+    "price_protection": 5,
+    "replacement_time": 2,
+    "reserved_capacity": 3
+   },
+   "why_out": null
+  }
+ ]
+}

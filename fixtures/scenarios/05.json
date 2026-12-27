@@ -1,0 +1,18 @@
+{
+ "scenario": "05",
+ "stage": 22,
+ "name": "audit finding",
+ "precondition": "Version 1.1.0 is approved. The auditor finds that nobody can show who may read the notes.",
+ "changed_input": {
+  "severity": "serious"
+ },
+ "expected": {
+  "release_while_open": "Blocked",
+  "open_item": [
+   "findings"
+  ],
+  "release_after_fix": "allowed"
+ },
+ "customer_impact": "None. The finding came before the release.",
+ "recovery": "Resolve the finding with its cause and its fix, then release."
+}

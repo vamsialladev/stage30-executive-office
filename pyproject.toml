@@ -1,0 +1,47 @@
+[project]
+name = "stage30-executive-office"
+version = "1.0.0"
+description = "The AI budget falls 30% and prices rise 75%. What should the board fund, pause or retire? One page where every total opens down to its records. Fictional company, synthetic data, simulated board."
+requires-python = ">=3.11"
+classifiers = ["License :: Other/Proprietary License", "Private :: Do Not Upload"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-xdist>=3", "ruff>=0.6", "pip-audit>=2.7", "jsonschema>=4.20"]
+browser = ["playwright>=1.45"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["meridian*"]
+
+[tool.setuptools.package-data]
+"meridian.web" = ["static/*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "S", "C4", "SIM"]
+ignore = ["S101", "S311", "S608"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S105", "S106", "S603", "S607", "S310"]
+"meridian/web/pages*.py" = ["E501"]  # HTML templates read better unwrapped
+"meridian/stages/s25_decisions.py" = ["E501"]  # whole sentences
+"meridian/stages/s27_decisions.py" = ["E501"]
+"meridian/stages/s21_*.py" = ["E501"]  # whole sentences and tables
+"meridian/stages/s30_*.py" = ["E501"]
+"meridian/web/stage30.py" = ["E501"]
+"tests/*/test_s30_*.py" = ["E501"]
+"tests/contracts/test_stage_30_export.py" = ["E501"]
+"tests/browser/test_board_pages.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+markers = ["browser: needs Playwright and Chromium"]
+addopts = "-ra"

@@ -1,0 +1,4 @@
+# The Results Explorer (explorer/streamlit_app.py): what a host installs for it. A host reads the requirements file
+# beside the app first. The app reads committed files only: no model, no key, no database.
+# Pinned with ~= (patch updates only). The rest of this repository has no runtime dependencies.
+streamlit~=1.68.0

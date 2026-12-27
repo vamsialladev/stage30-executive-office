@@ -1,0 +1,48 @@
+{
+ "label": "synthetic · measured",
+ "stage": 25,
+ "steps": [
+  {
+   "detail": "it costs $9,560,000 in a full year and $6,852,500 this year. The full year is $60,000 over the $9,500,000 ceiling",
+   "result": "refused",
+   "step": "The Director tries to adopt 40 positions",
+   "ts": "2027-01-04T09:00:00Z"
+  },
+  {
+   "detail": "every critical service needs an owner and a different backup. SVC-05 Identity and guest-data access: no backup",
+   "result": "refused",
+   "step": "The Director tries to adopt 39 positions",
+   "ts": "2027-01-04T09:00:00Z"
+  },
+  {
+   "detail": "cover_named",
+   "result": "done",
+   "step": "The operations lead names POS-04 as backup for identity",
+   "ts": "2027-01-04T09:00:00Z"
+  },
+  {
+   "detail": "plan_adopted",
+   "result": "done",
+   "step": "The Director adopts 39 positions",
+   "ts": "2027-01-04T09:01:00Z"
+  },
+  {
+   "detail": "you recommended this, so somebody else must decide it",
+   "result": "refused",
+   "step": "The Director tries to approve their own plan",
+   "ts": "2027-01-04T09:02:00Z"
+  },
+  {
+   "detail": "approved",
+   "result": "done",
+   "step": "The CTO approves the owners and backups",
+   "ts": "2027-01-04T09:02:00Z"
+  },
+  {
+   "detail": "right_handed_over",
+   "result": "done",
+   "step": "The CTO hands the acquisition decision to an acting CTO from 1 February",
+   "ts": "2027-01-04T09:03:00Z"
+  }
+ ]
+}

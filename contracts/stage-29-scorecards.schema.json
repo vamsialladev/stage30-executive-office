@@ -1,0 +1,339 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 29 scorecards",
+ "description": "Every run with its counts, the invalid ones included. The answers are made up, so no rate is the accuracy of a model.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 29
+  },
+  "record_type": {
+   "const": "scorecards"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "origin",
+     "run_id",
+     "subject",
+     "version",
+     "set_id",
+     "set_hash",
+     "rule_version",
+     "status",
+     "invalidated_reason",
+     "overall",
+     "critical",
+     "other",
+     "by_kind",
+     "by_language",
+     "wrong",
+     "no_answer",
+     "unsupported",
+     "attempt_cost_minor",
+     "currency",
+     "latency_ms",
+     "judged",
+     "reasons",
+     "report_sha256",
+     "label",
+     "disclosure"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "origin": {
+      "const": "synthetic"
+     },
+     "run_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "subject": {
+      "type": "string",
+      "minLength": 1
+     },
+     "version": {
+      "type": "string",
+      "pattern": "^[0-9]+[.][0-9]+[.][0-9]+$"
+     },
+     "set_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "set_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "rule_version": {
+      "type": "string",
+      "minLength": 1
+     },
+     "status": {
+      "enum": [
+       "current",
+       "invalidated"
+      ]
+     },
+     "invalidated_reason": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "overall": {
+      "type": "object",
+      "required": [
+       "passed",
+       "cases",
+       "interval_bp"
+      ],
+      "properties": {
+       "passed": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "cases": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "interval_bp": {
+        "anyOf": [
+         {
+          "type": "null"
+         },
+         {
+          "type": "array",
+          "items": {
+           "type": "integer",
+           "minimum": 0,
+           "maximum": 10000
+          },
+          "minItems": 2,
+          "maxItems": 2
+         }
+        ]
+       }
+      },
+      "additionalProperties": false
+     },
+     "critical": {
+      "type": "object",
+      "required": [
+       "passed",
+       "cases",
+       "interval_bp"
+      ],
+      "properties": {
+       "passed": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "cases": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "interval_bp": {
+        "anyOf": [
+         {
+          "type": "null"
+         },
+         {
+          "type": "array",
+          "items": {
+           "type": "integer",
+           "minimum": 0,
+           "maximum": 10000
+          },
+          "minItems": 2,
+          "maxItems": 2
+         }
+        ]
+       }
+      },
+      "additionalProperties": false
+     },
+     "other": {
+      "type": "object",
+      "required": [
+       "passed",
+       "cases",
+       "interval_bp"
+      ],
+      "properties": {
+       "passed": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "cases": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "interval_bp": {
+        "anyOf": [
+         {
+          "type": "null"
+         },
+         {
+          "type": "array",
+          "items": {
+           "type": "integer",
+           "minimum": 0,
+           "maximum": 10000
+          },
+          "minItems": 2,
+          "maxItems": 2
+         }
+        ]
+       }
+      },
+      "additionalProperties": false
+     },
+     "by_kind": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "object",
+       "required": [
+        "passed",
+        "cases",
+        "interval_bp"
+       ],
+       "properties": {
+        "passed": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "cases": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "interval_bp": {
+         "anyOf": [
+          {
+           "type": "null"
+          },
+          {
+           "type": "array",
+           "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+           },
+           "minItems": 2,
+           "maxItems": 2
+          }
+         ]
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "by_language": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "object",
+       "required": [
+        "passed",
+        "cases",
+        "interval_bp"
+       ],
+       "properties": {
+        "passed": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "cases": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "interval_bp": {
+         "anyOf": [
+          {
+           "type": "null"
+          },
+          {
+           "type": "array",
+           "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000
+           },
+           "minItems": 2,
+           "maxItems": 2
+          }
+         ]
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "wrong": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "no_answer": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "unsupported": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "attempt_cost_minor": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "currency": {
+      "const": "USD"
+     },
+     "latency_ms": {
+      "type": "null"
+     },
+     "judged": {
+      "enum": [
+       "allowed",
+       "refused"
+      ]
+     },
+     "reasons": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     },
+     "report_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "additionalProperties": false
+   },
+   "minItems": 1
+  }
+ }
+}

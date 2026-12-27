@@ -1,0 +1,30 @@
+{
+ "scenario": "27",
+ "stage": 29,
+ "name": "language disparity",
+ "precondition": "Made-up counts for two languages. No Spanish case was written, and only the rule is tested.",
+ "changed_input": {
+  "en": [
+   79,
+   80
+  ],
+  "es": [
+   17,
+   20
+  ]
+ },
+ "expected": {
+  "overall": [
+   96,
+   100
+  ],
+  "gap_bp": 1375,
+  "judged": "refused",
+  "reasons": [
+   "The languages are 13.75 points apart, and 5 is the most"
+  ],
+  "without_the_language_rule": "allowed"
+ },
+ "customer_impact": "Spanish-speaking customers would get more wrong suggestions, and the average would hide it.",
+ "recovery": "Send Spanish notes to a person until both languages are within five points."
+}

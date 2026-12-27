@@ -1,0 +1,11 @@
+{
+  "scenario": "07", "stage": 23, "name": "low retention",
+  "precondition": "Baseline cohorts. Self-serve activation 42%, weekly loss after activation 15%.",
+  "changed_input": {"cohorts": {"activation": {"enterprise": 0.95, "midmarket": 0.80, "selfserve": 0.25},
+                                "weekly_leave_activated": {"enterprise": 0.010, "midmarket": 0.035, "selfserve": 0.250}}},
+  "expected": {"registration_growing": true, "week4_falls": true, "largest_loss_segment": "selfserve",
+               "acquisition_pays_back": false, "response": "pause paid self-serve sign-ups and run the onboarding experiment",
+               "interviews_cited": 0},
+  "customer_impact": "Current customers keep their plan. New self-serve customers are offered help connecting a bank feed.",
+  "recovery": "Restart paid sign-ups when week-four retention is high enough for lifetime contribution to exceed the cost per kept customer."
+}

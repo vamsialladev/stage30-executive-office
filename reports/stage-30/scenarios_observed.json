@@ -1,0 +1,69 @@
+{
+ "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company.",
+ "passed": 3,
+ "results": [
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "None. It is about our own numbers.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/28.json",
+   "label": "synthetic · measured",
+   "name": "a challenged saving",
+   "observed": {
+    "after_minor": 73000000,
+    "before_minor": 115000000,
+    "new_version": 2,
+    "old_version_approved": "InvalidState",
+    "same_after_three_times": true,
+    "still_on_record": [
+     "FIN-300002"
+    ]
+   },
+   "passed": true,
+   "recovery": "The CFO withdraws the entry. The page gets a new version, and the old one stays readable.",
+   "scenario": "28"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "A customer waits a little longer, because an analyst picks the reason.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/29.json",
+   "label": "synthetic · measured",
+   "name": "a model is retired",
+   "observed": {
+    "owner": "Payments operations manager (simulated)",
+    "planned": [
+     "AST-220002"
+    ],
+    "with_both": "allowed",
+    "without_a_place_for_the_work": "NotFeasible",
+    "without_an_owner": "InvalidRequest"
+   },
+   "passed": true,
+   "recovery": "One transition owner, a last day, and a named place for the work.",
+   "scenario": "29"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "No customer gets a refund that nobody looked at.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/30.json",
+   "label": "synthetic · measured",
+   "name": "a demand for full automation",
+   "observed": {
+    "answer": "no",
+    "every_reason_has_evidence": true,
+    "stages_that_say_no": [
+     24,
+     29,
+     22
+    ]
+   },
+   "passed": true,
+   "recovery": "The agent keeps drafting. The page says what has to change before the question is asked again.",
+   "scenario": "30"
+  }
+ ],
+ "stage": 30,
+ "total": 3
+}

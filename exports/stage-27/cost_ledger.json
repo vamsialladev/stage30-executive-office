@@ -1,0 +1,223 @@
+{
+ "record_type": "cost_ledger",
+ "records": [
+  {
+   "amount_minor": 22680000,
+   "by_product": [
+    {
+     "amount_minor": 9450000,
+     "name": "Payment dispute assistant",
+     "product": "P-03",
+     "share_bp": 4167
+    },
+    {
+     "amount_minor": 7560000,
+     "name": "Invoice checking",
+     "product": "P-04",
+     "share_bp": 3333
+    },
+    {
+     "amount_minor": 5670000,
+     "name": "Guest request drafts",
+     "product": "P-05",
+     "share_bp": 2500
+    }
+   ],
+   "cost_category": "api_calls",
+   "currency": "USD",
+   "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+   "entry_id": "FIN-270001",
+   "evidence_id": "EV-270001",
+   "kind": "forecast",
+   "label": "synthetic · projected",
+   "option": "D",
+   "origin": "synthetic",
+   "owner": "Head of platform (simulated)",
+   "period": "FY2027",
+   "scenario_id": "SCN-FY27-GROUP",
+   "what": "approved plan"
+  },
+  {
+   "amount_minor": 4800000,
+   "by_product": [
+    {
+     "amount_minor": 2000000,
+     "name": "Payment dispute assistant",
+     "product": "P-03",
+     "share_bp": 4167
+    },
+    {
+     "amount_minor": 1600000,
+     "name": "Invoice checking",
+     "product": "P-04",
+     "share_bp": 3333
+    },
+    {
+     "amount_minor": 1200000,
+     "name": "Guest request drafts",
+     "product": "P-05",
+     "share_bp": 2500
+    }
+   ],
+   "cost_category": "infrastructure",
+   "currency": "USD",
+   "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+   "entry_id": "FIN-270002",
+   "evidence_id": "EV-270001",
+   "kind": "forecast",
+   "label": "synthetic · projected",
+   "option": "D",
+   "origin": "synthetic",
+   "owner": "Head of platform (simulated)",
+   "period": "FY2027",
+   "scenario_id": "SCN-FY27-GROUP",
+   "what": "approved plan"
+  },
+  {
+   "amount_minor": 5400000,
+   "by_product": [
+    {
+     "amount_minor": 2250000,
+     "name": "Payment dispute assistant",
+     "product": "P-03",
+     "share_bp": 4167
+    },
+    {
+     "amount_minor": 1800000,
+     "name": "Invoice checking",
+     "product": "P-04",
+     "share_bp": 3333
+    },
+    {
+     "amount_minor": 1350000,
+     "name": "Guest request drafts",
+     "product": "P-05",
+     "share_bp": 2500
+    }
+   ],
+   "cost_category": "support",
+   "currency": "USD",
+   "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+   "entry_id": "FIN-270003",
+   "evidence_id": "EV-270001",
+   "kind": "forecast",
+   "label": "synthetic · projected",
+   "option": "D",
+   "origin": "synthetic",
+   "owner": "Head of platform (simulated)",
+   "period": "FY2027",
+   "scenario_id": "SCN-FY27-GROUP",
+   "what": "approved plan"
+  },
+  {
+   "amount_minor": 12000000,
+   "by_product": [
+    {
+     "amount_minor": 5000000,
+     "name": "Payment dispute assistant",
+     "product": "P-03",
+     "share_bp": 4167
+    },
+    {
+     "amount_minor": 4000000,
+     "name": "Invoice checking",
+     "product": "P-04",
+     "share_bp": 3333
+    },
+    {
+     "amount_minor": 3000000,
+     "name": "Guest request drafts",
+     "product": "P-05",
+     "share_bp": 2500
+    }
+   ],
+   "cost_category": "review",
+   "currency": "USD",
+   "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+   "entry_id": "FIN-270004",
+   "evidence_id": "EV-270001",
+   "kind": "forecast",
+   "label": "synthetic · projected",
+   "option": "D",
+   "origin": "synthetic",
+   "owner": "Head of platform (simulated)",
+   "period": "FY2027",
+   "scenario_id": "SCN-FY27-GROUP",
+   "what": "approved plan"
+  },
+  {
+   "amount_minor": 540000,
+   "by_product": [
+    {
+     "amount_minor": 225000,
+     "name": "Payment dispute assistant",
+     "product": "P-03",
+     "share_bp": 4167
+    },
+    {
+     "amount_minor": 180000,
+     "name": "Invoice checking",
+     "product": "P-04",
+     "share_bp": 3333
+    },
+    {
+     "amount_minor": 135000,
+     "name": "Guest request drafts",
+     "product": "P-05",
+     "share_bp": 2500
+    }
+   ],
+   "cost_category": "egress",
+   "currency": "USD",
+   "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+   "entry_id": "FIN-270005",
+   "evidence_id": "EV-270001",
+   "kind": "forecast",
+   "label": "synthetic · projected",
+   "option": "D",
+   "origin": "synthetic",
+   "owner": "Head of platform (simulated)",
+   "period": "FY2027",
+   "scenario_id": "SCN-FY27-GROUP",
+   "what": "approved plan"
+  },
+  {
+   "amount_minor": 17010000,
+   "by_product": [
+    {
+     "amount_minor": 7087500,
+     "name": "Payment dispute assistant",
+     "product": "P-03",
+     "share_bp": 4167
+    },
+    {
+     "amount_minor": 5670000,
+     "name": "Invoice checking",
+     "product": "P-04",
+     "share_bp": 3333
+    },
+    {
+     "amount_minor": 4252500,
+     "name": "Guest request drafts",
+     "product": "P-05",
+     "share_bp": 2500
+    }
+   ],
+   "cost_category": "api_calls",
+   "currency": "USD",
+   "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+   "entry_id": "FIN-270006",
+   "evidence_id": "EV-270003",
+   "kind": "forecast",
+   "label": "synthetic · projected",
+   "option": "D",
+   "origin": "synthetic",
+   "owner": "Head of platform (simulated)",
+   "period": "FY2027",
+   "scenario_id": "SCN-FY27-VCB97C9A5",
+   "what": "price change in the stress test"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 27
+}

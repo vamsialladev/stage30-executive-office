@@ -1,0 +1,162 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 30 export: headlines",
+ "description": "Stage 30: each total with the records that add up to it. value is null when it is not available or does not add up",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 30
+  },
+  "record_type": {
+   "const": "headlines"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "added_up",
+     "dataset_id",
+     "disclosure",
+     "id",
+     "label",
+     "note",
+     "of",
+     "oldest_days",
+     "origin",
+     "rows",
+     "state",
+     "title",
+     "unit",
+     "value",
+     "why"
+    ],
+    "properties": {
+     "added_up": {
+      "type": "integer"
+     },
+     "dataset_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1
+     },
+     "note": {
+      "type": "string",
+      "minLength": 1
+     },
+     "of": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "oldest_days": {
+      "type": "integer"
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "rows": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "amount",
+        "evidence",
+        "evidence_id",
+        "file",
+        "record_id",
+        "stage",
+        "status",
+        "what"
+       ],
+       "properties": {
+        "amount": {
+         "type": "integer"
+        },
+        "evidence": {
+         "type": "string",
+         "minLength": 1
+        },
+        "evidence_id": {
+         "type": "string",
+         "pattern": "^(EV)-[0-9]{6}$"
+        },
+        "file": {
+         "type": "string",
+         "minLength": 1
+        },
+        "note": {
+         "type": "string",
+         "minLength": 1
+        },
+        "record_id": {
+         "type": "string",
+         "minLength": 1
+        },
+        "stage": {
+         "type": "integer"
+        },
+        "status": {
+         "type": "string",
+         "minLength": 1
+        },
+        "what": {
+         "type": "string",
+         "minLength": 1
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "state": {
+      "type": "string",
+      "minLength": 1
+     },
+     "title": {
+      "type": "string",
+      "minLength": 1
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1
+     },
+     "value": {
+      "type": "integer"
+     },
+     "why": {
+      "type": [
+       "null",
+       "string"
+      ],
+      "minLength": 1
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

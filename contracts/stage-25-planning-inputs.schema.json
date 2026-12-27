@@ -1,0 +1,93 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 25 export: planning_inputs",
+ "description": "Producer: Stage 25. The made-up inputs behind every figure. Always synthetic and unverified, with the note assumption.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 25
+  },
+  "record_type": {
+   "const": "planning_inputs"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "input",
+     "name",
+     "value",
+     "unit",
+     "source",
+     "why",
+     "range",
+     "origin",
+     "status",
+     "note",
+     "value_in_the_adopted_plan"
+    ],
+    "properties": {
+     "input": {
+      "type": "string",
+      "minLength": 1
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "value": {
+      "type": "integer"
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1
+     },
+     "source": {
+      "enum": [
+       "brief",
+       "chosen for this stage"
+      ]
+     },
+     "why": {
+      "type": "string",
+      "minLength": 1
+     },
+     "range": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "origin": {
+      "const": "synthetic"
+     },
+     "status": {
+      "const": "unverified"
+     },
+     "note": {
+      "const": "assumption"
+     },
+     "value_in_the_adopted_plan": {
+      "type": "integer"
+     }
+    },
+    "additionalProperties": false
+   },
+   "minItems": 1
+  }
+ },
+ "additionalProperties": false
+}

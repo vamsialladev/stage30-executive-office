@@ -1,0 +1,106 @@
+{
+ "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
+ "code_dirty": false,
+ "code_revision": "2aa24865261446549fa8b307490bea579be006f1",
+ "currency": "USD",
+ "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
+ "files": [
+  {
+   "count": 100,
+   "name": "funding_decision.json",
+   "record_type": "funding_decision",
+   "sha256": "e6fd0f0826906d9322974cb3540e9f632f2d3e860740a5386aca19c7ec3b7c5c"
+  },
+  {
+   "count": 3,
+   "name": "portfolio_summary.json",
+   "record_type": "portfolio_summary",
+   "sha256": "00ea1689176aed9b8c452ccb24e1402272193d14b334f6e3578681b538b20228"
+  },
+  {
+   "count": 2,
+   "name": "pilot_bridge.json",
+   "record_type": "pilot_bridge",
+   "sha256": "0d851aa73f7009373f13c4dd140be551423df397ce76a8f3121369e9dec419bd"
+  },
+  {
+   "count": 5,
+   "name": "consolidated_benefits.json",
+   "record_type": "consolidated_benefits",
+   "sha256": "931044a2d555890e1d64c93718b188f7808f82f3436154dfecb5e58cf8fbe5d8"
+  },
+  {
+   "count": 4,
+   "name": "funding_limits.json",
+   "record_type": "funding_limits",
+   "sha256": "cd60441434404d3df1e08e0056186fb7ba98107db7aadf4a79966a0df67aa058"
+  },
+  {
+   "count": 4,
+   "name": "decisions.json",
+   "record_type": "decisions",
+   "sha256": "4009cfd7edf74c9721aef4cd7299ba3fdf3c31915af63d38039066760e6049ae"
+  },
+  {
+   "count": 12,
+   "name": "evidence.json",
+   "record_type": "evidence",
+   "sha256": "018b5b4f639872df2aca9a40c1af227ee3d6a335d4b24ed3b849dba34d83a957"
+  }
+ ],
+ "fixture_inputs": [],
+ "generated_at": "2027-01-04T09:00:00Z",
+ "inputs": [
+  {
+   "code_revision": "5cc78a9d3940197ca2d6823d9fed3b216acbfe32",
+   "files": [
+    {
+     "count": 1,
+     "name": "outcome_counts.json",
+     "sha256": "1b1af11693b30f9633db8edc64ae019aed37ad029b0298189a9f5447e782bc44"
+    }
+   ],
+   "source": "exports/stage-23",
+   "stage": 23,
+   "status": "real local export"
+  },
+  {
+   "code_revision": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "files": [
+    {
+     "count": 6,
+     "name": "cost_ledger.json",
+     "sha256": "cc4230775acd612237bef8bc0d643f266b1f23c7edc355c8586d61c0c789123f"
+    },
+    {
+     "count": 12,
+     "name": "unit_costs.json",
+     "sha256": "48c2639b61e99f5f9ed5900b98c753c9cfae1b12dbd963f67409f64a36cded50"
+    }
+   ],
+   "source": "exports/stage-27",
+   "stage": 27,
+   "status": "real local export"
+  },
+  {
+   "code_revision": "540ce0e708f6fc303b1e09851e60fb128445773b",
+   "files": [
+    {
+     "count": 12,
+     "name": "outcome_counts.json",
+     "sha256": "924553fc16a48f160b91cd4febcaef9ee32d67162eaf7fc367addb73dc31c0e6"
+    }
+   ],
+   "source": "exports/stage-28",
+   "stage": 28,
+   "status": "real local export"
+  }
+ ],
+ "period": "FY2027",
+ "policy_version": "funding-rule-1.0",
+ "producer_command": "python -m meridian demo",
+ "scenario_id": "SCN-FY27-BASE",
+ "schema_version": "1.0",
+ "seed": 20270104,
+ "stage": 21
+}

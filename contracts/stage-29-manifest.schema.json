@@ -1,0 +1,167 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 29 export manifest",
+ "description": "inputs lists what was read from Stages 22, 23, 24 and 28.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "stage",
+  "schema_version",
+  "scenario_id",
+  "period",
+  "currency",
+  "boundary",
+  "generated_at",
+  "code_revision",
+  "producer_command",
+  "inputs",
+  "fixture_inputs",
+  "files"
+ ],
+ "properties": {
+  "stage": {
+   "const": 29
+  },
+  "schema_version": {
+   "const": "1.0"
+  },
+  "scenario_id": {
+   "type": "string",
+   "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+  },
+  "period": {
+   "type": "string",
+   "minLength": 1
+  },
+  "currency": {
+   "const": "USD"
+  },
+  "boundary": {
+   "type": "string",
+   "minLength": 1
+  },
+  "generated_at": {
+   "type": "string",
+   "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+  },
+  "code_revision": {
+   "type": "string",
+   "minLength": 1
+  },
+  "producer_command": {
+   "type": "string",
+   "minLength": 1
+  },
+  "fixture_inputs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "file",
+     "replace_with_stage"
+    ],
+    "properties": {
+     "file": {
+      "type": "string",
+      "minLength": 1
+     },
+     "replace_with_stage": {
+      "type": "integer"
+     }
+    }
+   },
+   "minItems": 0
+  },
+  "files": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "record_type",
+     "count",
+     "sha256"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "record_type": {
+      "type": "string",
+      "minLength": 1
+     },
+     "count": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     }
+    }
+   },
+   "minItems": 5
+  },
+  "inputs": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "stage",
+     "source",
+     "status",
+     "files"
+    ],
+    "properties": {
+     "stage": {
+      "enum": [
+       22,
+       23,
+       24,
+       28
+      ]
+     },
+     "source": {
+      "type": "string",
+      "minLength": 1
+     },
+     "status": {
+      "enum": [
+       "real local export",
+       "incomplete"
+      ]
+     },
+     "files": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "name",
+        "count",
+        "sha256"
+       ],
+       "properties": {
+        "name": {
+         "type": "string",
+         "minLength": 1
+        },
+        "count": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "sha256": {
+         "type": "string",
+         "pattern": "^[0-9a-f]{64}$"
+        }
+       },
+       "additionalProperties": false
+      },
+      "minItems": 0
+     }
+    }
+   }
+  }
+ }
+}

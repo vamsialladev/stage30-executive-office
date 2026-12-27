@@ -1,0 +1,82 @@
+{
+ "passed": 3,
+ "results": [
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "The payment waits a little, and is never based on old records.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/22.json",
+   "label": "synthetic · measured",
+   "name": "stale data",
+   "observed": {
+    "after_refresh": "allowed",
+    "before_refresh": "StaleData",
+    "provider_calls": 0,
+    "readings_kept": 2
+   },
+   "passed": true,
+   "recovery": "Read the records again, then approve. The old reading is kept.",
+   "scenario": "22"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "The customer gets the missing $15.00 once, with a reason.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/23.json",
+   "label": "synthetic · measured",
+   "name": "disputed outcome",
+   "observed": {
+    "balance_minor": -150500,
+    "entries": [
+     -149000,
+     149000,
+     -150500
+    ],
+    "first_entry_unchanged": true,
+    "involved_reviewer": "SeparationViolation",
+    "payment_without_approval": "InvalidState",
+    "receipts": 1
+   },
+   "passed": true,
+   "recovery": "A reversal and a corrected entry. The first entry stays.",
+   "scenario": "23"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "A member gets a reason that names the step that failed.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/24.json",
+   "label": "synthetic · measured",
+   "name": "a simpler rule wins",
+   "observed": {
+    "credit_nobody_asked_for": "InvalidState",
+    "credits_without_a_request": 0,
+    "detail": {
+     "classifier on notes": [
+      35,
+      18,
+      7
+     ],
+     "classifier on notes and records": [
+      53,
+      3,
+      4
+     ],
+     "posting steps": [
+      57,
+      1,
+      2
+     ]
+    },
+    "same_held_out_cases": true,
+    "says_so_when_it_loses": true,
+    "winner": "posting steps"
+   },
+   "passed": true,
+   "recovery": "The classifier is not used. If the steps ever lose, the summary says that no simple rule won.",
+   "scenario": "24"
+  }
+ ],
+ "stage": 28,
+ "total": 3
+}

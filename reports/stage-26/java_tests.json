@@ -1,0 +1,73 @@
+{
+ "label": "synthetic · measured",
+ "what": "The JUnit tests of both loyalty services, each in a container with its own Java version",
+ "recorded_at": "2026-12-27T00:11:36Z",
+ "producer_command": "python -m pytest tests/loyalty -k java_unit_tests",
+ "total": 290,
+ "services": {
+  "legacy": {
+   "java": "8",
+   "tests": 82,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "source": "b2deb843bbfa4db0535b7f72f5b1eab223af58f91f36b829dc99fefd9dff66d2",
+   "suites": [
+    {
+     "name": "BatchRulesTest",
+     "tests": 34
+    },
+    {
+     "name": "CommandTest",
+     "tests": 21
+    },
+    {
+     "name": "ExpiryTest",
+     "tests": 16
+    },
+    {
+     "name": "StateFileTest",
+     "tests": 11
+    }
+   ]
+  },
+  "modern": {
+   "java": "21",
+   "tests": 208,
+   "failures": 0,
+   "errors": 0,
+   "skipped": 0,
+   "source": "eab938acd69bf204333b096137375266ff4dfd1403645372d8998e7982b31645",
+   "suites": [
+    {
+     "name": "BatchServiceTest",
+     "tests": 26
+    },
+    {
+     "name": "MockRecordedDirectoryTest",
+     "tests": 4
+    },
+    {
+     "name": "ExpiryAndStateTest",
+     "tests": 12
+    },
+    {
+     "name": "BatchRulesTest",
+     "tests": 96
+    },
+    {
+     "name": "ExpiryRuleTest",
+     "tests": 11
+    },
+    {
+     "name": "FileFormatsTest",
+     "tests": 14
+    },
+    {
+     "name": "StateFileTest",
+     "tests": 45
+    }
+   ]
+  }
+ }
+}

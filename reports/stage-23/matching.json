@@ -1,0 +1,184 @@
+{
+ "baseline": {
+  "analyst_review": 66,
+  "auto_matched": 320,
+  "by_kind": {
+   "ambiguous": {
+    "cases": 16,
+    "false_match": 0,
+    "needs_person": 16,
+    "resolved": 0
+   },
+   "decoy": {
+    "cases": 8,
+    "false_match": 0,
+    "needs_person": 8,
+    "resolved": 0
+   },
+   "duplicate": {
+    "cases": 12,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 12
+   },
+   "exact": {
+    "cases": 264,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 264
+   },
+   "fee": {
+    "cases": 24,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 24
+   },
+   "lookalike": {
+    "cases": 6,
+    "false_match": 0,
+    "needs_person": 6,
+    "resolved": 0
+   },
+   "no_counterpart": {
+    "cases": 14,
+    "false_match": 0,
+    "needs_person": 14,
+    "resolved": 0
+   },
+   "partial_noref": {
+    "cases": 8,
+    "false_match": 0,
+    "needs_person": 8,
+    "resolved": 0
+   },
+   "partial_ref": {
+    "cases": 12,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 12
+   },
+   "reversal_paired": {
+    "cases": 8,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 8
+   },
+   "reversal_unpaired": {
+    "cases": 4,
+    "false_match": 0,
+    "needs_person": 4,
+    "resolved": 0
+   },
+   "stripped": {
+    "cases": 48,
+    "false_match": 0,
+    "needs_person": 36,
+    "resolved": 12
+   }
+  },
+  "cases": 424,
+  "ceiling_cases": 376,
+  "decided_by_rules": 324,
+  "exceptions": 38,
+  "false_match_value_minor": 0,
+  "false_matches": 0,
+  "high_value_false_matches": 0,
+  "label": "synthetic · measured",
+  "model_version": "matcher-baseline-1.0",
+  "needs_person": 92,
+  "needs_person_value_minor": 5010595,
+  "resolved": 332,
+  "resolved_rate": 0.783
+ },
+ "candidate": {
+  "analyst_review": 40,
+  "auto_matched": 354,
+  "by_kind": {
+   "ambiguous": {
+    "cases": 16,
+    "false_match": 0,
+    "needs_person": 16,
+    "resolved": 0
+   },
+   "decoy": {
+    "cases": 8,
+    "false_match": 0,
+    "needs_person": 8,
+    "resolved": 0
+   },
+   "duplicate": {
+    "cases": 12,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 12
+   },
+   "exact": {
+    "cases": 264,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 264
+   },
+   "fee": {
+    "cases": 24,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 24
+   },
+   "lookalike": {
+    "cases": 6,
+    "false_match": 0,
+    "needs_person": 6,
+    "resolved": 0
+   },
+   "no_counterpart": {
+    "cases": 14,
+    "false_match": 0,
+    "needs_person": 14,
+    "resolved": 0
+   },
+   "partial_noref": {
+    "cases": 8,
+    "false_match": 0,
+    "needs_person": 8,
+    "resolved": 0
+   },
+   "partial_ref": {
+    "cases": 12,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 12
+   },
+   "reversal_paired": {
+    "cases": 8,
+    "false_match": 0,
+    "needs_person": 0,
+    "resolved": 8
+   },
+   "reversal_unpaired": {
+    "cases": 4,
+    "false_match": 0,
+    "needs_person": 4,
+    "resolved": 0
+   },
+   "stripped": {
+    "cases": 48,
+    "false_match": 0,
+    "needs_person": 2,
+    "resolved": 46
+   }
+  },
+  "cases": 424,
+  "ceiling_cases": 376,
+  "decided_by_rules": 324,
+  "exceptions": 30,
+  "false_match_value_minor": 0,
+  "false_matches": 0,
+  "high_value_false_matches": 0,
+  "label": "synthetic · measured",
+  "model_version": "matcher-candidate-1.1",
+  "needs_person": 58,
+  "needs_person_value_minor": 3352345,
+  "resolved": 366,
+  "resolved_rate": 0.8632
+ }
+}

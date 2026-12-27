@@ -1,0 +1,28 @@
+{
+ "note": "Every value is a made-up planning input for a fictional bank (origin synthetic). The rules are illustrative internal rules, not legal ones.",
+ "data_version": "govdata-1.0",
+ "policy_version": "release-policy-1.0",
+ "subject": "payment-assistant",
+ "purpose": "suggest a dispute reason to an analyst",
+ "policy": {
+  "version": "release-policy-1.0",
+  "marks_bp": {
+   "moderate": 9500,
+   "elevated": 9800,
+   "high": 9900
+  },
+  "review_by": "2027-07-01T00:00:00Z",
+  "approval_days": 90,
+  "may_be_excepted": [
+   "monitoring_plan",
+   "vendor_review"
+  ],
+  "longest_exception_days": 30
+ },
+ "decision_rights": {
+  "recommends": "u-group-eng",
+  "approves": "u-group-risk",
+  "operates": "u-group-ops",
+  "hears_appeals": "u-group-comm"
+ }
+}

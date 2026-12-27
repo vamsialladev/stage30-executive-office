@@ -1,0 +1,18 @@
+{
+ "fixture": true,
+ "schema_version": "1.0",
+ "scenario_id": "SCN-FY27-BASE",
+ "period": "FY2027",
+ "currency": "USD",
+ "origin": "synthetic",
+ "status": "unverified",
+ "note": "assumption",
+ "record_type": "funding_limits",
+ "replace_with_stage": 21,
+ "records": [
+  {
+   "division": "Enterprise Technology",
+   "allocation_minor": 1000000000
+  }
+ ]
+}

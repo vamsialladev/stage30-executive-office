@@ -1,0 +1,10 @@
+{
+ "case_id": "CASE-280003",
+ "fixture": false,
+ "line": 30,
+ "member_id": "MC-000006",
+ "points": 3200,
+ "source": "exports/stage-28/loyalty_cases.json",
+ "status": "real local export",
+ "txn_id": "T-00030"
+}

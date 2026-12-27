@@ -1,0 +1,47 @@
+library,version,group,direct,license,license_from,bytes,sha256,known_flaws
+HikariCP,7.1.0,com.zaxxer,no,"The Apache Software License, Version 2.0",own Maven file,172996,2be45c641b841e81df87292e181f2c203500c5f0e9a1676f135927387f3cf40b,none found 2026-12-26
+checker-qual,3.55.1,org.checkerframework,no,The MIT License,own Maven file,241885,857658c8bdcbff794949a8d9922f88d63ee3751c203c7cd7d21ea97f9e745288,none found 2026-12-26
+commons-logging,1.4.0,commons-logging,no,Apache-2.0,parent apache,75828,d175dbd751dd782a63bde28c7a039520e971f25e84b79c19b8435edc3603e0dc,none found 2026-12-26
+flyway-core,12.11.0,org.flywaydb,no,"Apache License, Version 2.0",parent flyway-parent,809726,34c9696e6fd4ebae87ba36e021fa491dfcb853c72e8dbe3e4177da22a1e9eacc,none found 2026-12-26
+flyway-database-postgresql,12.11.0,org.flywaydb,yes,"Apache License, Version 2.0",parent flyway-parent,50806,38836ae3d6851869e7235d5e2093c0eb4c45b97507b625de5cc38701f56a0439,none found 2026-12-26
+jackson-annotations,2.21,com.fasterxml.jackson.core,no,"The Apache Software License, Version 2.0",own Maven file,82104,53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b,none found 2026-12-26
+jackson-core,3.1.9,tools.jackson.core,no,"The Apache Software License, Version 2.0",own Maven file,610183,dc6e0d853415795ada57874748af9bbe48ac20d402f8d327368569fa1732ddb6,none found 2026-12-26
+jackson-databind,3.1.9,tools.jackson.core,no,"The Apache Software License, Version 2.0",own Maven file,1961638,925583a256e5be730f9b58b86c76f63ab25f26e1a43ff52544de60418653a229,none found 2026-12-26
+jakarta.annotation-api,3.0.0,jakarta.annotation,no,EPL 2.0 / GPL2 w/ CPE,own Maven file,26378,b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2,none found 2026-12-26
+jspecify,1.0.1,org.jspecify,no,"The Apache License, Version 2.0",own Maven file,3064,070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66,none found 2026-12-26
+jul-to-slf4j,2.0.20,org.slf4j,no,MIT,parent slf4j-bom,6345,062249d0677a0e08039120a2292a8db064c69d04282bf562af2e54c53ff06976,none found 2026-12-26
+log4j-api,2.26.1,org.apache.logging.log4j,no,Apache-2.0,own Maven file,351428,f1810a4704ccce019d02bba029dc02a4f2ac0c997f647b465e7d409c1927f822,none found 2026-12-26
+log4j-to-slf4j,2.26.1,org.apache.logging.log4j,no,Apache-2.0,own Maven file,24196,6b10bc838a3c773b3fd02979c7ef4e7a443371fa89bda4415d89099bbee224df,none found 2026-12-26
+logback-classic,1.6.8,ch.qos.logback,no,EPL-2.0 / LGPL-2.1-only,parent logback-parent,311241,3fb623a3dd20bcc00790616165a0d53b40b3a7407d78e56d985ad3a7bd1d2ef0,none found 2026-12-26
+logback-core,1.6.8,ch.qos.logback,no,EPL-2.0 / LGPL-2.1-only,parent logback-parent,654301,dc59a732c3fcb60b9a5df01c459a705fccf7dbe3b4858267265ffc72706685fa,none found 2026-12-26
+micrometer-commons,1.18.1,io.micrometer,no,"The Apache Software License, Version 2.0",own Maven file,51342,d01cbe477254327d478c7b830240a25500d63a409893dd1c6b080c012b1160c5,none found 2026-12-26
+micrometer-observation,1.18.1,io.micrometer,no,"The Apache Software License, Version 2.0",own Maven file,84297,cbb7900c87820e8d86908b88b2e9132cd3ab72c4d5fa64454c226912683563d5,none found 2026-12-26
+postgresql,42.7.15,org.postgresql,yes,BSD-2-Clause,own Maven file,1223422,9776fca62dfc84f312d5c1aff9791f6f3cf56d518a8eca4a3a8dca7a95ef8881,none found 2026-12-26
+slf4j-api,2.0.20,org.slf4j,no,MIT,parent slf4j-bom,70255,7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439,none found 2026-12-26
+snakeyaml,2.7,org.yaml,no,"Apache License, Version 2.0",own Maven file,332460,2e194eba45a67dee19a4e272f4a04b18de8054e9f598b094382f6dae0b0e4b5e,none found 2026-12-26
+spring-aop,7.1.1,org.springframework,no,"Apache License, Version 2.0",own Maven file,430093,5df8b5560545306fa31afeab4439491772faee6774e22f815f823e1482161df4,none found 2026-12-26
+spring-beans,7.1.1,org.springframework,no,"Apache License, Version 2.0",own Maven file,951291,62abcf01b50bfbec2833e4a20feb81ba7a0115716b20f6e1b3e5bbbdafd3481b,none found 2026-12-26
+spring-boot,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,1399377,c1871a30b4b2ee99281e4beb1edddc429182e59991523774b3fad30f39850e7f,none found 2026-12-26
+spring-boot-autoconfigure,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,379440,7d4ee86a4419b322bf9a54fc68543f02302c5c7a247c8b2cbd7778e084e5ffcb,none found 2026-12-26
+spring-boot-flyway,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,79403,dd1997207b5d538b67df1610ca5f601133a6eadbfbe1cac451acfe6490552a41,none found 2026-12-26
+spring-boot-http-converter,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,51266,52e88a70cfd06fffc129e1efc3280dfe1586dbdcffcb81a9755b2fb5f4c98e31,none found 2026-12-26
+spring-boot-jackson,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,84930,514380571a85f316c83d810e1c77e6edc738dae2fc6a97099d0a474c948f704c,none found 2026-12-26
+spring-boot-jarmode-tools,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0","spring-boot-loader-tools, which contains it",64769,7ebb25da59261abfaa2d5eafe3440f60b45ec74fd1d324fba5bffc5afb08c8a4,none found 2026-12-26
+spring-boot-jdbc,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,209810,0976b7dbe40b8173caa6700a79b7bb6d9886a5a4ef166179c50b590d0fd7dfc3,none found 2026-12-26
+spring-boot-persistence,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,18460,f3299bc9cc76763c422aeea0619a4a9dada0f5d515c3ec977f368a7738a41c6b,none found 2026-12-26
+spring-boot-servlet,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,49479,521d9f36c4feb1c7ef3cfdb672a78f413e7847b5d92ac0c2bb5aed647944e1c6,none found 2026-12-26
+spring-boot-sql,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,38497,2b312ff03d726f5983ebc650dd6411f0fa06b21fea8c4b468238e366931f6f55,none found 2026-12-26
+spring-boot-tomcat,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,136868,554efe0c0fc5d873785f15a4bc9cce5c4e7efd19bee5a9254deb5103b5645f7d,none found 2026-12-26
+spring-boot-transaction,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,23453,c6bcf50777381dfb21320f630af7417ad90ceba679986fb96e38ce298ebd0b5e,none found 2026-12-26
+spring-boot-web-server,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,188351,bf5d0e1b3bd2a76b3d5e94aa7b83dba2c3902f8fc94f16b41212961c4753f6cb,none found 2026-12-26
+spring-boot-webmvc,4.2.1,org.springframework.boot,no,"Apache License, Version 2.0",own Maven file,177695,84a9021d0aeecd3b1bdf6851f20aee6d9c0a3e81755f204974808109b216ad99,none found 2026-12-26
+spring-context,7.1.1,org.springframework,no,"Apache License, Version 2.0",own Maven file,1409905,94981c5460f843a749400816b367f2d6f8d73a3f46b84c594ac5b8fe280a8d41,none found 2026-12-26
+spring-core,7.1.1,org.springframework,no,"Apache License, Version 2.0",own Maven file,2075088,a3509bf54dddca757288445a9866f60eead836685884344bc3be8419a3764b62,none found 2026-12-26
+spring-expression,7.1.1,org.springframework,no,"Apache License, Version 2.0",own Maven file,331630,b52dd08738d00c169f8dafe74aab192f68815dce47c59b7a3e95e692e7fd97b9,none found 2026-12-26
+spring-jdbc,7.1.1,org.springframework,no,"Apache License, Version 2.0",own Maven file,491363,079b3325743d3049d4a03af81eb68db0994d08489246f0845614c09790507858,none found 2026-12-26
+spring-tx,7.1.1,org.springframework,no,"Apache License, Version 2.0",own Maven file,291686,a921da9f3c51d6a75b6e5ef63bac2666346f366e0f6c7df9fbb37bd83156d246,none found 2026-12-26
+spring-web,7.1.1,org.springframework,no,"Apache License, Version 2.0",own Maven file,2309832,9435f94c2060143380c8a83537fb65ca3e93212d8d60197d4c84cb56b1e0ce95,none found 2026-12-26
+spring-webmvc,7.1.1,org.springframework,no,"Apache License, Version 2.0",own Maven file,1101526,d9f40e13f6481472ba3af66f723c6b8d7aadbae36a60ceb6976668394b527cb6,none found 2026-12-26
+tomcat-embed-core,11.0.30,org.apache.tomcat.embed,no,"Apache License, Version 2.0",own Maven file,3726531,0743278a16033d44e83f70dd26f5a7cfad2d8d7f6068c76cfc3201c89a1323a9,none found 2026-12-26
+tomcat-embed-el,11.0.30,org.apache.tomcat.embed,no,"Apache License, Version 2.0",own Maven file,276407,86efcb8abd3a2aba0abafc8cf970fe83a4cbaa74ea81d80e5a55b32a38046396,none found 2026-12-26
+tomcat-embed-websocket,11.0.30,org.apache.tomcat.embed,no,"Apache License, Version 2.0",own Maven file,297402,0c3ec8f4da2fb0235c9d95b2043f08e6966233cb1bc93264fe58a685e37ef0e9,none found 2026-12-26

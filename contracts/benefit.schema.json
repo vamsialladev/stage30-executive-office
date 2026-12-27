@@ -1,0 +1,40 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Benefit",
+ "description": "One owner. A duplicate fingerprint is rejected.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "benefit_id",
+  "owner",
+  "initiative_id",
+  "type",
+  "fingerprint"
+ ],
+ "properties": {
+  "benefit_id": {
+   "type": "string",
+   "pattern": "^BEN-[0-9]{6}$"
+  },
+  "owner": {
+   "type": "string",
+   "minLength": 1
+  },
+  "initiative_id": {
+   "type": "string",
+   "pattern": "^INI-[0-9]{6}$"
+  },
+  "type": {
+   "enum": [
+    "time_released",
+    "cash_saved",
+    "revenue",
+    "cost_avoided"
+   ]
+  },
+  "fingerprint": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  }
+ }
+}

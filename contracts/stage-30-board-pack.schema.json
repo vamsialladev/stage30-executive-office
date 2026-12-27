@@ -1,0 +1,215 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 30 export: board_pack",
+ "description": "Stage 30: every version of the board page. An older version stays as it was written",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 30
+  },
+  "record_type": {
+   "const": "board_pack"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "dataset_id",
+     "decided_by",
+     "disclosure",
+     "dissent",
+     "gaps",
+     "headlines",
+     "integrated",
+     "items",
+     "origin",
+     "owner",
+     "recommendation",
+     "review_date",
+     "scenario_id",
+     "state",
+     "version"
+    ],
+    "properties": {
+     "dataset_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "decided_by": {
+      "type": [
+       "null",
+       "string"
+      ],
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "dissent": {
+      "type": "string",
+      "minLength": 1
+     },
+     "gaps": {
+      "type": "integer"
+     },
+     "headlines": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "id",
+        "label",
+        "of",
+        "state",
+        "title",
+        "unit",
+        "value"
+       ],
+       "properties": {
+        "id": {
+         "type": "string",
+         "minLength": 1
+        },
+        "label": {
+         "type": "string",
+         "minLength": 1
+        },
+        "of": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "state": {
+         "type": "string",
+         "minLength": 1
+        },
+        "title": {
+         "type": "string",
+         "minLength": 1
+        },
+        "unit": {
+         "type": "string",
+         "minLength": 1
+        },
+        "value": {
+         "type": "integer"
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "integrated": {
+      "type": "boolean"
+     },
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "action",
+        "amount_minor",
+        "can_decide",
+        "decision_id",
+        "owner",
+        "stages",
+        "until",
+        "what",
+        "why_not"
+       ],
+       "properties": {
+        "action": {
+         "type": "string",
+         "minLength": 1
+        },
+        "amount_minor": {
+         "type": [
+          "integer",
+          "null"
+         ]
+        },
+        "can_decide": {
+         "type": "boolean"
+        },
+        "decision_id": {
+         "type": "string",
+         "pattern": "^(DEC)-[0-9]{6}$"
+        },
+        "owner": {
+         "type": "string",
+         "minLength": 1
+        },
+        "stages": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "until": {
+         "type": [
+          "null",
+          "string"
+         ],
+         "minLength": 1
+        },
+        "what": {
+         "type": "string",
+         "minLength": 1
+        },
+        "why_not": {
+         "type": [
+          "null",
+          "string"
+         ],
+         "minLength": 1
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "owner": {
+      "type": "string",
+      "minLength": 1
+     },
+     "recommendation": {
+      "type": "string",
+      "minLength": 1
+     },
+     "review_date": {
+      "type": "string",
+      "minLength": 1
+     },
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "state": {
+      "type": "string",
+      "minLength": 1
+     },
+     "version": {
+      "type": "integer"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

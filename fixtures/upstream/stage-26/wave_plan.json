@@ -1,0 +1,27 @@
+{
+ "fixture": true,
+ "schema_version": "1.0",
+ "scenario_id": "SCN-FY27-BASE",
+ "period": "FY2027",
+ "currency": "USD",
+ "origin": "synthetic",
+ "status": "unverified",
+ "note": "assumption",
+ "replace_with_stage": 26,
+ "about": "SIMULATED ONLY. A stand-in until Stage 26 is merged. Typed by hand after the open pull request of Stage 26. Nothing here was measured in this repository.",
+ "record_type": "wave_plan",
+ "records": [
+  {
+   "plan_id": "PLN-250001",
+   "active": true,
+   "what_happens": "Every member is on the new service by year-end. The old one is not retired yet.",
+   "retirement": "Not this year. The capacity plan has no engineer-weeks for it.",
+   "evidence_id": "EV-260001",
+   "status": "unverified",
+   "note": "assumption",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "tenant": "t-etec"
+  }
+ ]
+}

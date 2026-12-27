@@ -1,0 +1,29 @@
+{
+ "scenario": "14",
+ "stage": 25,
+ "name": "hiring freeze",
+ "precondition": "39 funded seats planned, 12 filled",
+ "changed_input": {
+  "freeze_from": 2
+ },
+ "expected": {
+  "year_end_seats": 12,
+  "moved": {
+   "OBJ-05": 3,
+   "OBJ-06": "after FY2027",
+   "OBJ-07": "after FY2027",
+   "OBJ-08": "after FY2027"
+  },
+  "protected_kept": [
+   "OBJ-01",
+   "OBJ-02",
+   "OBJ-03"
+  ],
+  "standby": {
+   "OBJ-03": {
+    "qa": 2.4
+   }
+  }
+ },
+ "recovery": "Agree the QA help in advance, deliver work in the listed order, and restart each objective when its missing weeks are back"
+}

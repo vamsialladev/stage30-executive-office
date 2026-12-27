@@ -1,0 +1,73 @@
+{
+ "note": "Everything here is made up. The figures of the divisions, the internal charges, the three invoices, the company to buy and the rules of the board belong to a fictional group.",
+ "data_version": "group-figures-1.0",
+ "policy_version": "board-rules-1.0",
+ "ceilings_minor": {"before": 5000000000, "after": 3500000000},
+ "divisions": [
+  {"name": "Hospitality", "tenant": "t-hosp", "revenue_k": 420000, "expense_k": 371000},
+  {"name": "Financial Services", "tenant": "t-fins", "revenue_k": 260000, "expense_k": 214000},
+  {"name": "Enterprise Technology", "tenant": "t-etec", "revenue_k": 90000, "expense_k": 98000},
+  {"name": "Commerce & Operations", "tenant": "t-como", "revenue_k": 230000, "expense_k": 203000}
+ ],
+ "charges": [
+  {"id": "IC-01", "from": "Enterprise Technology", "to": "Hospitality", "what": "Shared systems", "billed_k": 7000, "paid_k": 7000},
+  {"id": "IC-02", "from": "Enterprise Technology", "to": "Financial Services", "what": "Shared systems", "billed_k": 5000, "paid_k": 5000},
+  {"id": "IC-03", "from": "Enterprise Technology", "to": "Commerce & Operations", "what": "Shared systems", "billed_k": 10000, "paid_k": 10000},
+  {"id": "IC-04", "from": "Financial Services", "to": "Hospitality", "what": "Payment handling", "billed_k": 1000, "paid_k": 1000},
+  {"id": "IC-05", "from": "Financial Services", "to": "Enterprise Technology", "what": "Payment handling", "billed_k": 1000, "paid_k": 1000},
+  {"id": "IC-06", "from": "Financial Services", "to": "Commerce & Operations", "what": "Payment handling", "billed_k": 2000, "paid_k": 2000},
+  {"id": "IC-07", "from": "Commerce & Operations", "to": "Hospitality", "what": "Supplies", "billed_k": 1000, "paid_k": 1000},
+  {"id": "IC-08", "from": "Commerce & Operations", "to": "Financial Services", "what": "Supplies", "billed_k": 1000, "paid_k": 1000},
+  {"id": "IC-09", "from": "Commerce & Operations", "to": "Enterprise Technology", "what": "Supplies", "billed_k": 1000, "paid_k": 1000}
+ ],
+ "savings": [
+  {"benefit_id": "BEN-300001", "entry_id": "FIN-300001", "evidence_id": "EV-300101", "owner": "Hospitality finance partner (simulated)", "division": "Hospitality", "process": "phone routing contract", "metric": "contract ended", "document": "INV-3001", "amount_minor": 48000000, "invoice_period": "FY2027"},
+  {"benefit_id": "BEN-300002", "entry_id": "FIN-300002", "evidence_id": "EV-300102", "owner": "Commerce finance partner (simulated)", "division": "Commerce & Operations", "process": "second data store licence", "metric": "licence not renewed", "document": "INV-3002", "amount_minor": 42000000, "invoice_period": "FY2026"},
+  {"benefit_id": "BEN-300003", "entry_id": "FIN-300003", "evidence_id": "EV-300103", "owner": "Technology finance partner (simulated)", "division": "Enterprise Technology", "process": "old test servers", "metric": "rental ended", "document": "INV-3003", "amount_minor": 25000000, "invoice_period": "FY2027"}
+ ],
+ "roles": [
+  {"id": "ceo", "name": "Chief executive", "asks": "What do we fund, pause and retire?", "headlines": ["H-08", "H-05", "H-02", "H-09"]},
+  {"id": "cfo", "name": "Chief financial officer", "asks": "Which dollars are real, and which are a model?", "headlines": ["H-02", "H-03", "H-04", "H-05", "H-06", "H-07", "H-08", "H-09", "H-15"]},
+  {"id": "cto", "name": "Chief technology officer", "asks": "Can we build and run what is funded?", "headlines": ["H-03", "H-10", "H-13", "H-06"]},
+  {"id": "cio", "name": "Chief information officer", "asks": "Which systems do we run, and which go away?", "headlines": ["H-16", "H-13", "H-06"]},
+  {"id": "ciso", "name": "Chief information security officer", "asks": "What was refused, and did the refusals work?", "headlines": ["H-12", "H-11", "H-16"]},
+  {"id": "risk", "name": "Risk", "asks": "Which control failed, and who owns it?", "headlines": ["H-12", "H-11", "H-13"]},
+  {"id": "data", "name": "Data", "asks": "Where does each number come from?", "headlines": ["H-16", "H-13", "H-09"]},
+  {"id": "product", "name": "Product", "asks": "Does the product earn its keep?", "headlines": ["H-15", "H-11", "H-14"]},
+  {"id": "operations", "name": "Operations", "asks": "Do the daily problems get solved?", "headlines": ["H-14", "H-11", "H-07"]},
+  {"id": "hr", "name": "People", "asks": "Whose work changes, and are there enough people?", "headlines": ["H-10", "H-07"]},
+  {"id": "legal", "name": "Legal", "asks": "What did we promise, and can we prove it?", "headlines": ["H-12", "H-09", "H-16"]},
+  {"id": "caio", "name": "Chief AI officer", "asks": "Is the recommendation still true?", "headlines": ["H-03", "H-04", "H-05", "H-08", "H-10", "H-12", "H-13"]},
+  {"id": "board", "name": "Board", "asks": "What must we decide, and who disagrees?", "headlines": ["H-08", "H-05", "H-09", "H-12"]}
+ ],
+ "research_watch": [
+  {"what": "A cheaper model that passes the review", "from": "Stage 29, version 1.2.0", "first_step": "Fix the large refunds, then a new sealed set", "owner": "Group engineering lead (simulated)", "seen_on": "2027-01-04", "review_by": "2027-04-07"},
+  {"what": "A small model on our own machines", "from": "Stage 27, option C", "first_step": "A quality test on real tasks", "owner": "Head of platform (simulated)", "seen_on": "2027-01-05", "review_by": "2027-04-07"}
+ ],
+ "crisis": {
+  "what": "The payment assistant gave a wrong reason for a large refund",
+  "deputy": "Dispute team lead (simulated)",
+  "audiences": ["staff", "customers", "board"]
+ },
+ "acquisition": {
+  "company": "Northlake Systems (fictional)",
+  "engineers": 60,
+  "start": "2027-07-01",
+  "options": [
+   {"id": "buy", "name": "Buy the company", "rights": "Not known. Nobody has read its licences", "debt": "One of its three critical services has no instructions", "cost": "Integration costs $414,000 to $2,334,000 once (Stage 25). The price of the company is not known", "people": "60 people may leave. Nobody has asked them", "vendor": "Less dependence on others, if the rights are ours"},
+   {"id": "partner", "name": "Work with it as a partner", "rights": "A right to use, not to change", "debt": "Stays with the partner", "cost": "A yearly fee. Nobody has asked for a quote", "people": "Nobody moves", "vendor": "One more supplier. Stage 27 shows what a 75% price rise does"},
+   {"id": "build", "name": "Build it ourselves", "rights": "All ours", "debt": "New code, and no old code", "cost": "People we do not have. Stage 25 hires in three waves until October", "people": "The team must grow again after this year", "vendor": "None new"}
+  ],
+  "open": [
+   {"id": "rights", "text": "A lawyer has read the licences and says who owns the software"},
+   {"id": "price", "text": "There is a price, and money for it outside this year's budget"},
+   {"id": "people", "text": "The people who run the three critical services have said whether they stay"}
+  ],
+  "plan": [
+   {"day": 1, "what": "Name an owner and a backup for each of the three critical services", "owner": "Integration lead (simulated)"},
+   {"day": 30, "what": "Write the missing instructions for the service that has none", "owner": "Owner of that service (simulated)"},
+   {"day": 60, "what": "Give the new team access, and remove what nobody needs", "owner": "Security lead (simulated)"},
+   {"day": 100, "what": "Hold a recovery drill on each service, and report to the board", "owner": "Integration lead (simulated)"}
+  ]
+ }
+}

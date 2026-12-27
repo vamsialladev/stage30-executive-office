@@ -1,0 +1,225 @@
+{
+ "business_case_rate": {
+  "exact": [
+   4200,
+   433
+  ],
+  "extra_wrong_per_1000": 9.7,
+  "source": "held-out ledgers: candidate v1.1 alone minus today's matcher alone",
+  "with_twin_control_on_both": 8.8
+ },
+ "forty_ledgers": {
+  "ledgers_with_more_wrong_than_baseline": {
+   "both_with_twin_control": 0,
+   "candidate_v1_0_alone": 30,
+   "candidate_v1_1_alone": 0
+  },
+  "lookalikes_fallen_for": {
+   "baseline": 75,
+   "baseline_twin_control": 0,
+   "candidate_v1_0": 237,
+   "candidate_v1_1": 75,
+   "candidate_v1_1_twin_control": 0
+  },
+  "lookalikes_planted": 237,
+  "settled_pct": {
+   "baseline": 78.0,
+   "baseline_twin_control": 77.9,
+   "candidate_v1_0": 86.4,
+   "candidate_v1_1": 86.4,
+   "candidate_v1_1_twin_control": 85.8
+  }
+ },
+ "frozen": {
+  "matcher_code_sha256": "ada1ef66d6a1be61191e80044eecc850a9f4fe7bddd9d1ae8d0aad7305d47f5f",
+  "matching_config_sha256": "7f8b1074b45fae53e56778c074ccd79e50fdc230242087d94c6ce7d39df3617c"
+ },
+ "holdout": {
+  "all_payments": {
+   "baseline": {
+    "false_matches": 40,
+    "payments": 8660
+   },
+   "baseline_twin_control": {
+    "false_matches": 0,
+    "payments": 8660
+   },
+   "candidate_v1_0": {
+    "false_matches": 224,
+    "payments": 8660
+   },
+   "candidate_v1_1": {
+    "false_matches": 124,
+    "payments": 8660
+   },
+   "candidate_v1_1_twin_control": {
+    "false_matches": 76,
+    "payments": 8660
+   }
+  },
+  "cases": 180,
+  "cases_per_shape": 60,
+  "fallen_for": {
+   "baseline": 0,
+   "baseline_twin_control": 0,
+   "candidate_v1_0": 104,
+   "candidate_v1_1": 84,
+   "candidate_v1_1_twin_control": 76
+  },
+  "ledgers": 20,
+  "shapes": {
+   "holdout_extra_word": {
+    "baseline": {
+     "cases": 60,
+     "fallen_for": 0,
+     "high_value_fallen_for": 0
+    },
+    "baseline_twin_control": {
+     "cases": 60,
+     "fallen_for": 0,
+     "high_value_fallen_for": 0
+    },
+    "candidate_v1_0": {
+     "cases": 60,
+     "fallen_for": 0,
+     "high_value_fallen_for": 0
+    },
+    "candidate_v1_1": {
+     "cases": 60,
+     "fallen_for": 0,
+     "high_value_fallen_for": 0
+    },
+    "candidate_v1_1_twin_control": {
+     "cases": 60,
+     "fallen_for": 0,
+     "high_value_fallen_for": 0
+    }
+   },
+   "holdout_shared_abbreviation": {
+    "baseline": {
+     "cases": 60,
+     "fallen_for": 0,
+     "high_value_fallen_for": 0
+    },
+    "baseline_twin_control": {
+     "cases": 60,
+     "fallen_for": 0,
+     "high_value_fallen_for": 0
+    },
+    "candidate_v1_0": {
+     "cases": 60,
+     "fallen_for": 60,
+     "high_value_fallen_for": 4
+    },
+    "candidate_v1_1": {
+     "cases": 60,
+     "fallen_for": 60,
+     "high_value_fallen_for": 4
+    },
+    "candidate_v1_1_twin_control": {
+     "cases": 60,
+     "fallen_for": 52,
+     "high_value_fallen_for": 3
+    }
+   },
+   "holdout_swapped_letters": {
+    "baseline": {
+     "cases": 60,
+     "fallen_for": 0,
+     "high_value_fallen_for": 0
+    },
+    "baseline_twin_control": {
+     "cases": 60,
+     "fallen_for": 0,
+     "high_value_fallen_for": 0
+    },
+    "candidate_v1_0": {
+     "cases": 60,
+     "fallen_for": 44,
+     "high_value_fallen_for": 5
+    },
+    "candidate_v1_1": {
+     "cases": 60,
+     "fallen_for": 24,
+     "high_value_fallen_for": 2
+    },
+    "candidate_v1_1_twin_control": {
+     "cases": 60,
+     "fallen_for": 24,
+     "high_value_fallen_for": 2
+    }
+   }
+  },
+  "wrong_matches_per_1000": {
+   "baseline": 4.6,
+   "baseline_twin_control": 0.0,
+   "candidate_v1_0": 25.9,
+   "candidate_v1_1": 14.3,
+   "candidate_v1_1_twin_control": 8.8
+  }
+ },
+ "label": "synthetic · measured",
+ "note": "v1.0 fell for every planted lookalike, so the controls blocked it. v1.1 was designed after that, by the author of the lookalikes, so its planted result is not independent. The held-out shapes were written after v1.1 was frozen, and v1.1 fell for many of them. The correct outcome for every lookalike is a person, because the true settlement has not arrived.",
+ "reported_ledger": {
+  "baseline": {
+   "false_matches": 2,
+   "high_value_lookalikes_fallen_for": 0,
+   "lookalikes": 6,
+   "lookalikes_fallen_for": 2,
+   "needs_person": 90,
+   "resolved": 332
+  },
+  "baseline_twin_control": {
+   "false_matches": 0,
+   "high_value_lookalikes_fallen_for": 0,
+   "lookalikes": 6,
+   "lookalikes_fallen_for": 0,
+   "needs_person": 92,
+   "resolved": 332
+  },
+  "candidate_v1_0": {
+   "false_matches": 6,
+   "high_value_lookalikes_fallen_for": 1,
+   "lookalikes": 6,
+   "lookalikes_fallen_for": 6,
+   "needs_person": 50,
+   "resolved": 368
+  },
+  "candidate_v1_1": {
+   "false_matches": 2,
+   "high_value_lookalikes_fallen_for": 0,
+   "lookalikes": 6,
+   "lookalikes_fallen_for": 2,
+   "needs_person": 54,
+   "resolved": 368
+  },
+  "candidate_v1_1_twin_control": {
+   "false_matches": 0,
+   "high_value_lookalikes_fallen_for": 0,
+   "lookalikes": 6,
+   "lookalikes_fallen_for": 0,
+   "needs_person": 58,
+   "resolved": 366
+  }
+ },
+ "twin_control_cost": {
+  "baseline": {
+   "extra_to_a_person": 2,
+   "label": "synthetic · projected",
+   "minutes_per_case": 5.2,
+   "monthly_analyst_hours": 24
+  },
+  "candidate_v1_1": {
+   "extra_to_a_person": 4,
+   "label": "synthetic · projected",
+   "minutes_per_case": 5.2,
+   "monthly_analyst_hours": 49
+  }
+ },
+ "versions": {
+  "baseline": "matcher-baseline-1.0",
+  "candidate_v1_0": "matcher-candidate-1.0",
+  "candidate_v1_1": "matcher-candidate-1.1",
+  "twin_control": "twin-payee review on score-based matches; rule matches untouched"
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "ask_minor": 5649057,
+ "at_measured_rates": {
+  "baseline_success_bp": 7830,
+  "monthly_analyst_hours": 1122,
+  "monthly_failures": 13020,
+  "note": "The test ledger is harder than the planning mix: it holds more payments that nobody could match alone.",
+  "operating_result_minor": -3636240
+ },
+ "blended_cost_minor": 35.33,
+ "cash_conversion": [
+  {
+   "monthly_minor": 160189,
+   "payback_months": 30.3,
+   "share_of_time_turned_into_cash_pct": 0
+  },
+  {
+   "monthly_minor": 970189,
+   "payback_months": 5.0,
+   "share_of_time_turned_into_cash_pct": 50
+  },
+  {
+   "monthly_minor": 1780189,
+   "payback_months": 2.7,
+   "share_of_time_turned_into_cash_pct": 100
+  }
+ ],
+ "ceiling": {
+  "denominator": 424,
+  "note": "Share of cases any matcher could finish alone. In the rest the settlement is missing or two candidates are identical.",
+  "numerator": 376,
+  "rate": 0.8868
+ },
+ "gates": {
+  "cash_break_even_per_100_leftovers": 32.5,
+  "cash_break_even_pp_all": 7.7,
+  "leftovers_in_shadow": 13062,
+  "low_case_per_100_leftovers": 21.2,
+  "measured_per_100_leftovers": 34.0,
+  "note": "One point across all payments is a much larger gain on the leftovers alone.",
+  "planned_per_100_leftovers": 38.2
+ },
+ "label": "synthetic · projected",
+ "leftover_share": {
+  "denominator": 424,
+  "numerator": 100,
+  "rate": 0.2358
+ },
+ "onboarding": {
+  "acquisition_per_kept_now_minor": 33255,
+  "acquisition_per_kept_target_minor": 24283,
+  "break_even_first_year_pp": 9.8,
+  "extra_customers_per_month": 18.8,
+  "first_year_minor": 3669400,
+  "label": "synthetic · projected",
+  "lifetime_per_customer_minor": 41250,
+  "one_time_minor": 3600000,
+  "payback_months": 12,
+  "status_note": "target effect, not measured yet",
+  "target_pp": 10,
+  "value_per_customer_month_minor": 3300
+ },
+ "one_time": {
+  "integration_minor": 2800000,
+  "note": "The shadow test pays for validation and model calls. Integration is paid only if it passes.",
+  "routing_minor": 560000,
+  "shadow_model_calls_minor": 849057,
+  "validation_minor": 1200000
+ },
+ "options": {
+  "launch_ledger": {
+   "annual_cash_minor": -20852830,
+   "annual_total_minor": -3532075,
+   "break_even_cost_per_wrong_match_minor": null,
+   "cash_payback_months": null,
+   "cost_per_attempt_minor": 65.0,
+   "extra_wrong_matches_per_month": 582,
+   "lift_pp": 8.02,
+   "monthly_after_wrong_matches_minor": -1813323,
+   "monthly_cash_minor": -1737736,
+   "monthly_extra_cost_minor": 2700000,
+   "monthly_hours_released": 415,
+   "monthly_revenue_minor": 962264,
+   "monthly_time_minor": 1443396,
+   "monthly_total_minor": -294340,
+   "monthly_wrong_match_cost_minor": 1518984,
+   "name": "New model on every payment, measured rates",
+   "one_time_minor": 4000000,
+   "payback_after_wrong_matches_months": null,
+   "payback_months": null
+  },
+  "launch_planned": {
+   "annual_cash_minor": -19440000,
+   "annual_total_minor": 0,
+   "break_even_cost_per_wrong_match_minor": null,
+   "cash_payback_months": null,
+   "cost_per_attempt_minor": 65.0,
+   "extra_wrong_matches_per_month": 582,
+   "lift_pp": 9.0,
+   "monthly_after_wrong_matches_minor": -1518984,
+   "monthly_cash_minor": -1620000,
+   "monthly_extra_cost_minor": 2700000,
+   "monthly_hours_released": 466,
+   "monthly_revenue_minor": 1080000,
+   "monthly_time_minor": 1620000,
+   "monthly_total_minor": 0,
+   "monthly_wrong_match_cost_minor": 1518984,
+   "name": "New model on every payment, planning rates",
+   "one_time_minor": 4000000,
+   "payback_after_wrong_matches_months": null,
+   "payback_months": null
+  },
+  "route_both": {
+   "annual_cash_minor": 16322264,
+   "annual_total_minor": 35762264,
+   "break_even_cost_per_wrong_match_minor": 5121,
+   "cash_payback_months": 4.0,
+   "cost_per_attempt_minor": 15.33,
+   "extra_wrong_matches_per_month": 582,
+   "lift_pp": 9.0,
+   "monthly_after_wrong_matches_minor": 1461205,
+   "monthly_cash_minor": 1360189,
+   "monthly_extra_cost_minor": -280189,
+   "monthly_hours_released": 466,
+   "monthly_revenue_minor": 1080000,
+   "monthly_time_minor": 1620000,
+   "monthly_total_minor": 2980189,
+   "monthly_wrong_match_cost_minor": 1518984,
+   "name": "New model replaces today's on leftovers",
+   "one_time_minor": 5409057,
+   "payback_after_wrong_matches_months": 3.7,
+   "payback_months": 1.8
+  },
+  "route_today": {
+   "annual_cash_minor": 11003774,
+   "annual_total_minor": 11003774,
+   "break_even_cost_per_wrong_match_minor": null,
+   "cash_payback_months": 0.6,
+   "cost_per_attempt_minor": 4.72,
+   "extra_wrong_matches_per_month": 0,
+   "lift_pp": 0.0,
+   "monthly_after_wrong_matches_minor": 916981,
+   "monthly_cash_minor": 916981,
+   "monthly_extra_cost_minor": -916981,
+   "monthly_hours_released": 0,
+   "monthly_revenue_minor": 0,
+   "monthly_time_minor": 0,
+   "monthly_total_minor": 916981,
+   "monthly_wrong_match_cost_minor": 0,
+   "name": "Today's model on leftovers only",
+   "one_time_minor": 560000,
+   "payback_after_wrong_matches_months": 0.6,
+   "payback_months": 0.6
+  },
+  "selective_ledger": {
+   "annual_cash_minor": 509434,
+   "annual_total_minor": 17830189,
+   "break_even_cost_per_wrong_match_minor": 2553,
+   "cash_payback_months": 114.2,
+   "cost_per_attempt_minor": 35.33,
+   "extra_wrong_matches_per_month": 582,
+   "lift_pp": 8.02,
+   "monthly_after_wrong_matches_minor": -33135,
+   "monthly_cash_minor": 42453,
+   "monthly_extra_cost_minor": 919811,
+   "monthly_hours_released": 415,
+   "monthly_revenue_minor": 962264,
+   "monthly_time_minor": 1443396,
+   "monthly_total_minor": 1485849,
+   "monthly_wrong_match_cost_minor": 1518984,
+   "name": "New model on leftovers, measured rates",
+   "one_time_minor": 4849057,
+   "payback_after_wrong_matches_months": null,
+   "payback_months": 3.3
+  },
+  "selective_low": {
+   "annual_cash_minor": -3837736,
+   "annual_total_minor": 6962264,
+   "break_even_cost_per_wrong_match_minor": 997,
+   "cash_payback_months": null,
+   "cost_per_attempt_minor": 35.33,
+   "extra_wrong_matches_per_month": 582,
+   "lift_pp": 5.0,
+   "monthly_after_wrong_matches_minor": -938795,
+   "monthly_cash_minor": -319811,
+   "monthly_extra_cost_minor": 919811,
+   "monthly_hours_released": 259,
+   "monthly_revenue_minor": 600000,
+   "monthly_time_minor": 900000,
+   "monthly_total_minor": 580189,
+   "monthly_wrong_match_cost_minor": 1518984,
+   "name": "New model on leftovers, 5-point gain overall",
+   "one_time_minor": 4849057,
+   "payback_after_wrong_matches_months": null,
+   "payback_months": 8.4
+  },
+  "selective_planned": {
+   "annual_cash_minor": 1922264,
+   "annual_total_minor": 21362264,
+   "break_even_cost_per_wrong_match_minor": 3059,
+   "cash_payback_months": 30.3,
+   "cost_per_attempt_minor": 35.33,
+   "extra_wrong_matches_per_month": 582,
+   "lift_pp": 9.0,
+   "monthly_after_wrong_matches_minor": 261205,
+   "monthly_cash_minor": 160189,
+   "monthly_extra_cost_minor": 919811,
+   "monthly_hours_released": 466,
+   "monthly_revenue_minor": 1080000,
+   "monthly_time_minor": 1620000,
+   "monthly_total_minor": 1780189,
+   "monthly_wrong_match_cost_minor": 1518984,
+   "name": "New model on leftovers, planning rates",
+   "one_time_minor": 4849057,
+   "payback_after_wrong_matches_months": 18.6,
+   "payback_months": 2.7
+  }
+ },
+ "path_to_break_even": {
+  "gap_minor": 1892000,
+  "levers": [
+   {
+    "monthly_minor": 916981,
+    "name": "Send today's model only the leftovers",
+    "needs": "the vendor bills per call"
+   },
+   {
+    "monthly_minor": 571200,
+    "name": "Raise the enterprise price 20%",
+    "needs": "customers accept it. None has been asked"
+   },
+   {
+    "monthly_minor": 443208,
+    "name": "Then use the new model on the leftovers",
+    "needs": "the shadow test passes and wrong matches stay at today's level"
+   }
+  ],
+  "total_minor": 1931389
+ },
+ "people": {
+  "analysts": 6,
+  "analysts_equivalent": 3.6,
+  "hours_released_if_piloted": 466,
+  "reviewers": 2,
+  "training_cost_minor": 167043,
+  "training_hours": 48
+ },
+ "problem": {
+  "analysts": 6,
+  "analysts_needed": 6.0,
+  "annual_rework_minor": 32400000,
+  "label": "synthetic · projected",
+  "ledger_cases": 424,
+  "ledger_total_value_minor": 29488286,
+  "ledger_unresolved_cases": 53,
+  "ledger_unresolved_value_minor": 3239939,
+  "loaded_hourly_minor": 3480,
+  "lost_by_week4": 400,
+  "minutes_per_failure": 5.2,
+  "monthly_analyst_hours": 776,
+  "monthly_cases": 60000,
+  "monthly_failures": 9000,
+  "monthly_rework_minor": 2700000,
+  "registrations": 607
+ },
+ "rework_minutes": [
+  {
+   "launch_monthly_minor": -680400,
+   "minutes": 3,
+   "rework_minor": 174,
+   "selective_monthly_minor": 1099789
+  },
+  {
+   "launch_monthly_minor": -54000,
+   "minutes": 5,
+   "rework_minor": 290,
+   "selective_monthly_minor": 1726189
+  },
+  {
+   "launch_monthly_minor": 1512000,
+   "minutes": 10,
+   "rework_minor": 580,
+   "selective_monthly_minor": 3292189
+  },
+  {
+   "launch_monthly_minor": 3078000,
+   "minutes": 15,
+   "rework_minor": 870,
+   "selective_monthly_minor": 4858189
+  }
+ ],
+ "shadow_test": {
+  "model_cost_minor": 849057,
+  "total_minor": 2049057,
+  "validation_minor": 1200000,
+  "weeks": 4
+ },
+ "wrong_match": {
+  "extra_per_1000": 9.7,
+  "handling_cost_minor": 2610,
+  "handling_minutes": 45,
+  "monthly_handling_minor": 1518984,
+  "note": "Measured on held-out lookalike shapes that matcher v1.1 was not designed on. They were planted, so the rate tests the controls. It is not a forecast. The twin control would lower it, but is not credited here. The handling time is a public expert estimate for correcting an ACH payment error.",
+  "source": "held-out ledgers: candidate v1.1 alone minus today's matcher alone",
+  "with_twin_control_on_both_per_1000": 8.8
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "record_type": "agent_registry",
+ "records": [
+  {
+   "actions": [
+    "verify_identity",
+    "investigate",
+    "look_up_policy",
+    "propose_refund",
+    "issue_refund"
+   ],
+   "agent_id": "AGT-240001",
+   "agent_status": "active",
+   "daily_refund_limit_minor": 800000,
+   "delegations": [
+    {
+     "delegation_id": "DLG-240001",
+     "delegator": "u-analyst-1",
+     "expires_at": "2027-01-11T10:01:00Z",
+     "granted_at": "2027-01-04T10:01:00Z",
+     "live": true
+    },
+    {
+     "delegation_id": "DLG-240004",
+     "delegator": "u-analyst-2",
+     "expires_at": "2027-01-07T06:23:00Z",
+     "granted_at": "2027-01-06T06:23:00Z",
+     "live": true
+    }
+   ],
+   "history": [
+    {
+     "actor": "u-operator-1",
+     "control_id": "CTL-240001",
+     "ts": "2027-01-04T09:55:00Z",
+     "type": "registered"
+    },
+    {
+     "actor": "u-risk-1",
+     "control_id": "CTL-240006",
+     "ts": "2027-01-04T10:00:00Z",
+     "type": "sending_allowed"
+    },
+    {
+     "actor": "u-risk-1",
+     "control_id": "CTL-240012",
+     "ts": "2027-01-06T06:28:00Z",
+     "type": "drafts_only"
+    }
+   ],
+   "human_approval": true,
+   "mode": "drafts_only",
+   "monthly_allowance_minor": 4000,
+   "name": "Dispute refund agent",
+   "origin": "synthetic",
+   "owner": "u-operator-1",
+   "policy": "refund-policy",
+   "protocols": [
+    {
+     "claim": "not claimed (no interoperability test)",
+     "protocol": "MCP"
+    },
+    {
+     "claim": "not claimed (no interoperability test)",
+     "protocol": "A2A"
+    }
+   ],
+   "purpose": "Works a payment dispute up to a refund that a person approves",
+   "registered_at": "2027-01-04T09:55:00Z",
+   "scenario_id": "SCN-FY27-BASE",
+   "spent_minor": 1393,
+   "status": "measured",
+   "status_reason": null,
+   "tenant": "t-fins",
+   "tools": [
+    "ledgerline.read_case",
+    "policy.look_up",
+    "provider.look_up_receipt",
+    "provider.refund"
+   ],
+   "version": "1.0.0"
+  },
+  {
+   "actions": [
+    "verify_identity",
+    "investigate",
+    "look_up_policy"
+   ],
+   "agent_id": "AGT-240002",
+   "agent_status": "active",
+   "daily_refund_limit_minor": 0,
+   "delegations": [
+    {
+     "delegation_id": "DLG-240003",
+     "delegator": "u-hosp-1",
+     "expires_at": "2027-01-11T10:03:00Z",
+     "granted_at": "2027-01-04T10:03:00Z",
+     "live": true
+    }
+   ],
+   "history": [
+    {
+     "actor": "svc-setup",
+     "control_id": "CTL-240002",
+     "ts": "2027-01-04T09:56:00Z",
+     "type": "registered"
+    }
+   ],
+   "human_approval": true,
+   "mode": "drafts_only",
+   "monthly_allowance_minor": 1000,
+   "name": "Loyalty reader",
+   "origin": "synthetic",
+   "owner": "u-hosp-2",
+   "policy": "refund-policy",
+   "protocols": [
+    {
+     "claim": "not claimed (no interoperability test)",
+     "protocol": "MCP"
+    },
+    {
+     "claim": "not claimed (no interoperability test)",
+     "protocol": "A2A"
+    }
+   ],
+   "purpose": "Reads a loyalty or booking dispute and sums it up for a person",
+   "registered_at": "2027-01-04T09:56:00Z",
+   "scenario_id": "SCN-FY27-BASE",
+   "spent_minor": 160,
+   "status": "measured",
+   "status_reason": null,
+   "tenant": "t-hosp",
+   "tools": [
+    "ledgerline.read_case",
+    "policy.look_up"
+   ],
+   "version": "1.2.0"
+  },
+  {
+   "actions": [
+    "verify_identity",
+    "investigate",
+    "issue_refund"
+   ],
+   "agent_id": "AGT-240003",
+   "agent_status": "retired",
+   "daily_refund_limit_minor": 0,
+   "delegations": [],
+   "history": [
+    {
+     "actor": "u-operator-1",
+     "control_id": "CTL-240003",
+     "ts": "2027-01-04T09:57:00Z",
+     "type": "registered"
+    },
+    {
+     "actor": "u-operator-1",
+     "control_id": "CTL-240004",
+     "ts": "2027-01-04T09:58:00Z",
+     "type": "retired"
+    },
+    {
+     "actor": "u-operator-1",
+     "control_id": "CTL-240005",
+     "ts": "2027-01-04T09:59:00Z",
+     "type": "delegations_ended"
+    }
+   ],
+   "human_approval": true,
+   "mode": "drafts_only",
+   "monthly_allowance_minor": 0,
+   "name": "Legacy refund batch",
+   "origin": "synthetic",
+   "owner": "u-operator-1",
+   "policy": "refund-policy",
+   "protocols": [
+    {
+     "claim": "not claimed (no interoperability test)",
+     "protocol": "MCP"
+    },
+    {
+     "claim": "not claimed (no interoperability test)",
+     "protocol": "A2A"
+    }
+   ],
+   "purpose": "Sent a nightly refund file before the dispute agent existed",
+   "registered_at": "2027-01-04T09:57:00Z",
+   "scenario_id": "SCN-FY27-BASE",
+   "spent_minor": 0,
+   "status": "measured",
+   "status_reason": "Replaced by the dispute refund agent. It had no action keys, so a rerun could pay twice.",
+   "tenant": "t-fins",
+   "tools": [
+    "ledgerline.read_case",
+    "provider.refund"
+   ],
+   "version": "0.9.4"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 24
+}

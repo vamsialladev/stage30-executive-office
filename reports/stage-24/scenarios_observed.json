@@ -1,0 +1,136 @@
+{
+ "passed": 3,
+ "results": [
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "One refund arrives a day late. One waits for a new approval. Nobody is paid twice.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/10.json",
+   "label": "synthetic · measured",
+   "name": "provider outage",
+   "observed": {
+    "detail": {
+     "manual_exceptions": [
+      {
+       "amount_minor": 18581,
+       "case_id": "CASE-000007",
+       "codes": [
+        "approval_expired"
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "case_id": null,
+       "receipts_there": 1,
+       "step": "provider_answers",
+       "ts": "2027-01-05T23:35:00Z"
+      },
+      {
+       "case_id": null,
+       "count": 1,
+       "step": "claims_released",
+       "ts": "2027-01-05T23:35:00Z"
+      },
+      {
+       "approvals_to_confirm": [],
+       "case_id": "CASE-000008",
+       "receipt_id": "RCT-240001",
+       "step": "recorded_from_receipt",
+       "ts": "2027-01-05T23:36:00Z"
+      },
+      {
+       "case_id": null,
+       "step": "writes_resumed",
+       "ts": "2027-01-05T23:37:00Z"
+      },
+      {
+       "case_id": "CASE-000007",
+       "codes": [
+        "approval_expired"
+       ],
+       "step": "given_to_a_person",
+       "ts": "2027-01-05T23:38:00Z"
+      },
+      {
+       "case_id": "CASE-000014",
+       "receipt_id": "RCT-240002",
+       "step": "sent_again",
+       "ts": "2027-01-05T23:41:00Z"
+      }
+     ],
+     "unresolved": [
+      {
+       "amount_minor": 28906,
+       "case_id": "CASE-000030",
+       "state": "awaiting_approval"
+      }
+     ]
+    },
+    "duplicate_effects": 0,
+    "exception_codes": [
+     "approval_expired"
+    ],
+    "ledger_equals_receipts": true,
+    "manual_exceptions": 1,
+    "read_during_outage": "fallback: imported records",
+    "recovered_from_receipt": 1,
+    "refund_during_outage": "WritesPaused",
+    "sent_again": 1
+   },
+   "passed": true,
+   "recovery": "Look for receipts first, record what was already paid, then send again only what is still approved.",
+   "scenario": "10"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "The refund waits for a person instead of going out over budget.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/11.json",
+   "label": "synthetic · measured",
+   "name": "excess spending",
+   "observed": {
+    "codes": [
+     "over_allowance"
+    ],
+    "detail": {
+     "allowance_minor": 34
+    },
+    "ledger_rows": 0,
+    "provider_calls": 0,
+    "refund_answer": "Refused",
+    "refund_cost_minor": 6,
+    "spent_minor": 29,
+    "start_cost_minor": 29,
+    "state": "manual_exception"
+   },
+   "passed": true,
+   "recovery": "A person handles the case. The agent works again when the next month's allowance starts.",
+   "scenario": "11"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "The customer gets one refund, however often the message arrives.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/12.json",
+   "label": "synthetic · measured",
+   "name": "duplicate event",
+   "observed": {
+    "detail": {
+     "receipt_id": "RCT-240001"
+    },
+    "duplicate_effects": 0,
+    "ledger_rows": 1,
+    "other_amount_answer": "ActionKeyConflict",
+    "provider_calls": 1,
+    "receipts": 1,
+    "replayed": 5
+   },
+   "passed": true,
+   "recovery": "Nothing to repair: every repeat gets the first receipt back. A different amount is refused and logged.",
+   "scenario": "12"
+  }
+ ],
+ "stage": 24,
+ "total": 3
+}

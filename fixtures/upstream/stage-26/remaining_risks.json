@@ -1,0 +1,51 @@
+{
+ "fixture": true,
+ "schema_version": "1.0",
+ "scenario_id": "SCN-FY27-BASE",
+ "period": "FY2027",
+ "currency": "USD",
+ "origin": "synthetic",
+ "status": "unverified",
+ "note": "assumption",
+ "replace_with_stage": 26,
+ "about": "SIMULATED ONLY. A stand-in until Stage 26 is merged. Typed by hand after the open pull request of Stage 26. Nothing here was measured in this repository.",
+ "record_type": "remaining_risks",
+ "records": [
+  {
+   "risk_id": "RSK-260001",
+   "what": "One AI model wrote both services from the same rules, so both could share one mistake",
+   "state": "open",
+   "owner": "Head of Platform (simulated)",
+   "evidence_id": "EV-260001",
+   "status": "unverified",
+   "note": "assumption",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "tenant": "t-etec"
+  },
+  {
+   "risk_id": "RSK-260002",
+   "what": "Somebody may read the files of the old service without anybody knowing",
+   "state": "open",
+   "owner": "Engineering operations lead (simulated)",
+   "evidence_id": "EV-260001",
+   "status": "unverified",
+   "note": "assumption",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "tenant": "t-etec"
+  },
+  {
+   "risk_id": "RSK-260003",
+   "what": "Nobody knows what the old service costs to run, so the move may never pay back",
+   "state": "open",
+   "owner": "Engineering operations lead (simulated)",
+   "evidence_id": "EV-260001",
+   "status": "unverified",
+   "note": "assumption",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "tenant": "t-etec"
+  }
+ ]
+}

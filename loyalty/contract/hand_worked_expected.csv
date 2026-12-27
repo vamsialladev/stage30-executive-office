@@ -1,0 +1,51 @@
+line,txn_id,result,reason,points,balance_after,working
+1,H-001,posted,,20,20,2050 x 10000 / 1000000 = 20.5; tie goes down to even 20
+2,H-002,posted,,22,42,2150 x 10000 / 1000000 = 21.5; tie goes up to even 22; 20 + 22 = 42
+3,H-003,posted,,21,63,2051 x 10000 / 1000000 = 20.51; just above the tie so 21; 42 + 21 = 63
+4,H-004,posted,,52,52,3500 x 15000 / 1000000 = 52.5; tie goes down to even 52
+5,H-005,posted,,50,102,3300 x 15000 / 1000000 = 49.5; tie goes up to even 50; 52 + 50 = 102
+6,H-006,posted,,53,155,3501 x 15000 / 1000000 = 52.515; just above the tie so 53; 102 + 53 = 155
+7,H-007,posted,,100,100,5025 x 20000 / 1000000 = 100.5; tie goes down to even 100
+8,H-008,posted,,102,202,5075 x 20000 / 1000000 = 101.5; tie goes up to even 102; 100 + 102 = 202
+9,H-009,posted,,100,302,5024 x 20000 / 1000000 = 100.48; nearest is 100; 202 + 100 = 302
+10,H-001,ignored,,0,63,same ID and same content as line 1; replay
+11,H-002,rejected,ID_CONFLICT,0,63,H-002 was used on line 2 with amount 21.50; here 21.51
+12,H-012,rejected,INSUFFICIENT_BALANCE,0,63,64 is one more than 63
+13,H-013,posted,,-63,0,exactly the whole balance; 63 - 63 = 0
+14,H-014,rejected,INSUFFICIENT_BALANCE,0,155,500 is more than 155; no partial redemption
+15,H-015,posted,,-80,0,target H-016 comes later; second try after the last record; 80 - 80 = 0
+16,H-016,posted,,80,80,8000 x 10000 / 1000000 = 80
+17,H-015,ignored,,0,80,same ID and same content as the waiting reversal on line 15; replay
+18,H-018,posted,,-150,-120,target H-019 comes later; second try after the last record; 30 - 150 = -120
+19,H-019,posted,,150,150,10000 x 15000 / 1000000 = 150
+20,H-020,posted,,-120,30,150 - 120 = 30; the reversal on line 18 is still waiting
+21,H-021,posted,,20,20,1000 x 20000 / 1000000 = 20
+22,H-022,posted,,-15,5,20 - 15 = 5
+23,H-023,posted,,-20,-15,opposite of the 20 on line 21; 5 - 20 = -15
+24,H-024,rejected,INSUFFICIENT_BALANCE,0,-15,balance -15 is below 1; refused while negative
+25,H-025,posted,,16,1,775 x 20000 / 1000000 = 15.5; tie goes up to even 16; -15 + 16 = 1
+26,H-026,posted,,-1,0,exactly the whole balance; 1 - 1 = 0
+27,H-027,posted,,15,15,opposite of the -15 on line 22; 0 + 15 = 15
+28,H-028,rejected,ALREADY_REVERSED,0,0,H-021 was reversed on line 23 and belongs to another member; step 15 is before step 16
+29,H-029,rejected,MEMBER_MISMATCH,0,0,H-004 belongs to MC-000002
+30,H-030,rejected,REVERSAL_OF_REVERSAL,0,0,H-023 is a posted reversal of another member; step 14 is before step 16
+31,H-031,rejected,TARGET_NOT_POSTED,0,0,H-012 was seen and rejected on line 12
+32,H-032,rejected,TARGET_NOT_POSTED,0,0,names itself; its own ID is seen and not posted
+33,H-033,rejected,TARGET_NOT_POSTED,0,80,H-015 is a reversal that is still waiting
+34,H-034,rejected,ORPHAN_REVERSAL,0,0,no target given; it can never be seen
+35,H-035,rejected,UNKNOWN_TYPE,0,0,small letters are another type and the time is bad too; step 4 is before step 5
+36,H-036,rejected,BAD_TIME,0,,30 February does not exist and the member is missing too; step 5 is before step 6
+37,H-037,rejected,MISSING_MEMBER,0,,no member and the currency is EUR too; step 6 is before step 8
+38,H-038,rejected,UNKNOWN_MEMBER,0,,MC-000099 is not in the directory and the currency is EUR too; step 7 is before step 8
+39,H-039,rejected,UNSUPPORTED_CURRENCY,0,0,EUR and three decimals; step 8 is before step 9
+40,H-040,rejected,BAD_AMOUNT,0,0,three decimals and below zero; step 9 is before step 10
+41,H-041,rejected,NOT_POSITIVE,0,0,0.00 is a valid number but not above zero
+42,H-042,rejected,FRACTIONAL_POINTS,0,0,not whole and below zero; step 9 is before step 10
+43,H-043,rejected,BAD_AMOUNT,0,0,1e3 is not an accepted number form
+44,H-044,rejected,BAD_AMOUNT,0,0,a plus sign is not an accepted number form
+45,H-039,rejected,ID_CONFLICT,0,0,the rejected record on line 39 owns the ID; other content
+46,,rejected,MALFORMED,0,,seven fields instead of eight; the line owns no ID
+47,H-047,posted,,15,15,the ID is free and 29 February 2028 is a real date; 1000 x 15000 / 1000000 = 15
+48,,rejected,MALFORMED,0,,eight fields but the ID is empty
+49,H-049,rejected,ORPHAN_REVERSAL,0,155,H-999 never appears; rejected on the second try
+50,H-050,posted,,0,0,25 x 20000 / 1000000 = 0.5; tie goes down to even 0; the filled points field is not checked

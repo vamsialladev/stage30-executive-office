@@ -1,0 +1,156 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 23 export: product_economics",
+ "description": "Producer: Stage 23. See docs/API_CONTRACT.md for consumers.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 23
+  },
+  "record_type": {
+   "const": "product_economics"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "tenant",
+     "origin",
+     "status",
+     "plan_id",
+     "name",
+     "segment",
+     "customers",
+     "monthly_cases",
+     "revenue_minor",
+     "contribution_minor",
+     "support_minor",
+     "contribution_after_support_minor",
+     "contribution_per_resolved_case_minor",
+     "monthly_churn_bp",
+     "acquisition_per_registration_minor",
+     "acquisition_per_retained_customer_minor",
+     "payback_months",
+     "period_basis",
+     "currency",
+     "proposed",
+     "evidence_id"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "enum": [
+       "t-hosp",
+       "t-fins",
+       "t-etec",
+       "t-como"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "projected",
+       "target"
+      ]
+     },
+     "plan_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "segment": {
+      "type": "string",
+      "minLength": 1
+     },
+     "customers": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "monthly_cases": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "revenue_minor": {
+      "type": "integer"
+     },
+     "contribution_minor": {
+      "type": "integer"
+     },
+     "support_minor": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "contribution_after_support_minor": {
+      "type": "integer"
+     },
+     "contribution_per_resolved_case_minor": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "monthly_churn_bp": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "acquisition_per_registration_minor": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "acquisition_per_retained_customer_minor": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "payback_months": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "period_basis": {
+      "type": "string",
+      "minLength": 1
+     },
+     "currency": {
+      "const": "USD"
+     },
+     "proposed": {
+      "type": "boolean"
+     },
+     "evidence_id": {
+      "type": "string",
+      "pattern": "^EV-[0-9]{6}$"
+     }
+    }
+   },
+   "minItems": 3
+  }
+ }
+}

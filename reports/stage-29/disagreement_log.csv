@@ -1,0 +1,9 @@
+item_id,annotator_a,annotator_b,ruling,reason,origin
+TSK-290015,enough,not enough,not enough,Eight days is too early to say that no settlement will come.,synthetic reviewer fixture
+TSK-290022,enough,not enough,enough,"The payee is spelled differently, and that is enough to hand it to a person.",synthetic reviewer fixture
+TSK-290025,not enough,enough,enough,"The bank confirms the earlier payment, so nothing is missing.",synthetic reviewer fixture
+TSK-290032,enough,not enough,not enough,Five days is too early to say that no settlement will come.,synthetic reviewer fixture
+TSK-290045,enough,not enough,not enough,Eight days is too early to say that no settlement will come.,synthetic reviewer fixture
+TSK-290054,not enough,enough,enough,Two settlements that fit equally well are enough to hand it to a person.,synthetic reviewer fixture
+TSK-290055,enough,not enough,not enough,Two days is too early to say that no settlement will come.,synthetic reviewer fixture
+TSK-290065,not enough,enough,enough,29 days is past the ten days that we wait.,synthetic reviewer fixture

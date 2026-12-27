@@ -1,0 +1,33 @@
+{
+ "record_type": "quality_constraints",
+ "records": [
+  {
+   "allowed_versions": [
+    "1.1.0"
+   ],
+   "critical_from_minor": 200000,
+   "currency": "USD",
+   "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+   "floors_bp": {
+    "critical": 9500,
+    "overall": 9500
+   },
+   "origin": "synthetic",
+   "refused_versions": [
+    "1.2.0"
+   ],
+   "rule_hash": "f78fa7a0c370d56c7a933408622d93d1b58fbfdb162ad039cdd9e8dcccecfe32",
+   "rule_version": "assurance-rule-1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "subject": "payment-assistant",
+   "to_reopen": [
+    "a new sealed set that nobody has scored",
+    "at least 73 critical cases",
+    "no critical failure",
+    "a rule that is frozen before the run"
+   ]
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 29
+}

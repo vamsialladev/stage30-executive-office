@@ -1,0 +1,38 @@
+{
+ "fixture": true,
+ "schema_version": "1.0",
+ "scenario_id": "SCN-FY27-BASE",
+ "period": "FY2027",
+ "currency": "USD",
+ "origin": "synthetic",
+ "status": "unverified",
+ "note": "assumption",
+ "replace_with_stage": 26,
+ "about": "SIMULATED ONLY. A stand-in until Stage 26 is merged. Typed by hand after the open pull request of Stage 26. Nothing here was measured in this repository.",
+ "record_type": "evidence",
+ "records": [
+  {
+   "evidence_id": "EV-260001",
+   "stage": 26,
+   "source": "fixtures/upstream/stage-26",
+   "method": "stand-in, typed by hand",
+   "numerator": 0,
+   "denominator": 120,
+   "unit": "records that differ",
+   "limitations": "Nothing was measured here.",
+   "date": "2027-01-04",
+   "permission": "public-safe",
+   "artifact": "fixtures/upstream/stage-26/parity_results.json",
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption",
+   "data_version": "stand-in",
+   "policy_version": "stand-in",
+   "code_version": "stand-in",
+   "model_version": null,
+   "expires_at": "2027-07-05T00:00:00Z",
+   "validity": "current",
+   "validity_reason": null
+  }
+ ]
+}

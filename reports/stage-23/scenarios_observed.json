@@ -1,0 +1,91 @@
+{
+ "passed": 3,
+ "results": [
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "Current customers keep their plan. New self-serve customers are offered help connecting a bank feed.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/07.json",
+   "label": "synthetic · projected",
+   "name": "low retention",
+   "observed": {
+    "acquisition_pays_back": false,
+    "detail": {
+     "acquisition_per_kept_minor": 59367,
+     "lifetime_contribution_minor": 41250,
+     "week4_after": {
+      "denominator": 521,
+      "interval": [
+       0.1234,
+       0.185
+      ],
+      "numerator": 79,
+      "rate": 0.1516
+     },
+     "week4_before": {
+      "denominator": 521,
+      "interval": [
+       0.2343,
+       0.3104
+      ],
+      "numerator": 141,
+      "rate": 0.2706
+     }
+    },
+    "interviews_cited": 0,
+    "largest_loss_segment": "selfserve",
+    "registration_growing": true,
+    "response": "pause paid self-serve sign-ups and run the onboarding experiment",
+    "week4_falls": true
+   },
+   "passed": true,
+   "recovery": "Restart paid sign-ups when week-four retention is high enough for lifetime contribution to exceed the cost per kept customer.",
+   "scenario": "07"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "Signed prices are honoured to renewal. Only new quotes stop.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/08.json",
+   "label": "synthetic · projected",
+   "name": "negative margin",
+   "observed": {
+    "baseline_contribution_negative": true,
+    "candidate_contribution_negative": true,
+    "detail": {
+     "baseline_contribution_minor": -125000,
+     "candidate_contribution_minor": -35000
+    },
+    "minimum_price_minor": 130,
+    "response": "stop selling at this price and fix price or rework first",
+    "verdict": "rework_both"
+   },
+   "passed": true,
+   "recovery": "Resume quoting at or above the minimum price, then rerun the comparison.",
+   "scenario": "08"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "Nobody loses service quality. Customers who ask get the comparison and the correction record.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/09.json",
+   "label": "synthetic · projected",
+   "name": "cheaper competitor",
+   "observed": {
+    "break_even_volume_loss_bp": 4048,
+    "cost_of_matching_minor": 212500,
+    "detail": {
+     "hold_minor": 525000,
+     "match_minor": 312500
+    },
+    "response": "hold the price unless volume loss nears the break-even; compete on the correction path",
+    "still_positive_if_matched": true
+   },
+   "passed": true,
+   "recovery": "If measured volume loss passes half the break-even, open a matched price for that segment only.",
+   "scenario": "09"
+  }
+ ],
+ "stage": 23,
+ "total": 3
+}

@@ -1,0 +1,59 @@
+{
+ "record_type": "funding_limits",
+ "records": [
+  {
+   "allocation_minor": null,
+   "change_funding_minor": 670000000,
+   "currency": "USD",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "division": "Hospitality",
+   "inputs": "synthetic · unverified (assumption)",
+   "label": "synthetic · projected",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-V0AE1F704",
+   "what": "The allocation is the yearly running budget of the department. The funding for change is a second, separate sum",
+   "why_missing": "Stage 21 sets no running budget for this division"
+  },
+  {
+   "allocation_minor": null,
+   "change_funding_minor": 1340000000,
+   "currency": "USD",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "division": "Financial Services",
+   "inputs": "synthetic · unverified (assumption)",
+   "label": "synthetic · projected",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-V0AE1F704",
+   "what": "The allocation is the yearly running budget of the department. The funding for change is a second, separate sum",
+   "why_missing": "Stage 21 sets no running budget for this division"
+  },
+  {
+   "allocation_minor": 1000000000,
+   "change_funding_minor": 910000000,
+   "currency": "USD",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "division": "Enterprise Technology",
+   "inputs": "synthetic · unverified (assumption)",
+   "label": "synthetic · projected",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-V0AE1F704",
+   "what": "The allocation is the yearly running budget of the department. The funding for change is a second, separate sum",
+   "why_missing": null
+  },
+  {
+   "allocation_minor": null,
+   "change_funding_minor": 575000000,
+   "currency": "USD",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "division": "Commerce & Operations",
+   "inputs": "synthetic · unverified (assumption)",
+   "label": "synthetic · projected",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-V0AE1F704",
+   "what": "The allocation is the yearly running budget of the department. The funding for change is a second, separate sum",
+   "why_missing": "Stage 21 sets no running budget for this division"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 21
+}

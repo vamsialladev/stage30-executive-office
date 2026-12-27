@@ -1,0 +1,1288 @@
+{
+ "fixture": true,
+ "record_type": "capacity_plan",
+ "records": [
+  {
+   "active": true,
+   "evidence_ids": [
+    "EV-250001",
+    "EV-250002",
+    "EV-250003",
+    "EV-250004",
+    "EV-250005",
+    "EV-250006",
+    "EV-250007",
+    "EV-250008",
+    "EV-250009"
+   ],
+   "kind": "adopted",
+   "name": "The adopted plan",
+   "objectives": [
+    {
+     "cover_needed": {},
+     "depends_on": null,
+     "name": "Loyalty parity tests",
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-03",
+     "name": "Loyalty migration, wave 1",
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": 2,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-05",
+     "name": "Loyalty migration, wave 2",
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": 3,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "origin": "synthetic",
+   "plan_id": "PLN-250001",
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 2,
+     "skills": [
+      {
+       "committed_weeks": 18,
+       "free_weeks": 13,
+       "gross_weeks": 55,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 25,
+       "gross_weeks": 25,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 19,
+       "gross_weeks": 25,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 8,
+       "free_weeks": 5,
+       "gross_weeks": 25,
+       "protected_test_weeks": 6,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 6,
+       "free_weeks": 9,
+       "gross_weeks": 35,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 3,
+     "skills": [
+      {
+       "committed_weeks": 16,
+       "free_weeks": 48,
+       "gross_weeks": 80,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 30,
+       "free_weeks": 10,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 22,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 20,
+       "free_weeks": 14,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 18,
+       "free_weeks": 29,
+       "gross_weeks": 55,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 4,
+     "skills": [
+      {
+       "committed_weeks": 30,
+       "free_weeks": 49,
+       "gross_weeks": 95,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 65,
+       "gross_weeks": 65,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 54,
+       "gross_weeks": 60,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 20,
+       "free_weeks": 39,
+       "gross_weeks": 65,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 52,
+       "gross_weeks": 60,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    }
+   ],
+   "scenario_id": "SCN-FY27-V18584D72",
+   "standby_cover": {},
+   "standby_pct": 20,
+   "status": "projected"
+  },
+  {
+   "active": false,
+   "evidence_ids": [
+    "EV-250001",
+    "EV-250002",
+    "EV-250003",
+    "EV-250004",
+    "EV-250005",
+    "EV-250006",
+    "EV-250007",
+    "EV-250008",
+    "EV-250009"
+   ],
+   "kind": "what_if",
+   "name": "Hiring freeze at 12",
+   "objectives": [
+    {
+     "cover_needed": {},
+     "depends_on": null,
+     "name": "Loyalty parity tests",
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-03",
+     "name": "Loyalty migration, wave 1",
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": 3,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-05",
+     "name": "Loyalty migration, wave 2",
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": "after FY2027",
+     "stage": 26,
+     "status": "later",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "origin": "synthetic",
+   "plan_id": "WIF-250001",
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 2,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 16,
+       "gross_weeks": 40,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 6,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 0,
+       "gross_weeks": 20,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 3,
+     "skills": [
+      {
+       "committed_weeks": 18,
+       "free_weeks": 6,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 8,
+       "free_weeks": 6,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 6,
+       "free_weeks": 6,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 4,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 24,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 12,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    }
+   ],
+   "scenario_id": "SCN-FY27-VD8DC305A",
+   "standby_cover": {
+    "OBJ-03": {
+     "qa": 2.4
+    }
+   },
+   "standby_pct": 20,
+   "status": "projected"
+  },
+  {
+   "active": false,
+   "evidence_ids": [
+    "EV-250001",
+    "EV-250002",
+    "EV-250003",
+    "EV-250004",
+    "EV-250005",
+    "EV-250006",
+    "EV-250007",
+    "EV-250008",
+    "EV-250009"
+   ],
+   "kind": "what_if",
+   "name": "Hiring freeze, one data seat proficient in backend work",
+   "objectives": [
+    {
+     "cover_needed": {},
+     "depends_on": null,
+     "name": "Loyalty parity tests",
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-03",
+     "name": "Loyalty migration, wave 1",
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": 3,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-05",
+     "name": "Loyalty migration, wave 2",
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": 4,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "origin": "synthetic",
+   "plan_id": "WIF-250002",
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 2,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 16,
+       "gross_weeks": 40,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 6,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 0,
+       "gross_weeks": 20,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 3,
+     "skills": [
+      {
+       "committed_weeks": 18,
+       "free_weeks": 6,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 9,
+       "gross_weeks": 15,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 8,
+       "free_weeks": 6,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 6,
+       "free_weeks": 6,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 4,
+     "skills": [
+      {
+       "committed_weeks": 16,
+       "free_weeks": 8,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 4,
+       "gross_weeks": 10,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 20,
+       "free_weeks": 4,
+       "gross_weeks": 30,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 0,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    }
+   ],
+   "scenario_id": "SCN-FY27-V9EBCF601",
+   "standby_cover": {
+    "OBJ-03": {
+     "qa": 2.4
+    }
+   },
+   "standby_pct": 20,
+   "status": "projected"
+  },
+  {
+   "active": false,
+   "evidence_ids": [
+    "EV-250001",
+    "EV-250002",
+    "EV-250003",
+    "EV-250004",
+    "EV-250005",
+    "EV-250006",
+    "EV-250007",
+    "EV-250008",
+    "EV-250009"
+   ],
+   "kind": "what_if",
+   "name": "Two senior seats leave and are replaced",
+   "objectives": [
+    {
+     "cover_needed": {},
+     "depends_on": null,
+     "name": "Loyalty parity tests",
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-03",
+     "name": "Loyalty migration, wave 1",
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": 3,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-05",
+     "name": "Loyalty migration, wave 2",
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": 4,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "origin": "synthetic",
+   "plan_id": "WIF-250003",
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 2,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 21,
+       "gross_weeks": 45,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 25,
+       "gross_weeks": 25,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 19,
+       "gross_weeks": 25,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 3,
+       "gross_weeks": 15,
+       "protected_test_weeks": 6,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 15,
+       "gross_weeks": 35,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 3,
+     "skills": [
+      {
+       "committed_weeks": 18,
+       "free_weeks": 41,
+       "gross_weeks": 75,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 30,
+       "free_weeks": 10,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 22,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 8,
+       "free_weeks": 21,
+       "gross_weeks": 35,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 35,
+       "gross_weeks": 55,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 4,
+     "skills": [
+      {
+       "committed_weeks": 46,
+       "free_weeks": 33,
+       "gross_weeks": 95,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 65,
+       "gross_weeks": 65,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 54,
+       "gross_weeks": 60,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 40,
+       "free_weeks": 19,
+       "gross_weeks": 65,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 40,
+       "gross_weeks": 60,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    }
+   ],
+   "scenario_id": "SCN-FY27-VC094D9C4",
+   "standby_cover": {},
+   "standby_pct": 20,
+   "status": "projected"
+  },
+  {
+   "active": false,
+   "evidence_ids": [
+    "EV-250001",
+    "EV-250002",
+    "EV-250003",
+    "EV-250004",
+    "EV-250005",
+    "EV-250006",
+    "EV-250007",
+    "EV-250008",
+    "EV-250009"
+   ],
+   "kind": "what_if",
+   "name": "Two senior seats leave in a freeze",
+   "objectives": [
+    {
+     "cover_needed": {
+      "backend": 2
+     },
+     "depends_on": null,
+     "name": "Loyalty parity tests",
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "stage": 26,
+     "status": "needs_cover",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-03",
+     "name": "Loyalty migration, wave 1",
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": "after FY2027",
+     "stage": 26,
+     "status": "later",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "depends_on": "OBJ-05",
+     "name": "Loyalty migration, wave 2",
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": "after FY2027",
+     "stage": 26,
+     "status": "later",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "origin": "synthetic",
+   "plan_id": "WIF-250004",
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 2,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 6,
+       "gross_weeks": 30,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 0,
+       "gross_weeks": 10,
+       "protected_test_weeks": 4,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 0,
+       "gross_weeks": 20,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 3,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 30,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 4,
+       "gross_weeks": 10,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 12,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    },
+    {
+     "quarter": 4,
+     "skills": [
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 30,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "skill": "platform"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "skill": "ml"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "data"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 4,
+       "gross_weeks": 10,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "skill": "backend"
+      },
+      {
+       "committed_weeks": 0,
+       "free_weeks": 12,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "skill": "qa"
+      }
+     ]
+    }
+   ],
+   "scenario_id": "SCN-FY27-VE5DF026C",
+   "standby_cover": {
+    "OBJ-03": {
+     "backend": 3.2,
+     "qa": 2.4
+    }
+   },
+   "standby_pct": 20,
+   "status": "projected"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 25
+}

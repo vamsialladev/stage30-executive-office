@@ -1,0 +1,130 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 23 export: cost_entries",
+ "description": "Producer: Stage 23. See docs/API_CONTRACT.md for consumers.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 23
+  },
+  "record_type": {
+   "const": "cost_entries"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "entry_id",
+     "benefit_id",
+     "owner",
+     "period",
+     "amount_minor",
+     "currency",
+     "unit",
+     "cost_category",
+     "kind",
+     "evidence_id",
+     "status",
+     "arm",
+     "unit_cost_minor",
+     "quantity",
+     "origin"
+    ],
+    "properties": {
+     "entry_id": {
+      "type": "string",
+      "pattern": "^FIN-[0-9]{6}$"
+     },
+     "benefit_id": {
+      "anyOf": [
+       {
+        "type": "string",
+        "pattern": "^BEN-[0-9]{6}$"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "owner": {
+      "type": "string",
+      "minLength": 1
+     },
+     "period": {
+      "type": "string",
+      "minLength": 1
+     },
+     "amount_minor": {
+      "type": "integer"
+     },
+     "currency": {
+      "const": "USD"
+     },
+     "unit": {
+      "type": "string",
+      "minLength": 1
+     },
+     "cost_category": {
+      "type": "string",
+      "minLength": 1
+     },
+     "kind": {
+      "enum": [
+       "forecast",
+       "observation"
+      ]
+     },
+     "evidence_id": {
+      "type": "string",
+      "pattern": "^EV-[0-9]{6}$"
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "projected",
+       "target"
+      ]
+     },
+     "arm": {
+      "enum": [
+       "baseline",
+       "candidate",
+       null
+      ]
+     },
+     "unit_cost_minor": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "quantity": {
+      "type": [
+       "number",
+       "null"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     }
+    }
+   },
+   "minItems": 1
+  }
+ }
+}

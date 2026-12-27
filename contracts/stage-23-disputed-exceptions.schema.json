@@ -1,0 +1,225 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 23 export: disputed_exceptions",
+ "description": "Producer: Stage 23. See docs/API_CONTRACT.md for consumers.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 23
+  },
+  "record_type": {
+   "const": "disputed_exceptions"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "tenant",
+     "origin",
+     "status",
+     "case_id",
+     "customer_id",
+     "route",
+     "reason",
+     "state",
+     "disputed",
+     "open",
+     "value_minor",
+     "currency",
+     "source_records",
+     "events"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "enum": [
+       "t-hosp",
+       "t-fins",
+       "t-etec",
+       "t-como"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "projected",
+       "target"
+      ]
+     },
+     "case_id": {
+      "type": "string",
+      "pattern": "^CASE-[0-9]{6}$"
+     },
+     "customer_id": {
+      "type": "string",
+      "pattern": "^CUS-[0-9]{6}$"
+     },
+     "route": {
+      "enum": [
+       "auto_matched",
+       "analyst_review",
+       "exception"
+      ]
+     },
+     "reason": {
+      "type": "string",
+      "minLength": 1
+     },
+     "state": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disputed": {
+      "type": "boolean"
+     },
+     "open": {
+      "type": "boolean"
+     },
+     "value_minor": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "currency": {
+      "const": "USD"
+     },
+     "source_records": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "record_id",
+        "feed",
+        "customer_id",
+        "amount_minor",
+        "fee_minor",
+        "currency",
+        "booked_on",
+        "reference",
+        "payee"
+       ],
+       "properties": {
+        "record_id": {
+         "type": "string",
+         "pattern": "^(BNK|STL)-[0-9]{6}$"
+        },
+        "feed": {
+         "enum": [
+          "A",
+          "B"
+         ]
+        },
+        "customer_id": {
+         "type": "string",
+         "pattern": "^CUS-[0-9]{6}$"
+        },
+        "amount_minor": {
+         "type": "integer"
+        },
+        "fee_minor": {
+         "type": "integer"
+        },
+        "currency": {
+         "const": "USD"
+        },
+        "booked_on": {
+         "type": "string",
+         "minLength": 1
+        },
+        "reference": {
+         "type": "string"
+        },
+        "payee": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      },
+      "minItems": 1
+     },
+     "events": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "event_id",
+        "action_key",
+        "actor",
+        "ts",
+        "state",
+        "prior_event_id",
+        "type",
+        "payload_hash"
+       ],
+       "properties": {
+        "event_id": {
+         "type": "string",
+         "pattern": "^EVT-[0-9]{6}$"
+        },
+        "action_key": {
+         "type": "string",
+         "minLength": 1,
+         "maxLength": 128
+        },
+        "actor": {
+         "type": "string",
+         "minLength": 1
+        },
+        "ts": {
+         "type": "string",
+         "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        },
+        "state": {
+         "type": "string",
+         "minLength": 1
+        },
+        "prior_event_id": {
+         "anyOf": [
+          {
+           "type": "string",
+           "pattern": "^EVT-[0-9]{6}$"
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "type": {
+         "type": "string",
+         "minLength": 1
+        },
+        "payload_hash": {
+         "type": "string",
+         "pattern": "^[0-9a-f]{64}$"
+        }
+       }
+      },
+      "minItems": 1
+     }
+    }
+   },
+   "minItems": 40
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "note": "Every value is a made-up planning input for a fictional bank (origin synthetic).",
+ "data_version": "assurance-data-1.0",
+ "policy_version": "assurance-rule-1.0",
+ "seed": 29,
+ "critical_from_minor": 200000,
+ "critical_note": "The same line at which Stage 24 asks for a second approver.",
+ "kinds": {"action": 40, "retrieval": 20, "text": 20, "voice": 10, "code": 10},
+ "critical_cases": 10,
+ "near_duplicate_bp": 9000,
+ "rule": {
+  "version": "assurance-rule-1.0",
+  "floors_bp": {"overall": 9500, "critical": 9500},
+  "least_cases": {"overall": 100, "critical": 10},
+  "unsupported_fields_allowed": 0,
+  "largest_language_gap_bp": 500,
+  "scored_once_per_set": true,
+  "decides": "The floors decide. The cost is reported and does not decide."
+ },
+ "to_reopen": {
+  "critical_cases_at_least": 73,
+  "conditions": ["a new sealed set that nobody has scored", "at least 73 critical cases", "no critical failure", "a rule that is frozen before the run"]
+ },
+ "verdict_ends": "2027-07-05T00:00:00Z",
+ "attempt_cost_minor": {"1.1.0": 40, "1.2.0": 24},
+ "monthly_attempts": 1200,
+ "monthly_note": "The planned disputes a month of Stage 24's business case, one attempt each.",
+ "permissions": {
+  "u-group-eng": ["run", "recommend"],
+  "u-group-risk": ["freeze_rule", "decide"],
+  "u-group-audit": ["check_set", "adjudicate"],
+  "u-group-comm": ["change_permissions", "answer_appeal"]
+ }
+}

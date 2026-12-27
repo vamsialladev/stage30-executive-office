@@ -1,0 +1,175 @@
+{
+ "record_type": "gaps",
+ "records": [
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Withdrawn",
+   "origin": "synthetic",
+   "stage": 30,
+   "text": "$420,000 of savings (FIN-300002, second data store licence). The invoice belongs to FY2026, so this year saved nothing with it."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Failed control",
+   "origin": "synthetic",
+   "stage": 29,
+   "text": "Version 1.2.0 of the payment assistant was refused. The critical cases miss their floor: 8 of 10, and 95% is needed."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Weak evidence",
+   "origin": "synthetic",
+   "stage": 29,
+   "text": "Version 1.1.0 is allowed, and 10 critical cases do not prove 95%. That takes 73 without a failure."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Limit",
+   "origin": "synthetic",
+   "stage": 24,
+   "text": "Dispute refund agent may only draft. A person has to act."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Limit",
+   "origin": "synthetic",
+   "stage": 24,
+   "text": "Loyalty reader may only draft. A person has to act."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Failed control",
+   "origin": "synthetic",
+   "stage": 24,
+   "text": "8 of 27 refund proposals of the agent were wrong. A person stopped them."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Past incident",
+   "origin": "synthetic",
+   "stage": 22,
+   "text": "FND-220001, resolved: The assistant suggested a wrong reason for three disputes, and three customers got the wrong letter."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Failed control",
+   "origin": "synthetic",
+   "stage": 27,
+   "text": "With prices up 75%, budget down 20%, no way of serving fits. It is $6,000 a year short."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Price of a rule",
+   "origin": "synthetic",
+   "stage": 21,
+   "text": "The ranking goes by points. The best list by value alone would be worth $6,414,731 more over five years."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "No money",
+   "origin": "synthetic",
+   "stage": 21,
+   "text": "13 more proposals got no money before the cut either."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Not verified",
+   "origin": "synthetic",
+   "stage": 21,
+   "text": "The hotel pilot has no document for any dollar it is said to save."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Not decided",
+   "origin": "synthetic",
+   "stage": 25,
+   "text": "DEC-250001: How many positions do we fund, and how fast? It is waiting for the CFO (simulated)."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Not decided",
+   "origin": "synthetic",
+   "stage": 25,
+   "text": "DEC-250002: What do we do if hiring freezes at 12, or two senior engineers leave? It is waiting for the CTO (simulated)."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Not decided",
+   "origin": "synthetic",
+   "stage": 25,
+   "text": "DEC-250004: How do we bring in 60 acquired engineers? It is waiting for the CTO (simulated)."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Open work",
+   "origin": "synthetic",
+   "stage": 23,
+   "text": "53 payments worth $32,399.39 are still unresolved."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Open risk",
+   "origin": "synthetic",
+   "stage": 26,
+   "text": "RSK-260001: An AI model wrote both services from the same two pages, so both could share one mistake."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Open risk",
+   "origin": "synthetic",
+   "stage": 26,
+   "text": "RSK-260002: Somebody may read the old service's files without anybody knowing."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Open risk",
+   "origin": "synthetic",
+   "stage": 26,
+   "text": "RSK-260003: Nobody knows what the old service costs to run, so the move may never pay back."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Open risk",
+   "origin": "synthetic",
+   "stage": 26,
+   "text": "RSK-260004: Two services may run side by side for longer than planned."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Open risk",
+   "origin": "synthetic",
+   "stage": 26,
+   "text": "RSK-260005: Only 170 records and 12 members were tried, on one computer."
+  },
+  {
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "kind": "Open risk",
+   "origin": "synthetic",
+   "stage": 26,
+   "text": "RSK-260006: Support staff use two systems during the waves."
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 30
+}

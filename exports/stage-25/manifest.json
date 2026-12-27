@@ -1,0 +1,77 @@
+{
+ "active_plan_id": "PLN-250001",
+ "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
+ "code_dirty": false,
+ "code_revision": "127403208318ac396e296a19d7c79df0c4c19319",
+ "currency": "USD",
+ "data_version": "workforce-1.0",
+ "division": "Enterprise Technology",
+ "files": [
+  {
+   "count": 5,
+   "name": "capacity_plan.json",
+   "record_type": "capacity_plan",
+   "sha256": "99386aaec6e4ea1bbe50b412110b942d32287215a907fc722f925c41c4600e4d"
+  },
+  {
+   "count": 14,
+   "name": "deferred_work.json",
+   "record_type": "deferred_work",
+   "sha256": "13926b4cd5dd70aebbe0ca6a701a147735bb4ffdb6c1386ad0492e7350ecb1a9"
+  },
+  {
+   "count": 16,
+   "name": "planning_inputs.json",
+   "record_type": "planning_inputs",
+   "sha256": "a030b29b814a76b2f2f95bd0bf7dae1eb40071bad2148114a3909fab81f734bd"
+  },
+  {
+   "count": 4,
+   "name": "decisions.json",
+   "record_type": "decisions",
+   "sha256": "f97ce539c468bd6fe3f77cf51595d8ea897abe1dfb167b41acd85e9b02811c27"
+  },
+  {
+   "count": 9,
+   "name": "evidence.json",
+   "record_type": "evidence",
+   "sha256": "3d0c75a3a101f3c24baf48dc0ac5af58da2fd95583b636be5ae53a6954a3c154"
+  }
+ ],
+ "fixture_inputs": [],
+ "generated_at": "2027-01-04T09:00:00Z",
+ "inputs": [
+  {
+   "files": [
+    {
+     "count": 4,
+     "name": "funding_limits.json",
+     "sha256": "cd60441434404d3df1e08e0056186fb7ba98107db7aadf4a79966a0df67aa058"
+    }
+   ],
+   "source": "exports/stage-21/funding_limits.json",
+   "stage": 21,
+   "status": "real local export"
+  },
+  {
+   "files": [
+    {
+     "count": 2,
+     "name": "cost_assumptions.json",
+     "sha256": "9f230e6b3684c0a0bdd2964a8295f7c49b6dc8fafea317f080abbb7d518f2260"
+    }
+   ],
+   "source": "exports/stage-27/cost_assumptions.json",
+   "stage": 27,
+   "status": "real local export"
+  }
+ ],
+ "parent_id": "SCN-FY27-GROUP",
+ "period": "FY2027",
+ "policy_version": "workforce-policy-1.0",
+ "producer_command": "python -m meridian demo",
+ "scenario_id": "SCN-FY27-VB69951F1",
+ "schema_version": "1.0",
+ "seed": 20270104,
+ "stage": 25
+}

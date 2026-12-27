@@ -1,0 +1,33 @@
+{
+ "note": "Short records for one fictional candidate. Not legal advice.",
+ "assessments": [
+  {
+   "area": "Privacy",
+   "question": "May customers' notes be read by a model?",
+   "finding": "Only to suggest a reason to an analyst. No other use, and no training on the notes",
+   "owner": "Privacy lead (simulated)",
+   "review_date": "2027-06-30"
+  },
+  {
+   "area": "Intellectual property",
+   "question": "Who owns the notes and the suggestions?",
+   "finding": "The notes are the bank's own records. The model supplier's terms are not checked, because the supplier is fictional",
+   "owner": "Legal counsel (simulated)",
+   "review_date": "2027-04-07"
+  },
+  {
+   "area": "Third party",
+   "question": "Can the host fail or leave?",
+   "finding": "The assistant can be switched off and analysts go on by hand. The host's review ends on 2027-01-31",
+   "owner": "Third-party risk manager (simulated)",
+   "review_date": "2027-01-31"
+  },
+  {
+   "area": "Cross-border",
+   "question": "Do notes from the EU leave the EU?",
+   "finding": "Open. The first release is planned with separate US and EU storage [assumption]. It must be confirmed before any real use",
+   "owner": "Privacy lead (simulated)",
+   "review_date": "2027-04-07"
+  }
+ ]
+}

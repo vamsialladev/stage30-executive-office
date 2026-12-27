@@ -1,0 +1,10 @@
+{
+ "kwh_a_year": 2943,
+ "meaning": "an estimate. No energy was measured",
+ "note": "assumption",
+ "origin": "synthetic",
+ "source": "a guess by the author, not a data sheet and not a meter",
+ "status": "unverified",
+ "unit": "kWh a year",
+ "utilization_bp": 3000
+}

@@ -1,0 +1,213 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 26 export manifest",
+ "description": "inputs lists what was read from Stages 25 and 28. fixture_inputs lists each input that is a stand-in.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "stage",
+  "schema_version",
+  "scenario_id",
+  "period",
+  "currency",
+  "boundary",
+  "generated_at",
+  "code_revision",
+  "producer_command",
+  "inputs",
+  "fixture_inputs",
+  "files",
+  "contract_run"
+ ],
+ "properties": {
+  "stage": {
+   "const": 26
+  },
+  "schema_version": {
+   "const": "1.0"
+  },
+  "scenario_id": {
+   "type": "string",
+   "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+  },
+  "period": {
+   "type": "string",
+   "minLength": 1
+  },
+  "currency": {
+   "const": "USD"
+  },
+  "boundary": {
+   "type": "string",
+   "minLength": 1
+  },
+  "generated_at": {
+   "type": "string",
+   "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+  },
+  "code_revision": {
+   "type": "string",
+   "minLength": 1
+  },
+  "producer_command": {
+   "type": "string",
+   "minLength": 1
+  },
+  "fixture_inputs": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "file",
+     "replace_with_stage"
+    ],
+    "properties": {
+     "file": {
+      "type": "string",
+      "minLength": 1
+     },
+     "replace_with_stage": {
+      "type": "integer"
+     }
+    }
+   },
+   "minItems": 0
+  },
+  "files": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "record_type",
+     "count",
+     "sha256"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "record_type": {
+      "type": "string",
+      "minLength": 1
+     },
+     "count": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     }
+    }
+   },
+   "minItems": 5
+  },
+  "inputs": {
+   "type": "array",
+   "minItems": 2,
+   "items": {
+    "type": "object",
+    "required": [
+     "stage",
+     "source",
+     "status",
+     "files"
+    ],
+    "properties": {
+     "stage": {
+      "enum": [
+       25,
+       28
+      ]
+     },
+     "source": {
+      "type": "string",
+      "minLength": 1
+     },
+     "status": {
+      "enum": [
+       "real local export",
+       "SIMULATED ONLY"
+      ]
+     },
+     "files": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "name",
+        "count",
+        "sha256"
+       ],
+       "properties": {
+        "name": {
+         "type": "string",
+         "minLength": 1
+        },
+        "count": {
+         "type": "integer",
+         "minimum": 0
+        },
+        "sha256": {
+         "type": "string",
+         "pattern": "^[0-9a-f]{64}$"
+        }
+       },
+       "additionalProperties": false
+      },
+      "minItems": 1
+     }
+    }
+   }
+  },
+  "contract_run": {
+   "type": "object",
+   "required": [
+    "producer_command",
+    "recorded_at",
+    "sources"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "recorded_at": {
+     "type": "string",
+     "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "producer_command": {
+     "type": "string",
+     "minLength": 1
+    },
+    "sources": {
+     "type": "object",
+     "required": [
+      "contract",
+      "legacy",
+      "modern",
+      "runner"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "legacy": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$"
+      },
+      "modern": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$"
+      },
+      "contract": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$"
+      },
+      "runner": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$"
+      }
+     }
+    }
+   }
+  }
+ }
+}

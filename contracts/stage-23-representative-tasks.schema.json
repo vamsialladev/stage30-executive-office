@@ -1,0 +1,190 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 23 export: representative_tasks",
+ "description": "Producer: Stage 23. See docs/API_CONTRACT.md for consumers.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 23
+  },
+  "record_type": {
+   "const": "representative_tasks"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "tenant",
+     "origin",
+     "status",
+     "task_id",
+     "kind",
+     "bank_record",
+     "settlement_records",
+     "expected_b_ids"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "enum": [
+       "t-hosp",
+       "t-fins",
+       "t-etec",
+       "t-como"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "projected",
+       "target"
+      ]
+     },
+     "task_id": {
+      "type": "string",
+      "pattern": "^TSK-[0-9]{6}$"
+     },
+     "kind": {
+      "type": "string",
+      "minLength": 1
+     },
+     "bank_record": {
+      "type": "object",
+      "required": [
+       "record_id",
+       "feed",
+       "customer_id",
+       "amount_minor",
+       "fee_minor",
+       "currency",
+       "booked_on",
+       "reference",
+       "payee"
+      ],
+      "properties": {
+       "record_id": {
+        "type": "string",
+        "pattern": "^(BNK|STL)-[0-9]{6}$"
+       },
+       "feed": {
+        "enum": [
+         "A",
+         "B"
+        ]
+       },
+       "customer_id": {
+        "type": "string",
+        "pattern": "^CUS-[0-9]{6}$"
+       },
+       "amount_minor": {
+        "type": "integer"
+       },
+       "fee_minor": {
+        "type": "integer"
+       },
+       "currency": {
+        "const": "USD"
+       },
+       "booked_on": {
+        "type": "string",
+        "minLength": 1
+       },
+       "reference": {
+        "type": "string"
+       },
+       "payee": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     },
+     "settlement_records": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "record_id",
+        "feed",
+        "customer_id",
+        "amount_minor",
+        "fee_minor",
+        "currency",
+        "booked_on",
+        "reference",
+        "payee"
+       ],
+       "properties": {
+        "record_id": {
+         "type": "string",
+         "pattern": "^(BNK|STL)-[0-9]{6}$"
+        },
+        "feed": {
+         "enum": [
+          "A",
+          "B"
+         ]
+        },
+        "customer_id": {
+         "type": "string",
+         "pattern": "^CUS-[0-9]{6}$"
+        },
+        "amount_minor": {
+         "type": "integer"
+        },
+        "fee_minor": {
+         "type": "integer"
+        },
+        "currency": {
+         "const": "USD"
+        },
+        "booked_on": {
+         "type": "string",
+         "minLength": 1
+        },
+        "reference": {
+         "type": "string"
+        },
+        "payee": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      },
+      "minItems": 0
+     },
+     "expected_b_ids": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^STL-[0-9]{6}$"
+      },
+      "minItems": 0
+     }
+    }
+   },
+   "minItems": 1
+  }
+ }
+}

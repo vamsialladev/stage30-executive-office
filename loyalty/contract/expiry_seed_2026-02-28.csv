@@ -1,0 +1,2 @@
+txn_id,type,member_id,amount,currency,points,event_time,reverses_txn_id
+X-06-a,EARN,MC-000010,75.00,USD,,2024-02-29T09:00:00Z,

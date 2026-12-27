@@ -1,0 +1,131 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 21 export: funding_decision",
+ "description": "Stage 21: every proposal before and after the cut, with its place, its result and the reason",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 21
+  },
+  "record_type": {
+   "const": "funding_decision"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "benefit_minor",
+     "case",
+     "chosen_by_author",
+     "cost_minor",
+     "currency",
+     "disclosure",
+     "division_name",
+     "id",
+     "label",
+     "mandatory",
+     "name",
+     "needs",
+     "npv_minor",
+     "origin",
+     "rank",
+     "run_minor",
+     "scenario_id",
+     "score_x100",
+     "state",
+     "why"
+    ],
+    "properties": {
+     "benefit_minor": {
+      "type": "integer"
+     },
+     "case": {
+      "type": "string",
+      "minLength": 1
+     },
+     "chosen_by_author": {
+      "type": "boolean"
+     },
+     "cost_minor": {
+      "type": "integer"
+     },
+     "currency": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "division_name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "id": {
+      "type": "string",
+      "pattern": "^P-[0-9]{2}$"
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1
+     },
+     "mandatory": {
+      "type": "boolean"
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "needs": {
+      "type": [
+       "null",
+       "string"
+      ],
+      "pattern": "^P-[0-9]{2}$"
+     },
+     "npv_minor": {
+      "type": "integer"
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "rank": {
+      "type": "integer"
+     },
+     "run_minor": {
+      "type": "integer"
+     },
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "score_x100": {
+      "type": "integer"
+     },
+     "state": {
+      "type": "string",
+      "minLength": 1
+     },
+     "why": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

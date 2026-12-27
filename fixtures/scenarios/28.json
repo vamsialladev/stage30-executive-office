@@ -1,0 +1,21 @@
+{
+ "scenario": "28",
+ "stage": 30,
+ "name": "a challenged saving",
+ "precondition": "The page shows $1,150,000 of savings with an invoice. One invoice of $420,000 belongs to another year.",
+ "changed_input": {
+  "entry_id": "FIN-300002"
+ },
+ "expected": {
+  "before_minor": 115000000,
+  "after_minor": 73000000,
+  "same_after_three_times": true,
+  "old_version_approved": "InvalidState",
+  "new_version": 2,
+  "still_on_record": [
+   "FIN-300002"
+  ]
+ },
+ "customer_impact": "None. It is about our own numbers.",
+ "recovery": "The CFO withdraws the entry. The page gets a new version, and the old one stays readable."
+}

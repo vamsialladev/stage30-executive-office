@@ -1,0 +1,264 @@
+{
+ "note": "Fictional systems, data and vendors. Owners are simulated roles.",
+ "assets": [
+  {
+   "asset_id": "AST-220001",
+   "kind": "system",
+   "name": "Payment dispute assistant",
+   "owner": "Payments operations manager",
+   "use": "Helps analysts with disputes",
+   "tier": "elevated",
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "status": "active",
+   "depends_on": [
+    "AST-220002",
+    "AST-220003",
+    "AST-220004",
+    "AST-220005"
+   ],
+   "source": "fixture"
+  },
+  {
+   "asset_id": "AST-220002",
+   "kind": "model",
+   "name": "Dispute reason model (simulated)",
+   "owner": "Engineering lead",
+   "use": "Suggests a reason from a note",
+   "tier": "elevated",
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "status": "active",
+   "depends_on": [
+    "AST-220003"
+   ],
+   "source": "fixture"
+  },
+  {
+   "asset_id": "AST-220003",
+   "kind": "dataset",
+   "name": "Dispute notes",
+   "owner": "Customer resolution lead",
+   "use": "Notes that customers and analysts wrote",
+   "tier": "elevated",
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "status": "active",
+   "depends_on": [],
+   "source": "fixture",
+   "contract": {
+    "record_of_truth": "The dispute case log",
+    "fields": [
+     "case_id",
+     "note",
+     "reason"
+    ],
+    "personal_data": true,
+    "retention_days": 730,
+    "permitted_use": "Handling the dispute",
+    "licence": "Own data, written by customers and staff",
+    "deletion": "By record, checked afterwards"
+   },
+   "comes_from": [
+    "AST-220004"
+   ]
+  },
+  {
+   "asset_id": "AST-220004",
+   "kind": "dataset",
+   "name": "Matched payments",
+   "owner": "Ledger data lead",
+   "use": "Which payment a dispute is about",
+   "tier": "moderate",
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "status": "active",
+   "depends_on": [],
+   "source": "fixture",
+   "contract": {
+    "record_of_truth": "Stage 23 exports",
+    "fields": [
+     "case_id",
+     "amount",
+     "date"
+    ],
+    "personal_data": false,
+    "retention_days": 2555,
+    "permitted_use": "Reconciliation and disputes",
+    "licence": "Own data",
+    "deletion": "By period"
+   },
+   "comes_from": []
+  },
+  {
+   "asset_id": "AST-220005",
+   "kind": "vendor",
+   "name": "Cloud host (fictional)",
+   "owner": "Third-party risk manager",
+   "use": "Runs the assistant",
+   "tier": "elevated",
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "status": "active",
+   "depends_on": [],
+   "source": "fixture",
+   "reviewed_until": "2027-01-31T00:00:00Z"
+  },
+  {
+   "asset_id": "AST-220006",
+   "kind": "system",
+   "name": "Legacy FAQ bot",
+   "owner": "Payments operations manager",
+   "use": "Answered common questions before 2026",
+   "tier": "moderate",
+   "geography": [
+    "US"
+   ],
+   "status": "active",
+   "depends_on": [],
+   "source": "fixture"
+  },
+  {
+   "asset_id": "AST-220007",
+   "kind": "system",
+   "name": "Customer help page",
+   "owner": "Payments operations manager",
+   "use": "Sends visitors to the FAQ bot",
+   "tier": "moderate",
+   "geography": [
+    "US",
+    "EU"
+   ],
+   "status": "active",
+   "depends_on": [
+    "AST-220006"
+   ],
+   "source": "fixture"
+  }
+ ],
+ "glossary": {
+  "dispute": "A customer says a payment or a charge is wrong",
+  "dispute reason": "One of the fixed reasons in the refund policy",
+  "right to use": "A written permission for one purpose, with an end date"
+ },
+ "rights": [
+  {
+   "asset_id": "AST-220004",
+   "status": "current",
+   "basis": "The data owner agreed to use in dispute tools, in writing (simulated)",
+   "until": "2027-12-31T00:00:00Z"
+  },
+  {
+   "asset_id": "AST-220003",
+   "status": "uncertain",
+   "basis": "The notice to customers names dispute handling. It does not say whether a model may read the notes",
+   "until": null
+  }
+ ],
+ "restored": {
+  "asset_id": "AST-220003",
+  "status": "current",
+  "basis": "The privacy lead confirmed that suggesting a reason to an analyst is part of dispute handling, in writing (simulated)",
+  "until": "2027-06-30T00:00:00Z"
+ },
+ "archive": {
+  "asset_id": "AST-220006",
+  "answers": [
+   {
+    "q": "How do I dispute a payment?",
+    "a": "Call the number on your statement."
+   },
+   {
+    "q": "How long does a refund take?",
+    "a": "Five working days."
+   }
+  ]
+ },
+ "rows": [
+  {
+   "row_id": "NOTE-001",
+   "asset_id": "AST-220003",
+   "age_days": 12
+  },
+  {
+   "row_id": "NOTE-002",
+   "asset_id": "AST-220003",
+   "age_days": 40
+  },
+  {
+   "row_id": "NOTE-003",
+   "asset_id": "AST-220003",
+   "age_days": 90
+  },
+  {
+   "row_id": "NOTE-004",
+   "asset_id": "AST-220003",
+   "age_days": 180
+  },
+  {
+   "row_id": "NOTE-005",
+   "asset_id": "AST-220003",
+   "age_days": 200
+  },
+  {
+   "row_id": "NOTE-006",
+   "asset_id": "AST-220003",
+   "age_days": 270
+  },
+  {
+   "row_id": "NOTE-007",
+   "asset_id": "AST-220003",
+   "age_days": 330
+  },
+  {
+   "row_id": "NOTE-008",
+   "asset_id": "AST-220003",
+   "age_days": 360
+  },
+  {
+   "row_id": "NOTE-009",
+   "asset_id": "AST-220003",
+   "age_days": 365
+  },
+  {
+   "row_id": "NOTE-010",
+   "asset_id": "AST-220003",
+   "age_days": 366
+  },
+  {
+   "row_id": "NOTE-011",
+   "asset_id": "AST-220003",
+   "age_days": 400
+  },
+  {
+   "row_id": "NOTE-012",
+   "asset_id": "AST-220003",
+   "age_days": 520
+  },
+  {
+   "row_id": "NOTE-013",
+   "asset_id": "AST-220003",
+   "age_days": 610
+  },
+  {
+   "row_id": "NOTE-014",
+   "asset_id": "AST-220003",
+   "age_days": 700
+  },
+  {
+   "row_id": "NOTE-015",
+   "asset_id": "AST-220003",
+   "age_days": 729
+  }
+ ]
+}

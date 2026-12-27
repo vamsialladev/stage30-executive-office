@@ -1,0 +1,68 @@
+{
+ "note": "Everything here is made up, apart from the four pilot inputs and the two ceilings, which the exercise sets. No real company, team or proposal is described.",
+ "data_version": "proposals-1.0",
+ "policy_version": "funding-rule-1.0",
+ "discount_bp": 1000,
+ "years": 5,
+ "ceilings_minor": {"before": 5000000000, "after": 3500000000},
+ "weights": {"fit": 30, "value": 30, "ready": 20, "safe": 20},
+ "other_weights": [
+  {"fit": 25, "value": 25, "ready": 25, "safe": 25},
+  {"fit": 40, "value": 20, "ready": 20, "safe": 20},
+  {"fit": 20, "value": 40, "ready": 20, "safe": 20},
+  {"fit": 30, "value": 30, "ready": 10, "safe": 30},
+  {"fit": 30, "value": 30, "ready": 30, "safe": 10}
+ ],
+ "divisions": [
+  {"name": "Hospitality", "tenant": "t-hosp", "engineer_weeks": 520},
+  {"name": "Financial Services", "tenant": "t-fins", "engineer_weeks": 520},
+  {"name": "Enterprise Technology", "tenant": "t-etec", "engineer_weeks": 520},
+  {"name": "Commerce & Operations", "tenant": "t-como", "engineer_weeks": 520}
+ ],
+ "pilot": {
+  "name": "Hotel staff assistant",
+  "division": "Hospitality",
+  "people": 10000,
+  "adoption_bp": 6000,
+  "days": 220,
+  "minutes": 20,
+  "rate_minor": 3500,
+  "cash_bp": 2000,
+  "cost_minor": 550000000,
+  "stop_below_bp": 5000,
+  "next_review": "2027-04-07"
+ },
+ "claim": {"claimed_minor": 1500000000, "spent_minor": 1000000000, "cash_minor": 200000000},
+ "written_off": {"P-08": 70000000},
+ "departments": [
+  {"name": "Front desk", "eligible": 2400, "active": 1800, "trained": 2100, "left": 190, "rework_bp": 600, "tickets": 310, "bottleneck": "Slow answers at check-in time"},
+  {"name": "Housekeeping", "eligible": 2600, "active": 1040, "trained": 1500, "left": 420, "rework_bp": 1400, "tickets": 520, "bottleneck": "Few shared devices on each floor"},
+  {"name": "Food and drink", "eligible": 1500, "active": 750, "trained": 980, "left": 260, "rework_bp": 1100, "tickets": 240, "bottleneck": "No quiet time for training"},
+  {"name": "Reservations", "eligible": 900, "active": 765, "trained": 870, "left": 60, "rework_bp": 400, "tickets": 95, "bottleneck": "Answers miss local rate rules"},
+  {"name": "Events", "eligible": 700, "active": 455, "trained": 560, "left": 55, "rework_bp": 700, "tickets": 80, "bottleneck": "Quotes still need a second system"},
+  {"name": "Maintenance", "eligible": 800, "active": 360, "trained": 520, "left": 70, "rework_bp": 900, "tickets": 130, "bottleneck": "Parts list is out of date"},
+  {"name": "Guest relations", "eligible": 600, "active": 480, "trained": 570, "left": 45, "rework_bp": 500, "tickets": 60, "bottleneck": "Drafts need a warmer tone"},
+  {"name": "Hotel offices", "eligible": 500, "active": 350, "trained": 460, "left": 25, "rework_bp": 500, "tickets": 45, "bottleneck": "Month end leaves no time"}
+ ],
+ "months_active": [600, 1150, 1700, 2300, 2900, 3450, 4000, 4500, 4950, 5350, 5700, 6000],
+ "running_budgets_minor": {"Enterprise Technology": 1000000000},
+ "named": [
+  {"id": "P-01", "name": "Payment access and audit controls", "division": 1, "cost": 1800, "run": 150, "benefit": 0, "fit": 90, "ready": 90, "risk": 10, "weeks": 40, "mandatory": true},
+  {"id": "P-02", "name": "Privacy and retention controls", "division": 2, "cost": 1400, "run": 120, "benefit": 0, "fit": 90, "ready": 85, "risk": 10, "weeks": 40, "mandatory": true},
+  {"id": "P-03", "name": "Payment dispute assistant", "division": 1, "cost": 1500, "run": 189, "benefit": 1150, "fit": 90, "ready": 85, "risk": 25, "weeks": 45, "started": true, "serving": true},
+  {"id": "P-04", "name": "Invoice checking", "division": 2, "cost": 1200, "run": 151, "benefit": 900, "fit": 80, "ready": 80, "risk": 25, "weeks": 40, "serving": true},
+  {"id": "P-05", "name": "Guest request drafts", "division": 0, "cost": 1300, "run": 114, "benefit": 850, "fit": 80, "ready": 85, "risk": 20, "weeks": 40, "started": true, "serving": true},
+  {"id": "P-06", "name": "Group forecasting and stock allocation", "division": 3, "cost": 3200, "run": 200, "benefit": 2600, "fit": 95, "ready": 80, "risk": 25, "weeks": 60, "needs": "P-07"},
+  {"id": "P-07", "name": "Shared data platform, phase 2", "division": 3, "cost": 5000, "run": 400, "benefit": 2170, "fit": 66, "ready": 62, "risk": 45, "weeks": 80},
+  {"id": "P-08", "name": "Legacy call-centre bot upgrade", "division": 0, "cost": 2600, "run": 420, "benefit": 1340, "fit": 60, "ready": 68, "risk": 40, "weeks": 50, "started": true}
+ ],
+ "others": {
+  "seed": 20270104,
+  "names": [
+   ["Room price suggestions", "Housekeeping rota planner", "Guest review summaries", "Late check-out offers", "Energy use alerts", "Menu waste forecast", "Lost property matching", "Group booking quotes", "Pool and spa staffing", "Airport transfer planning", "Loyalty letter drafts"],
+   ["Card fee analysis", "Merchant onboarding checks", "Late payment reminders", "Fraud alert triage", "Tax form reader", "Cash forecast by site", "Statement explanations", "Refund pattern alerts", "Audit sample picker", "Credit limit reviews", "Month-end checklist"],
+   ["Service desk answers", "Code review hints", "Access request routing", "Outage summaries", "Contract search", "Software licence tracking", "Test data maker", "Device repair forecast", "Knowledge base cleaning", "Meeting notes"],
+   ["Supplier lead times", "Return reason sorting", "Product text drafts", "Warehouse slot planning", "Delivery delay alerts", "Shelf photo checks", "Promotion planning", "Pallet damage reports", "Customer question routing", "Packaging choice"]
+  ]
+ }
+}

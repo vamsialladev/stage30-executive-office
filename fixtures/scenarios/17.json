@@ -1,0 +1,9 @@
+{
+  "scenario": "17", "stage": 26, "name": "incompatible acquisition",
+  "precondition": "An acquired company sends its points file. It is in euros and has its own member numbers.",
+  "changed_input": {"file": "acquired_company.csv", "currency": "EUR"},
+  "expected": {"records": 6, "posted": 0, "rejected_with_a_reason": 6,
+               "reasons": ["MISSING_MEMBER", "UNKNOWN_MEMBER", "UNSUPPORTED_CURRENCY"], "source_file_unchanged": true},
+  "customer_impact": "The acquired company's members get no points here yet. Nobody gets wrong ones.",
+  "recovery": "Agree a member mapping and a currency rule first, as a new rule version. Then send the same source file again."
+}

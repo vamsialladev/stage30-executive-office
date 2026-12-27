@@ -1,0 +1,1161 @@
+{
+ "schema_version": "1.0",
+ "tenant": "t-etec",
+ "division": "Enterprise Technology",
+ "data_version": "workforce-1.0",
+ "policy_version": "workforce-policy-1.0",
+ "label_note": "Every value in this file is made up. Origin: synthetic. Status: unverified. Note: assumption. Source says whether the brief gave it or it was chosen for this stage. Results calculated from them are projected.",
+ "inputs": {
+  "allocation_minor": {
+   "name": "Annual allocation",
+   "value": 1000000000,
+   "unit": "cents a year",
+   "source": "brief",
+   "why": "One year's money, before the 5% reserve",
+   "range": [
+    300000000,
+    1600000000
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "reserve_bp": {
+   "name": "Reserve",
+   "value": 500,
+   "unit": "basis points",
+   "source": "brief",
+   "why": "5% held in reserve",
+   "range": [
+    0,
+    3000
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "loaded_comp_minor": {
+   "name": "Loaded cost of a seat",
+   "value": 19000000,
+   "unit": "cents a seat a year",
+   "source": "brief",
+   "why": "Pay, benefits and overhead for one seat",
+   "range": [
+    12000000,
+    30000000
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "training_minor": {
+   "name": "Training",
+   "value": 400000,
+   "unit": "cents a person a year",
+   "source": "brief",
+   "why": "Paid once a year for each person, on arrival",
+   "range": [
+    0,
+    1000000
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "vendor_minor": {
+   "name": "Cloud and vendors",
+   "value": 180000000,
+   "unit": "cents a year",
+   "source": "brief",
+   "why": "Cloud and vendors",
+   "range": [
+    20000000,
+    400000000
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "positions_funded": {
+   "name": "Funded positions",
+   "value": 39,
+   "unit": "seats",
+   "source": "brief",
+   "why": "40 wanted, 39 fit",
+   "range": [
+    12,
+    40
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "weeks_x100": {
+   "name": "Working weeks per seat",
+   "value": 1000,
+   "unit": "hundredths of an engineer-week a seat a quarter",
+   "source": "chosen for this stage",
+   "why": "13 weeks, less 1.5 for leave and 1.5 for training and meetings. Chosen because it is easy to check by hand",
+   "range": [
+    500,
+    1300
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "first_quarter_x100": {
+   "name": "Weeks from a new hire, first quarter",
+   "value": 500,
+   "unit": "hundredths of an engineer-week a new hire",
+   "source": "chosen for this stage",
+   "why": "A new hire gives half in the first quarter",
+   "range": [
+    0,
+    1300
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "effort_pct": {
+   "name": "Effort of the objectives",
+   "value": 100,
+   "unit": "percent of the planned effort",
+   "source": "chosen for this stage",
+   "why": "Lets every objective grow or shrink together",
+   "range": [
+    50,
+    200
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "wave_delay": {
+   "name": "Hiring delay",
+   "value": 0,
+   "unit": "quarters",
+   "source": "chosen for this stage",
+   "why": "Moves every hiring wave and every replacement",
+   "range": [
+    0,
+    2
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "single_wave": {
+   "name": "All hires at once",
+   "value": 0,
+   "unit": "0 or 1",
+   "source": "chosen for this stage",
+   "why": "1 puts every hire on 1 April",
+   "range": [
+    0,
+    1
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "freeze_from": {
+   "name": "Hiring freeze starts",
+   "value": 0,
+   "unit": "quarter, 0 for none",
+   "source": "chosen for this stage",
+   "why": "No seat starts in or after this quarter, and nobody who leaves is replaced",
+   "range": [
+    0,
+    4
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "two_departures": {
+   "name": "Two senior seats leave",
+   "value": 0,
+   "unit": "0 or 1",
+   "source": "chosen for this stage",
+   "why": "1 means POS-01 and POS-09 leave on 31 March",
+   "range": [
+    0,
+    1
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "reskill": {
+   "name": "Retrain one data seat",
+   "value": 0,
+   "unit": "0 none, 1 training completed, 2 proficiency shown",
+   "source": "chosen for this stage",
+   "why": "POS-08 trains for backend work in Q3. Only 2 adds capacity",
+   "range": [
+    0,
+    2
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "wave_shift": {
+   "name": "Migration waves planned later",
+   "value": 0,
+   "unit": "quarters",
+   "source": "chosen for this stage",
+   "why": "Plans both migration waves later",
+   "range": [
+    0,
+    1
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "standby_pct": {
+   "name": "Safety margin for critical tests",
+   "value": 20,
+   "unit": "percent",
+   "source": "chosen for this stage",
+   "why": "Outside help must be agreed in advance if a critical test would run short at this much extra effort",
+   "range": [
+    0,
+    100
+   ],
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  }
+ },
+ "departing": [
+  "POS-01",
+  "POS-09"
+ ],
+ "reskill_seat": "POS-08",
+ "reskill_to": "backend",
+ "skills": {
+  "platform": "Platform",
+  "ml": "Machine learning",
+  "data": "Data",
+  "backend": "Backend",
+  "qa": "QA"
+ },
+ "seats": {
+  "label": {
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "records": [
+   {
+    "position_id": "POS-01",
+    "skill": "platform",
+    "level": "staff",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-02",
+    "skill": "platform",
+    "level": "senior",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-03",
+    "skill": "platform",
+    "level": "mid",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-04",
+    "skill": "platform",
+    "level": "mid",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-05",
+    "skill": "ml",
+    "level": "senior",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-06",
+    "skill": "ml",
+    "level": "mid",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-07",
+    "skill": "data",
+    "level": "senior",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-08",
+    "skill": "data",
+    "level": "mid",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-09",
+    "skill": "backend",
+    "level": "senior",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-10",
+    "skill": "backend",
+    "level": "mid",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-11",
+    "skill": "qa",
+    "level": "senior",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-12",
+    "skill": "qa",
+    "level": "mid",
+    "starts": 1
+   },
+   {
+    "position_id": "POS-13",
+    "skill": "platform",
+    "level": "senior",
+    "starts": 2
+   },
+   {
+    "position_id": "POS-14",
+    "skill": "platform",
+    "level": "mid",
+    "starts": 2
+   },
+   {
+    "position_id": "POS-15",
+    "skill": "platform",
+    "level": "mid",
+    "starts": 2
+   },
+   {
+    "position_id": "POS-16",
+    "skill": "ml",
+    "level": "senior",
+    "starts": 2
+   },
+   {
+    "position_id": "POS-17",
+    "skill": "data",
+    "level": "senior",
+    "starts": 2
+   },
+   {
+    "position_id": "POS-18",
+    "skill": "backend",
+    "level": "senior",
+    "starts": 2
+   },
+   {
+    "position_id": "POS-19",
+    "skill": "qa",
+    "level": "senior",
+    "starts": 2
+   },
+   {
+    "position_id": "POS-20",
+    "skill": "qa",
+    "level": "mid",
+    "starts": 2
+   },
+   {
+    "position_id": "POS-21",
+    "skill": "qa",
+    "level": "mid",
+    "starts": 2
+   },
+   {
+    "position_id": "POS-22",
+    "skill": "platform",
+    "level": "senior",
+    "starts": 3
+   },
+   {
+    "position_id": "POS-23",
+    "skill": "platform",
+    "level": "mid",
+    "starts": 3
+   },
+   {
+    "position_id": "POS-24",
+    "skill": "ml",
+    "level": "senior",
+    "starts": 3
+   },
+   {
+    "position_id": "POS-25",
+    "skill": "ml",
+    "level": "mid",
+    "starts": 3
+   },
+   {
+    "position_id": "POS-26",
+    "skill": "data",
+    "level": "senior",
+    "starts": 3
+   },
+   {
+    "position_id": "POS-27",
+    "skill": "data",
+    "level": "mid",
+    "starts": 3
+   },
+   {
+    "position_id": "POS-28",
+    "skill": "backend",
+    "level": "senior",
+    "starts": 3
+   },
+   {
+    "position_id": "POS-29",
+    "skill": "backend",
+    "level": "mid",
+    "starts": 3
+   },
+   {
+    "position_id": "POS-30",
+    "skill": "qa",
+    "level": "senior",
+    "starts": 3
+   },
+   {
+    "position_id": "POS-31",
+    "skill": "platform",
+    "level": "senior",
+    "starts": 4
+   },
+   {
+    "position_id": "POS-32",
+    "skill": "ml",
+    "level": "senior",
+    "starts": 4
+   },
+   {
+    "position_id": "POS-33",
+    "skill": "ml",
+    "level": "mid",
+    "starts": 4
+   },
+   {
+    "position_id": "POS-34",
+    "skill": "ml",
+    "level": "mid",
+    "starts": 4
+   },
+   {
+    "position_id": "POS-35",
+    "skill": "data",
+    "level": "senior",
+    "starts": 4
+   },
+   {
+    "position_id": "POS-36",
+    "skill": "data",
+    "level": "mid",
+    "starts": 4
+   },
+   {
+    "position_id": "POS-37",
+    "skill": "backend",
+    "level": "senior",
+    "starts": 4
+   },
+   {
+    "position_id": "POS-38",
+    "skill": "backend",
+    "level": "mid",
+    "starts": 4
+   },
+   {
+    "position_id": "POS-39",
+    "skill": "backend",
+    "level": "mid",
+    "starts": 4
+   },
+   {
+    "position_id": "POS-40",
+    "skill": "backend",
+    "level": "mid",
+    "starts": 4
+   }
+  ]
+ },
+ "teams": [
+  {
+   "skill": "platform",
+   "name": "Platform",
+   "lead": "POS-01"
+  },
+  {
+   "skill": "ml",
+   "name": "Machine learning",
+   "lead": "POS-05"
+  },
+  {
+   "skill": "data",
+   "name": "Data",
+   "lead": "POS-07"
+  },
+  {
+   "skill": "backend",
+   "name": "Backend services",
+   "lead": "POS-09"
+  },
+  {
+   "skill": "qa",
+   "name": "Quality",
+   "lead": "POS-11"
+  }
+ ],
+ "partners": [
+  [
+   "Security",
+   "Reviews access and incident reports"
+  ],
+  [
+   "Finance",
+   "Holds the ceiling and the reserve"
+  ],
+  [
+   "HR",
+   "Hears appeals and owns every employment decision"
+  ],
+  [
+   "Payments Operations",
+   "Uses the gateway and the release tests"
+  ],
+  [
+   "Property IT",
+   "Reports problems from the hotels"
+  ]
+ ],
+ "cover_rules": {
+  "owns_at_most": 1,
+  "backs_up_at_most": 2
+ },
+ "services": {
+  "label": {
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "records": [
+   {
+    "service_id": "SVC-01",
+    "name": "Model gateway",
+    "skills": [
+     "platform"
+    ],
+    "run_skill": "platform",
+    "run_weeks": 10,
+    "hotel_stage": "12",
+    "owner": "POS-01",
+    "backup": "POS-02"
+   },
+   {
+    "service_id": "SVC-02",
+    "name": "Monitoring and traffic control",
+    "skills": [
+     "platform"
+    ],
+    "run_skill": "platform",
+    "run_weeks": 6,
+    "hotel_stage": "17",
+    "owner": "POS-02",
+    "backup": "POS-03"
+   },
+   {
+    "service_id": "SVC-03",
+    "name": "Knowledge search",
+    "skills": [
+     "data",
+     "ml"
+    ],
+    "run_skill": "data",
+    "run_weeks": 6,
+    "hotel_stage": "16",
+    "owner": "POS-07",
+    "backup": "POS-08"
+   },
+   {
+    "service_id": "SVC-04",
+    "name": "Release tests",
+    "skills": [
+     "qa",
+     "ml"
+    ],
+    "run_skill": "qa",
+    "run_weeks": 8,
+    "hotel_stage": "3",
+    "owner": "POS-11",
+    "backup": "POS-12"
+   },
+   {
+    "service_id": "SVC-05",
+    "name": "Identity and guest-data access",
+    "skills": [
+     "backend",
+     "platform"
+    ],
+    "run_skill": "backend",
+    "run_weeks": 6,
+    "hotel_stage": "18",
+    "owner": "POS-09",
+    "backup": null
+   }
+  ]
+ },
+ "cover_after_departures": {
+  "SVC-01": [
+   "POS-02",
+   "POS-03"
+  ],
+  "SVC-02": [
+   "POS-03",
+   "POS-04"
+  ],
+  "SVC-03": [
+   "POS-07",
+   "POS-08"
+  ],
+  "SVC-04": [
+   "POS-11",
+   "POS-12"
+  ],
+  "SVC-05": [
+   "POS-10",
+   "POS-04"
+  ]
+ },
+ "exercises_passed": {
+  "label": {
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "records": [
+   [
+    "SVC-01",
+    "POS-02"
+   ],
+   [
+    "SVC-02",
+    "POS-03"
+   ],
+   [
+    "SVC-03",
+    "POS-08"
+   ],
+   [
+    "SVC-04",
+    "POS-12"
+   ]
+  ]
+ },
+ "learning": {
+  "label": {
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "records": [
+   {
+    "programme": "Succession exercise: identity service",
+    "skill": "platform",
+    "enrolled": 1,
+    "completed": 0,
+    "proficient": 0
+   },
+   {
+    "programme": "Backend work for data engineers",
+    "skill": "data",
+    "enrolled": 1,
+    "completed": 0,
+    "proficient": 0
+   },
+   {
+    "programme": "Release testing for machine learning engineers",
+    "skill": "ml",
+    "enrolled": 2,
+    "completed": 2,
+    "proficient": 1
+   }
+  ]
+ },
+ "objectives": {
+  "label": {
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "records": [
+   {
+    "objective_id": "OBJ-01",
+    "name": "Release tests for every model change",
+    "protected": true,
+    "quarter": 1,
+    "needs": null,
+    "weeks": {
+     "platform": 4,
+     "qa": 10
+    },
+    "owner": "POS-11",
+    "deputy": "POS-12",
+    "quality_measure": "Every model change in the quarter has a saved test result",
+    "stage": null
+   },
+   {
+    "objective_id": "OBJ-02",
+    "name": "Recovery drill for each critical service",
+    "protected": true,
+    "quarter": 2,
+    "needs": null,
+    "weeks": {
+     "platform": 8,
+     "qa": 8
+    },
+    "owner": "POS-02",
+    "deputy": "POS-04",
+    "quality_measure": "5 of 5 services restored by their backup",
+    "stage": null
+   },
+   {
+    "objective_id": "OBJ-03",
+    "name": "Loyalty parity tests",
+    "protected": true,
+    "quarter": 2,
+    "needs": null,
+    "weeks": {
+     "backend": 6,
+     "qa": 4
+    },
+    "owner": "POS-10",
+    "deputy": "POS-12",
+    "quality_measure": "At least 100 fixed transactions with the same result in both systems",
+    "stage": 26
+   },
+   {
+    "objective_id": "OBJ-04",
+    "name": "Knowledge search for two more divisions",
+    "protected": false,
+    "quarter": 1,
+    "needs": null,
+    "weeks": {
+     "data": 12,
+     "backend": 6
+    },
+    "owner": "POS-07",
+    "deputy": "POS-08",
+    "quality_measure": "Answers cite a source the reader may open",
+    "stage": null
+   },
+   {
+    "objective_id": "OBJ-05",
+    "name": "Loyalty migration, wave 1",
+    "protected": false,
+    "quarter": 2,
+    "needs": "OBJ-03",
+    "weeks": {
+     "platform": 18,
+     "backend": 8,
+     "qa": 6
+    },
+    "owner": "POS-03",
+    "deputy": "POS-04",
+    "quality_measure": "No difference in balances after the shadow run",
+    "stage": 26
+   },
+   {
+    "objective_id": "OBJ-06",
+    "name": "Loyalty migration, wave 2",
+    "protected": false,
+    "quarter": 3,
+    "needs": "OBJ-05",
+    "weeks": {
+     "platform": 16,
+     "backend": 20,
+     "qa": 12
+    },
+    "owner": "POS-03",
+    "deputy": "POS-04",
+    "quality_measure": "No difference in balances, and a rollback that was tried",
+    "stage": 26
+   },
+   {
+    "objective_id": "OBJ-07",
+    "name": "Demand forecasting assistant",
+    "protected": false,
+    "quarter": 3,
+    "needs": null,
+    "weeks": {
+     "ml": 30,
+     "data": 12,
+     "qa": 6
+    },
+    "owner": "POS-05",
+    "deputy": "POS-06",
+    "quality_measure": "Beats a plain seasonal baseline on later data",
+    "stage": null
+   },
+   {
+    "objective_id": "OBJ-08",
+    "name": "Self-service developer platform",
+    "protected": false,
+    "quarter": 4,
+    "needs": null,
+    "weeks": {
+     "platform": 30,
+     "backend": 20
+    },
+    "owner": "POS-01",
+    "deputy": "POS-02",
+    "quality_measure": "A team can deploy without a platform ticket",
+    "stage": null
+   }
+  ]
+ },
+ "organization": {
+  "label": {
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "placements": {
+   "central": {
+    "12": {
+     "central": {
+      "platform": 4,
+      "ml": 2,
+      "data": 2,
+      "backend": 2,
+      "qa": 2
+     }
+    },
+    "39": {
+     "central": {
+      "platform": 10,
+      "ml": 8,
+      "data": 7,
+      "backend": 8,
+      "qa": 6
+     }
+    }
+   },
+   "federated": {
+    "12": {
+     "t-etec": {
+      "platform": 3
+     },
+     "t-hosp": {
+      "backend": 2,
+      "platform": 1
+     },
+     "t-como": {
+      "data": 2,
+      "ml": 1
+     },
+     "t-fins": {
+      "qa": 2,
+      "ml": 1
+     }
+    },
+    "39": {
+     "t-etec": {
+      "platform": 4,
+      "ml": 2,
+      "data": 1,
+      "backend": 2,
+      "qa": 1
+     },
+     "t-hosp": {
+      "platform": 2,
+      "ml": 2,
+      "data": 2,
+      "backend": 2,
+      "qa": 1
+     },
+     "t-como": {
+      "platform": 2,
+      "ml": 2,
+      "data": 2,
+      "backend": 2,
+      "qa": 2
+     },
+     "t-fins": {
+      "platform": 2,
+      "ml": 2,
+      "data": 2,
+      "backend": 2,
+      "qa": 2
+     }
+    }
+   },
+   "hub": {
+    "12": {
+     "hub": {
+      "platform": 4,
+      "data": 2,
+      "qa": 2,
+      "backend": 2
+     },
+     "t-como": {
+      "ml": 1
+     },
+     "t-fins": {
+      "ml": 1
+     }
+    },
+    "39": {
+     "hub": {
+      "platform": 8,
+      "ml": 3,
+      "data": 3,
+      "backend": 4,
+      "qa": 4
+     },
+     "t-hosp": {
+      "platform": 1,
+      "ml": 1,
+      "data": 1,
+      "backend": 1
+     },
+     "t-como": {
+      "ml": 2,
+      "data": 1,
+      "backend": 1,
+      "qa": 1
+     },
+     "t-fins": {
+      "ml": 1,
+      "data": 1,
+      "backend": 1,
+      "qa": 1
+     },
+     "t-etec": {
+      "platform": 1,
+      "ml": 1,
+      "data": 1,
+      "backend": 1
+     }
+    }
+   }
+  },
+  "service_units": {
+   "central": {
+    "SVC-01": "central",
+    "SVC-02": "central",
+    "SVC-03": "central",
+    "SVC-04": "central",
+    "SVC-05": "central"
+   },
+   "hub": {
+    "SVC-01": "hub",
+    "SVC-02": "hub",
+    "SVC-03": "hub",
+    "SVC-04": "hub",
+    "SVC-05": "hub"
+   },
+   "federated": {
+    "SVC-01": "t-etec",
+    "SVC-02": "t-etec",
+    "SVC-03": "t-como",
+    "SVC-04": "t-fins",
+    "SVC-05": "t-hosp"
+   }
+  }
+ },
+ "acquisition": {
+  "label": {
+   "origin": "synthetic",
+   "status": "unverified",
+   "note": "assumption"
+  },
+  "engineers": 60,
+  "day_one": "2027-07-01",
+  "join_quarter": 3,
+  "seats": {
+   "platform": 12,
+   "ml": 10,
+   "data": 10,
+   "backend": 20,
+   "qa": 8
+  },
+  "services": 3,
+  "services_without_documents": 1,
+  "transfer_weeks_each": 2,
+  "ranges": {
+   "low": {
+    "tool_months": 1,
+    "retention_share_pct": 10,
+    "retention_pay_pct": 10,
+    "advice_minor": 7500000
+   },
+   "mid": {
+    "tool_months": 3,
+    "retention_share_pct": 20,
+    "retention_pay_pct": 15,
+    "advice_minor": 15000000
+   },
+   "high": {
+    "tool_months": 6,
+    "retention_share_pct": 30,
+    "retention_pay_pct": 20,
+    "advice_minor": 30000000
+   }
+  },
+  "tools_basis_seats": 40,
+  "plan": [
+   {
+    "by": "Day 1",
+    "workstream": "Continuity",
+    "action": "Name an owner and a different backup for each of the 3 acquired services. Change nothing that is live",
+    "owner": "Integration lead",
+    "exit_check": "Both names are on record for 3 of 3 services"
+   },
+   {
+    "by": "Day 1",
+    "workstream": "Knowledge transfer",
+    "action": "List the services that have no written instructions",
+    "owner": "Acquired platform lead",
+    "exit_check": "The list exists. One service is known to have none"
+   },
+   {
+    "by": "Day 1",
+    "workstream": "Organization",
+    "action": "Tell every team who it reports to for the first 100 days, and how to raise a concern",
+    "owner": "HR partner",
+    "exit_check": "Every team has one reporting line and one contact"
+   },
+   {
+    "by": "Day 1",
+    "workstream": "Cost",
+    "action": "Approve a budget line of its own",
+    "owner": "CFO",
+    "exit_check": "The line is approved, or the plan stops here"
+   },
+   {
+    "by": "Day 30",
+    "workstream": "Continuity",
+    "action": "Share on-call between both sides",
+    "owner": "Engineering operations lead",
+    "exit_check": "Each acquired service has one person from each side on call"
+   },
+   {
+    "by": "Day 30",
+    "workstream": "Knowledge transfer",
+    "action": "Write the missing runbook first",
+    "owner": "Acquired platform lead",
+    "exit_check": "Somebody who did not write it has followed it"
+   },
+   {
+    "by": "Day 30",
+    "workstream": "Organization",
+    "action": "Build a skills matrix by team, with counts only",
+    "owner": "HR partner",
+    "exit_check": "Every skill has a count, and no person is scored"
+   },
+   {
+    "by": "Day 30",
+    "workstream": "Cost",
+    "action": "Compare spending with the plan",
+    "owner": "Finance partner",
+    "exit_check": "Each line shows planned, spent and the reason for a gap"
+   },
+   {
+    "by": "Day 60",
+    "workstream": "Continuity",
+    "action": "The backup runs each service for one day",
+    "owner": "Engineering operations lead",
+    "exit_check": "3 of 3 services ran for a day without the owner"
+   },
+   {
+    "by": "Day 60",
+    "workstream": "Knowledge transfer",
+    "action": "Swap the runbooks between teams and test them",
+    "owner": "Acquired platform lead",
+    "exit_check": "Every runbook was tested by the other side"
+   },
+   {
+    "by": "Day 60",
+    "workstream": "Organization",
+    "action": "Choose for each team: its own spoke, or part of the hub",
+    "owner": "CTO",
+    "exit_check": "Each choice has a reason, and teams were asked first"
+   },
+   {
+    "by": "Day 60",
+    "workstream": "Cost",
+    "action": "List tools that do the same job and pick one of each",
+    "owner": "Integration lead",
+    "exit_check": "Every pair has a decision and an end date"
+   },
+   {
+    "by": "Day 100",
+    "workstream": "Continuity",
+    "action": "Run a recovery drill for all 3 services",
+    "owner": "Engineering operations lead",
+    "exit_check": "3 of 3 restored by the backup"
+   },
+   {
+    "by": "Day 100",
+    "workstream": "Knowledge transfer",
+    "action": "Check that no service depends on one seat",
+    "owner": "Integration lead",
+    "exit_check": "Each service has two seats that are ready"
+   },
+   {
+    "by": "Day 100",
+    "workstream": "Organization",
+    "action": "Put the new structure in force after appeals are heard",
+    "owner": "CTO",
+    "exit_check": "No appeal is open"
+   },
+   {
+    "by": "Day 100",
+    "workstream": "Cost",
+    "action": "Report the actual cost against the low, mid and high plan",
+    "owner": "Finance partner",
+    "exit_check": "The next review date is set"
+   }
+  ]
+ },
+ "rights": {
+  "DEC-250001": [
+   "u-etec-director",
+   "u-etec-cfo",
+   "u-etec-ops",
+   "u-etec-cto"
+  ],
+  "DEC-250002": [
+   "u-etec-director",
+   "u-etec-cto",
+   "u-etec-ops",
+   "u-etec-hr"
+  ],
+  "DEC-250003": [
+   "u-etec-ops",
+   "u-etec-cto",
+   "service-owners",
+   "u-etec-hr"
+  ],
+  "DEC-250004": [
+   "u-etec-director",
+   "u-etec-cto",
+   "u-etec-integration",
+   "u-etec-hr"
+  ]
+ }
+}

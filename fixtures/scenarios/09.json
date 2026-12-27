@@ -1,0 +1,9 @@
+{
+  "scenario": "09", "stage": 23, "name": "cheaper competitor",
+  "precondition": "Baseline scenario. A fictional competitor charges $1.50 per success.",
+  "changed_input": {"competitor_price_minor": 150},
+  "expected": {"cost_of_matching_minor": 212500, "break_even_volume_loss_bp": 4048, "still_positive_if_matched": true,
+               "response": "hold the price unless volume loss nears the break-even; compete on the correction path"},
+  "customer_impact": "Nobody loses service quality. Customers who ask get the comparison and the correction record.",
+  "recovery": "If measured volume loss passes half the break-even, open a matched price for that segment only."
+}

@@ -1,0 +1,6 @@
+team,lead_seat,seats_now,senior_or_staff_now,mid_now,seats_at_39,senior_or_staff_at_39,services_they_can_hold,acquired_seats
+Platform,POS-01,4,2,2,10,5,3,12
+Machine learning,POS-05,2,1,1,8,4,2,10
+Data,POS-07,2,1,1,7,4,1,10
+Backend services,POS-09,2,1,1,8,4,1,20
+Quality,POS-11,2,1,1,6,3,1,8

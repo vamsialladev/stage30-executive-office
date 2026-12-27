@@ -1,0 +1,18 @@
+{
+ "scenario": "20",
+ "stage": 27,
+ "name": "capacity shortage",
+ "precondition": "Two workers serve the planned peak of 400 tasks an hour.",
+ "changed_input": {
+  "workers": 1
+ },
+ "expected": {
+  "normal_refused": 0,
+  "tasks_are_refused": true,
+  "limit_an_hour": 300,
+  "slower_p95": true,
+  "people_for_critical_tasks": 3
+ },
+ "customer_impact": "Some requests are refused and the sender has to try again. Critical ones go to a person.",
+ "recovery": "Send critical tasks to three people, slow the other senders down, and bring the second worker back."
+}

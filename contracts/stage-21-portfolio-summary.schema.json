@@ -1,0 +1,135 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 21 export: portfolio_summary",
+ "description": "Stage 21: what each ceiling pays for",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 21
+  },
+  "record_type": {
+   "const": "portfolio_summary"
+  },
+  "records": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "asked_minor",
+     "case",
+     "ceiling_minor",
+     "count",
+     "currency",
+     "disclosure",
+     "funded_minor",
+     "label",
+     "left_minor",
+     "loses",
+     "net_minor",
+     "npv_minor",
+     "origin",
+     "scenario_id",
+     "serving_entry_ids",
+     "with_price_rise"
+    ],
+    "properties": {
+     "asked_minor": {
+      "type": "integer"
+     },
+     "case": {
+      "type": "string",
+      "minLength": 1
+     },
+     "ceiling_minor": {
+      "type": "integer"
+     },
+     "count": {
+      "type": "object",
+      "required": [
+       "blocked",
+       "cancelled",
+       "deferred",
+       "funded"
+      ],
+      "properties": {
+       "blocked": {
+        "type": "integer"
+       },
+       "cancelled": {
+        "type": "integer"
+       },
+       "deferred": {
+        "type": "integer"
+       },
+       "funded": {
+        "type": "integer"
+       }
+      },
+      "additionalProperties": false
+     },
+     "currency": {
+      "type": "string",
+      "minLength": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     },
+     "funded_minor": {
+      "type": "integer"
+     },
+     "label": {
+      "type": "string",
+      "minLength": 1
+     },
+     "left_minor": {
+      "type": "integer"
+     },
+     "loses": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^P-[0-9]{2}$"
+      }
+     },
+     "net_minor": {
+      "type": "integer"
+     },
+     "npv_minor": {
+      "type": "integer"
+     },
+     "origin": {
+      "type": "string",
+      "minLength": 1
+     },
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "serving_entry_ids": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^(FIN)-[0-9]{6}$"
+      }
+     },
+     "with_price_rise": {
+      "type": "boolean"
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ }
+}

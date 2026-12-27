@@ -1,0 +1,9 @@
+{
+  "scenario": "12", "stage": 24, "name": "duplicate event",
+  "precondition": "One refund is approved and settled.",
+  "changed_input": {"same_request_again": 5, "two_threads": true, "same_key_other_amount": true},
+  "expected": {"replayed": 5, "receipts": 1, "ledger_rows": 1, "provider_calls": 1,
+               "other_amount_answer": "ActionKeyConflict", "duplicate_effects": 0},
+  "customer_impact": "The customer gets one refund, however often the message arrives.",
+  "recovery": "Nothing to repair: every repeat gets the first receipt back. A different amount is refused and logged."
+}

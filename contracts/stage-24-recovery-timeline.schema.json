@@ -1,0 +1,129 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 24 export: recovery_timeline",
+ "description": "Producer: Stage 24. The outage, the recovery steps, the manual exceptions and the cases still open. See docs/API_CONTRACT.md for consumers.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 24
+  },
+  "record_type": {
+   "const": "recovery_timeline"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "tenant",
+     "origin",
+     "status",
+     "entry_id",
+     "phase",
+     "ts",
+     "what",
+     "case_id",
+     "codes",
+     "receipt_id",
+     "amount_minor",
+     "worked_later"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "enum": [
+       "t-hosp",
+       "t-fins",
+       "t-etec",
+       "t-como"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "projected",
+       "target"
+      ]
+     },
+     "entry_id": {
+      "type": "string",
+      "pattern": "^RTL-[0-9]{6}$"
+     },
+     "phase": {
+      "enum": [
+       "outage",
+       "recovery",
+       "manual_exception",
+       "unresolved"
+      ]
+     },
+     "ts": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+     },
+     "what": {
+      "type": "string",
+      "minLength": 1
+     },
+     "case_id": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^CASE-[0-9]{6}$"
+     },
+     "codes": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 0
+     },
+     "receipt_id": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^RCT-[0-9]{6}$"
+     },
+     "amount_minor": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "worked_later": {
+      "type": [
+       "boolean",
+       "null"
+      ]
+     }
+    },
+    "additionalProperties": false
+   },
+   "minItems": 1
+  }
+ }
+}

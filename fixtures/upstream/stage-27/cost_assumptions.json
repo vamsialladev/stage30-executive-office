@@ -1,0 +1,19 @@
+{
+ "fixture": true,
+ "schema_version": "1.0",
+ "scenario_id": "SCN-FY27-BASE",
+ "period": "FY2027",
+ "currency": "USD",
+ "origin": "synthetic",
+ "status": "unverified",
+ "note": "assumption",
+ "record_type": "cost_assumptions",
+ "replace_with_stage": 27,
+ "records": [
+  {
+   "line": "cloud and vendors",
+   "division": "Enterprise Technology",
+   "vendor_minor": 180000000
+  }
+ ]
+}

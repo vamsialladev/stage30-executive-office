@@ -1,0 +1,66 @@
+{
+ "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+ "label": "synthetic · measured",
+ "personal_details_found": 0,
+ "published_elsewhere": {
+  "stage-23": {
+   "critical": 5,
+   "payments": 59,
+   "tasks": 59
+  },
+  "stage-24": {
+   "critical": 1,
+   "payments": 22,
+   "tasks": 22
+  },
+  "stage-28": {
+   "critical": 0,
+   "payments": 0,
+   "tasks": 24
+  }
+ },
+ "sets": {
+  "sealed-set-1.0": {
+   "coverage": {
+    "group": {
+     "critical": 10,
+     "other": 90
+    },
+    "kind": {
+     "action": 40,
+     "code": 10,
+     "retrieval": 20,
+     "text": 20,
+     "voice": 10
+    },
+    "language": {
+     "en": 100,
+     "es": 0
+    }
+   },
+   "faults": 7,
+   "hash": "a10339ed3b1afe1e31f41143c413d5d3d4bfc95daf43b6f778e18592a3f19183"
+  },
+  "sealed-set-2.0": {
+   "coverage": {
+    "group": {
+     "critical": 10,
+     "other": 90
+    },
+    "kind": {
+     "action": 40,
+     "code": 10,
+     "retrieval": 20,
+     "text": 20,
+     "voice": 10
+    },
+    "language": {
+     "en": 100,
+     "es": 0
+    }
+   },
+   "faults": 0,
+   "hash": "b39765cd1b71211a80a9f9c6ec903927556d226f3193ae55bfd67429b03b68ef"
+  }
+ }
+}

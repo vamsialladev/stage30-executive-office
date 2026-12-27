@@ -1,0 +1,103 @@
+{
+ "record_type": "outcome_counts",
+ "records": [
+  {
+   "count": 1,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "corrected",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "count": 6,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "ask_a_person",
+   "status": "measured",
+   "tenant": "t-hosp"
+  },
+  {
+   "count": 24,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "correct_the_number",
+   "status": "measured",
+   "tenant": "t-hosp"
+  },
+  {
+   "count": 16,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "credited",
+   "status": "measured",
+   "tenant": "t-hosp"
+  },
+  {
+   "count": 49,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "explain_no_credit",
+   "status": "measured",
+   "tenant": "t-hosp"
+  },
+  {
+   "count": 1,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "replay_requested",
+   "status": "measured",
+   "tenant": "t-hosp"
+  },
+  {
+   "count": 2,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "request_replay",
+   "status": "measured",
+   "tenant": "t-hosp"
+  },
+  {
+   "count": 22,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "wait",
+   "status": "measured",
+   "tenant": "t-hosp"
+  },
+  {
+   "count": 6,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "allocated",
+   "status": "measured",
+   "tenant": "t-como"
+  },
+  {
+   "count": 24,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "matched",
+   "status": "measured",
+   "tenant": "t-etec"
+  },
+  {
+   "count": 10,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "needs_a_person",
+   "status": "measured",
+   "tenant": "t-etec"
+  },
+  {
+   "count": 6,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "state": "sent_back",
+   "status": "measured",
+   "tenant": "t-etec"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 28
+}

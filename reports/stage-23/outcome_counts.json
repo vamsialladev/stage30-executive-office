@@ -1,0 +1,26 @@
+{
+ "by_state": {
+  "challenged": 1,
+  "corrected": 2,
+  "duplicate_closed": 12,
+  "exception": 30,
+  "in_review": 22,
+  "matched": 318,
+  "resolved": 38,
+  "upheld": 1
+ },
+ "cases": 424,
+ "challenged": 4,
+ "corrected": 2,
+ "exceptions": 38,
+ "label": "synthetic · measured",
+ "matched_automatically": 320,
+ "note": "After one scripted working day. The script chose which cases people worked.",
+ "rejected_rows": 3,
+ "reviewed": 45,
+ "routed_to_review": 66,
+ "total_value_minor": 29488286,
+ "unresolved_cases": 53,
+ "unresolved_value_minor": 3239939,
+ "upheld": 1
+}

@@ -1,0 +1,9 @@
+{
+  "scenario": "08", "stage": 23, "name": "negative margin",
+  "precondition": "Baseline scenario: $2.00 per success, $3.00 rework.",
+  "changed_input": {"assumptions": {"price_per_success_minor": 100, "rework_per_failure_minor": 600}},
+  "expected": {"baseline_contribution_negative": true, "candidate_contribution_negative": true, "verdict": "rework_both",
+               "minimum_price_minor": 130, "response": "stop selling at this price and fix price or rework first"},
+  "customer_impact": "Signed prices are honoured to renewal. Only new quotes stop.",
+  "recovery": "Resume quoting at or above the minimum price, then rerun the comparison."
+}

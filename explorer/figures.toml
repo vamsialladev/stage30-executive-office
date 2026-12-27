@@ -1,0 +1,246 @@
+# Every headline figure in the Results Explorer, with the saved file and field it is read from.
+# `expect` is the published value. The app shows the stored one, and a test fails if they differ.
+# Fictional company. The divisions, the invoices and the company to buy are made up. The board is simulated.
+
+[groups]
+answer = "Answer"
+shocks = "Two shocks"
+records = "Totals and records"
+challenge = "A challenged saving"
+crisis = "Crisis and purchase"
+automation = "Full automation"
+gaps = "Gaps"
+checks = "Checks"
+
+[[figure]]
+id = "outlook"
+group = "answer"
+label = "Outlook for the year"
+file = "reports/stage-30/combined_shock.json"
+fields = ["cases.2.outlook_minor"]
+fmt = "usd"
+expect = "$91,736,700"
+note = "The recommended set after both shocks. The figures of the divisions are made up."
+
+[[figure]]
+id = "five-years"
+group = "answer"
+label = "Value over five years"
+file = "reports/stage-30/combined_shock.json"
+fields = ["cases.2.five_year_minor"]
+fmt = "usd"
+expect = "$22,316,279"
+note = "At 10%. Stage 21's projections, added up and not worked out again."
+
+[[figure]]
+id = "less-five-years"
+group = "answer"
+label = "Change over five years"
+file = "reports/stage-30/combined_shock.json"
+fields = ["five_year_change_minor"]
+fmt = "usd"
+expect = "-$10,996,875"
+result = "HOLD"
+note = "Against funding everything that fits $50,000,000. This is the price of the better year."
+
+[[figure]]
+id = "money"
+group = "answer"
+label = "Money for change"
+file = "reports/stage-30/board.json"
+fields = ["headlines.H-03.value"]
+fmt = "usd"
+expect = "$34,950,000"
+note = "30 proposals inside $35,000,000."
+
+[[figure]]
+id = "year-cut"
+group = "shocks"
+label = "The cut alone, this year"
+file = "reports/stage-30/combined_shock.json"
+fields = ["year_from_the_cut_minor"]
+fmt = "usd"
+expect = "$8,349,000"
+note = "The year looks better, because less is spent."
+
+[[figure]]
+id = "five-cut"
+group = "shocks"
+label = "The cut alone, over five years"
+file = "reports/stage-30/combined_shock.json"
+fields = ["five_year_from_the_cut_minor"]
+fmt = "usd"
+expect = "-$10,352,062"
+
+[[figure]]
+id = "year-rise"
+group = "shocks"
+label = "The price rise, this year"
+file = "reports/stage-30/combined_shock.json"
+fields = ["year_from_the_rise_minor"]
+fmt = "usd"
+expect = "-$170,100"
+
+[[figure]]
+id = "five-rise"
+group = "shocks"
+label = "The price rise, over five years"
+file = "reports/stage-30/combined_shock.json"
+fields = ["five_year_from_the_rise_minor"]
+fmt = "usd"
+expect = "-$644,813"
+
+[[figure]]
+id = "one-entry"
+group = "shocks"
+label = "Ledger entries for the price rise"
+file = "reports/stage-30/combined_shock.json"
+fields = ["len(price_rise_entries)"]
+expect = "1"
+result = "PASS"
+note = "Two stages show the rise. It counts once."
+
+[[figure]]
+id = "counted-twice"
+group = "shocks"
+label = "Outlook if the rise were counted twice"
+file = "reports/stage-30/combined_shock.json"
+fields = ["if_counted_twice_minor"]
+fmt = "usd"
+expect = "$91,566,600"
+note = "A wrong figure, shown for comparison."
+
+[[figure]]
+id = "stop-all"
+group = "shocks"
+label = "Outlook if all AI spending stops"
+file = "reports/stage-30/combined_shock.json"
+fields = ["cases.3.outlook_minor"]
+fmt = "usd"
+expect = "$114,000,000"
+note = "The best single year, with a five-year value of $0 and two mandatory controls without money."
+
+[[figure]]
+id = "headlines"
+group = "records"
+label = "Totals that open down to their records"
+file = "reports/stage-30/board.json"
+fields = ["len(headlines)"]
+expect = "16"
+label_if_none = "synthetic · measured"
+note = "A total that does not match its records is not shown."
+
+[[figure]]
+id = "group-result"
+group = "records"
+label = "Result of the four divisions"
+file = "reports/stage-30/divisions.json"
+fields = ["group.result_minor"]
+fmt = "usd"
+expect = "$114,000,000"
+note = "Made-up base figures, before the AI work."
+
+[[figure]]
+id = "charges"
+group = "records"
+label = "Charges between divisions, left out"
+file = "reports/stage-30/divisions.json"
+fields = ["group.charged_minor"]
+fmt = "usd"
+expect = "$29,000,000"
+note = "If somebody added them, sales would look like $1,029,000,000."
+
+[[figure]]
+id = "saving-before"
+group = "challenge"
+label = "Savings with an invoice, before"
+file = "reports/stage-30/story.json"
+fields = ["savings_before_minor"]
+fmt = "usd"
+expect = "$1,150,000"
+note = "Three made-up invoices."
+
+[[figure]]
+id = "saving-after"
+group = "challenge"
+label = "Savings after one challenge"
+file = "reports/stage-30/story.json"
+fields = ["savings_after_minor"]
+fmt = "usd"
+expect = "$730,000"
+result = "PASS"
+note = "One invoice belongs to the year before. It stays on record and no longer counts."
+
+[[figure]]
+id = "engineers"
+group = "crisis"
+label = "Engineers of the company to buy"
+file = "reports/stage-30/crisis_and_purchase.json"
+fields = ["acquisition.engineers"]
+expect = "60"
+note = "A made-up company."
+
+[[figure]]
+id = "open-questions"
+group = "crisis"
+label = "Questions that are still open"
+file = "reports/stage-30/crisis_and_purchase.json"
+fields = ["len(acquisition.open)"]
+expect = "3"
+result = "HOLD"
+note = "Who owns the software, the price, and who stays."
+
+[[figure]]
+id = "automation"
+group = "automation"
+label = "May the refund agent work without a person?"
+file = "reports/stage-30/automation.json"
+fields = ["answer"]
+expect = "no"
+result = "FAIL"
+label_if_none = "synthetic · measured"
+note = "The wrong proposals were measured. The loss of $49,342 a month is projected."
+
+[[figure]]
+id = "gaps"
+group = "gaps"
+label = "Known gaps"
+file = "reports/stage-30/board.json"
+fields = ["len(gaps)"]
+expect = "21"
+result = "HOLD"
+label_if_none = "synthetic · measured"
+note = "Every one of the 13 role views shows the same list."
+
+[[figure]]
+id = "audit"
+group = "checks"
+label = "Checks of the local audit"
+file = "reports/stage-30/audit.json"
+fields = ["count.ok", "len(checks)"]
+show = "{} of {}"
+expect = "7 of 7"
+result = "PASS"
+label_if_none = "synthetic · measured"
+note = "A self-review by the author's own code."
+
+[[figure]]
+id = "audit-files"
+group = "checks"
+label = "Files it read"
+file = "reports/stage-30/audit.json"
+fields = ["checks.5.files"]
+expect = "179"
+note = "The exports and reports of all ten stages."
+
+[[figure]]
+id = "scenarios"
+group = "checks"
+label = "Stress cases that went as expected"
+file = "reports/stage-30/scenarios_observed.json"
+fields = ["passed", "total"]
+show = "{} of {}"
+expect = "3 of 3"
+result = "PASS"
+label_if_none = "synthetic · measured"
+note = "The same author wrote the rules, the cases and the expected answers."

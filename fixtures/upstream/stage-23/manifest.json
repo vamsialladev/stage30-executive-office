@@ -1,0 +1,23 @@
+{
+ "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
+ "currency": "USD",
+ "files": [
+  {
+   "count": 12,
+   "name": "disputed_exceptions.json",
+   "record_type": "disputed_exceptions",
+   "sha256": "409036a8022338946bf10592d9c85e35e2590eb1c7c9d2f08b4a6bd38afcd6b0"
+  },
+  {
+   "count": 12,
+   "name": "resolution_proposals.json",
+   "record_type": "resolution_proposals",
+   "sha256": "d14028eabab93938ee2da1383c0e3d459fae1f84397865f60d03d220865e8c06"
+  }
+ ],
+ "fixture": true,
+ "period": "FY2027",
+ "scenario_id": "SCN-FY27-BASE",
+ "schema_version": "1.0",
+ "stage": 23
+}

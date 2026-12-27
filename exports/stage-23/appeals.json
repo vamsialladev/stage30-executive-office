@@ -1,0 +1,139 @@
+{
+ "record_type": "appeals",
+ "records": [
+  {
+   "appeal_id": "APL-230001",
+   "case_id": "CASE-000001",
+   "correction": null,
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "escalated_to_person": false,
+   "language": "en",
+   "origin": "synthetic",
+   "original_decision": {
+    "actor": "svc-matcher",
+    "b_ids": [
+     "STL-000079"
+    ],
+    "decided_at": "2027-01-04T09:00:00Z",
+    "match_id": "MAT-000001",
+    "reason": "rule_reference_amount",
+    "route": "auto_matched"
+   },
+   "outcome": "uphold",
+   "outcome_reason": "Reference and amount both agree with the settlement file",
+   "raised_at": "2027-01-04T09:51:00Z",
+   "reason": "wrong_amount",
+   "reviewer": "u-reviewer-1",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 16697
+  },
+  {
+   "appeal_id": "APL-230002",
+   "case_id": "CASE-000002",
+   "correction": null,
+   "currency": "USD",
+   "customer_id": "CUS-000007",
+   "escalated_to_person": true,
+   "language": "es",
+   "origin": "synthetic",
+   "original_decision": {
+    "actor": "svc-matcher",
+    "b_ids": [
+     "STL-000001"
+    ],
+    "decided_at": "2027-01-04T09:00:00Z",
+    "match_id": "MAT-000002",
+    "reason": "rule_reference_amount",
+    "route": "auto_matched"
+   },
+   "outcome": null,
+   "outcome_reason": "still open: no reviewer has ruled yet",
+   "raised_at": "2027-01-04T09:53:00Z",
+   "reason": "already_paid",
+   "reviewer": null,
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 149000
+  },
+  {
+   "appeal_id": "APL-230003",
+   "case_id": "CASE-000076",
+   "correction": {
+    "applied_at": "2027-01-04T09:47:00Z",
+    "applied_by": "u-reviewer-2",
+    "corrected_b_ids": [
+     "STL-000193"
+    ],
+    "correction_id": "COR-000001",
+    "outcome": "rematched"
+   },
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "escalated_to_person": false,
+   "language": "en",
+   "origin": "synthetic",
+   "original_decision": {
+    "actor": "u-analyst-1",
+    "b_ids": [
+     "STL-000304"
+    ],
+    "decided_at": "2027-01-04T09:02:00Z",
+    "match_id": "MAT-000427",
+    "reason": "analyst_decision",
+    "route": "analyst_matched"
+   },
+   "outcome": "correct",
+   "outcome_reason": "The customer is right: the settlement belongs to another payment",
+   "raised_at": "2027-01-04T09:45:00Z",
+   "reason": "wrong_payment",
+   "reviewer": "u-reviewer-1",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 9441
+  },
+  {
+   "appeal_id": "APL-230004",
+   "case_id": "CASE-000154",
+   "correction": {
+    "applied_at": "2027-01-04T09:50:00Z",
+    "applied_by": "u-reviewer-2",
+    "corrected_b_ids": [
+     "STL-000204"
+    ],
+    "correction_id": "COR-000002",
+    "outcome": "rematched"
+   },
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "escalated_to_person": false,
+   "language": "es",
+   "origin": "synthetic",
+   "original_decision": {
+    "actor": "u-analyst-1",
+    "b_ids": [
+     "STL-000216"
+    ],
+    "decided_at": "2027-01-04T09:06:00Z",
+    "match_id": "MAT-000431",
+    "reason": "analyst_decision",
+    "route": "analyst_matched"
+   },
+   "outcome": "correct",
+   "outcome_reason": "The customer is right: the settlement belongs to another payment",
+   "raised_at": "2027-01-04T09:48:00Z",
+   "reason": "wrong_payment",
+   "reviewer": "u-reviewer-1",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 24496
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 23
+}

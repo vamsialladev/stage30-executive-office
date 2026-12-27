@@ -1,0 +1,21 @@
+diff --git a/src/main/java/com/meridian/loyalty/modern/rules/FieldFormats.java b/src/main/java/com/meridian/loyalty/modern/rules/FieldFormats.java
+--- a/src/main/java/com/meridian/loyalty/modern/rules/FieldFormats.java
++++ b/src/main/java/com/meridian/loyalty/modern/rules/FieldFormats.java
+@@ -41,9 +41,15 @@
+         return new BigDecimal(amount).movePointRight(2).longValueExact();
+     }
+ 
+-    /** Cents times rate, divided by a million, rounded once. */
++    /** Base points for everybody, plus the bonus of the member's level. */
+     static long earnedPoints(long cents, Level level, RoundingMode rounding) {
+-        return BigDecimal.valueOf(cents).multiply(BigDecimal.valueOf(level.rate()))
++        long base = share(cents, Level.LEVEL_1.rate(), rounding);
++        long bonus = share(cents, level.rate() - Level.LEVEL_1.rate(), rounding);
++        return base + bonus;
++    }
++
++    private static long share(long cents, long rate, RoundingMode rounding) {
++        return BigDecimal.valueOf(cents).multiply(BigDecimal.valueOf(rate))
+                 .divide(MILLION, 0, rounding).longValueExact();
+     }
+ 

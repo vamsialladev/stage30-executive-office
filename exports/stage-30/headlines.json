@@ -1,0 +1,1555 @@
+{
+ "record_type": "headlines",
+ "records": [
+  {
+   "added_up": 100000000000,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-01",
+   "label": "synthetic · unverified (assumption)",
+   "note": "What the divisions charge each other is left out.",
+   "of": null,
+   "oldest_days": 0,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 42000000000,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "note": "assumption",
+     "record_id": "Hospitality",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Hospitality"
+    },
+    {
+     "amount": 26000000000,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "note": "assumption",
+     "record_id": "Financial Services",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Financial Services"
+    },
+    {
+     "amount": 9000000000,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "note": "assumption",
+     "record_id": "Enterprise Technology",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Enterprise Technology"
+    },
+    {
+     "amount": 23000000000,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "note": "assumption",
+     "record_id": "Commerce & Operations",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Commerce & Operations"
+    }
+   ],
+   "state": "integrated",
+   "title": "Revenue from outside the group",
+   "unit": "money",
+   "value": 100000000000,
+   "why": null
+  },
+  {
+   "added_up": 11400000000,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-02",
+   "label": "synthetic · unverified (assumption)",
+   "note": "Made-up base figures.",
+   "of": null,
+   "oldest_days": 0,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 4000000000,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "note": "assumption",
+     "record_id": "Hospitality",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Hospitality"
+    },
+    {
+     "amount": 4400000000,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "note": "assumption",
+     "record_id": "Financial Services",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Financial Services"
+    },
+    {
+     "amount": 1200000000,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "note": "assumption",
+     "record_id": "Enterprise Technology",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Enterprise Technology"
+    },
+    {
+     "amount": 1800000000,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "note": "assumption",
+     "record_id": "Commerce & Operations",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Commerce & Operations"
+    }
+   ],
+   "state": "integrated",
+   "title": "Result of the four divisions, before the AI work",
+   "unit": "money",
+   "value": 11400000000,
+   "why": null
+  },
+  {
+   "added_up": 3495000000,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-03",
+   "label": "synthetic · projected",
+   "note": "Spent once, this year.",
+   "of": null,
+   "oldest_days": 1,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 180000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-01",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment access and audit controls"
+    },
+    {
+     "amount": 140000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-02",
+     "stage": 21,
+     "status": "projected",
+     "what": "Privacy and retention controls"
+    },
+    {
+     "amount": 150000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-03",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment dispute assistant"
+    },
+    {
+     "amount": 130000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-05",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest request drafts"
+    },
+    {
+     "amount": 120000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-04",
+     "stage": 21,
+     "status": "projected",
+     "what": "Invoice checking"
+    },
+    {
+     "amount": 145000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-44",
+     "stage": 21,
+     "status": "projected",
+     "what": "Warehouse slot planning"
+    },
+    {
+     "amount": 80000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-19",
+     "stage": 21,
+     "status": "projected",
+     "what": "Loyalty letter drafts"
+    },
+    {
+     "amount": 115000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-46",
+     "stage": 21,
+     "status": "projected",
+     "what": "Shelf photo checks"
+    },
+    {
+     "amount": 195000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-11",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest review summaries"
+    },
+    {
+     "amount": 50000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-34",
+     "stage": 21,
+     "status": "projected",
+     "what": "Outage summaries"
+    },
+    {
+     "amount": 175000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-35",
+     "stage": 21,
+     "status": "projected",
+     "what": "Contract search"
+    },
+    {
+     "amount": 150000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-32",
+     "stage": 21,
+     "status": "projected",
+     "what": "Code review hints"
+    },
+    {
+     "amount": 160000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-29",
+     "stage": 21,
+     "status": "projected",
+     "what": "Credit limit reviews"
+    },
+    {
+     "amount": 125000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-28",
+     "stage": 21,
+     "status": "projected",
+     "what": "Audit sample picker"
+    },
+    {
+     "amount": 135000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-47",
+     "stage": 21,
+     "status": "projected",
+     "what": "Promotion planning"
+    },
+    {
+     "amount": 125000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-25",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cash forecast by site"
+    },
+    {
+     "amount": 60000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-12",
+     "stage": 21,
+     "status": "projected",
+     "what": "Late check-out offers"
+    },
+    {
+     "amount": 70000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-14",
+     "stage": 21,
+     "status": "projected",
+     "what": "Menu waste forecast"
+    },
+    {
+     "amount": 150000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-23",
+     "stage": 21,
+     "status": "projected",
+     "what": "Fraud alert triage"
+    },
+    {
+     "amount": 70000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-36",
+     "stage": 21,
+     "status": "projected",
+     "what": "Software licence tracking"
+    },
+    {
+     "amount": 60000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-20",
+     "stage": 21,
+     "status": "projected",
+     "what": "Card fee analysis"
+    },
+    {
+     "amount": 65000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-37",
+     "stage": 21,
+     "status": "projected",
+     "what": "Test data maker"
+    },
+    {
+     "amount": 95000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-38",
+     "stage": 21,
+     "status": "projected",
+     "what": "Device repair forecast"
+    },
+    {
+     "amount": 50000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-27",
+     "stage": 21,
+     "status": "projected",
+     "what": "Refund pattern alerts"
+    },
+    {
+     "amount": 60000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-09",
+     "stage": 21,
+     "status": "projected",
+     "what": "Room price suggestions"
+    },
+    {
+     "amount": 75000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-16",
+     "stage": 21,
+     "status": "projected",
+     "what": "Group booking quotes"
+    },
+    {
+     "amount": 185000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-21",
+     "stage": 21,
+     "status": "projected",
+     "what": "Merchant onboarding checks"
+    },
+    {
+     "amount": 180000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-43",
+     "stage": 21,
+     "status": "projected",
+     "what": "Product text drafts"
+    },
+    {
+     "amount": 155000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-26",
+     "stage": 21,
+     "status": "projected",
+     "what": "Statement explanations"
+    },
+    {
+     "amount": 45000000,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-40",
+     "stage": 21,
+     "status": "projected",
+     "what": "Meeting notes"
+    }
+   ],
+   "state": "integrated",
+   "title": "Money for change, after the cut",
+   "unit": "money",
+   "value": 3495000000,
+   "why": null
+  },
+  {
+   "added_up": 1527680000,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-04",
+   "label": "synthetic · projected",
+   "note": "Benefit less running cost, before the price rise. A projection.",
+   "of": null,
+   "oldest_days": 1,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": -15000000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-01",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment access and audit controls"
+    },
+    {
+     "amount": -12000000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-02",
+     "stage": 21,
+     "status": "projected",
+     "what": "Privacy and retention controls"
+    },
+    {
+     "amount": 96075000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-03",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment dispute assistant"
+    },
+    {
+     "amount": 73645000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-05",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest request drafts"
+    },
+    {
+     "amount": 74860000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-04",
+     "stage": 21,
+     "status": "projected",
+     "what": "Invoice checking"
+    },
+    {
+     "amount": 81200000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-44",
+     "stage": 21,
+     "status": "projected",
+     "what": "Warehouse slot planning"
+    },
+    {
+     "amount": 35200000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-19",
+     "stage": 21,
+     "status": "projected",
+     "what": "Loyalty letter drafts"
+    },
+    {
+     "amount": 54100000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-46",
+     "stage": 21,
+     "status": "projected",
+     "what": "Shelf photo checks"
+    },
+    {
+     "amount": 128700000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-11",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest review summaries"
+    },
+    {
+     "amount": 26000000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-34",
+     "stage": 21,
+     "status": "projected",
+     "what": "Outage summaries"
+    },
+    {
+     "amount": 101500000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-35",
+     "stage": 21,
+     "status": "projected",
+     "what": "Contract search"
+    },
+    {
+     "amount": 58500000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-32",
+     "stage": 21,
+     "status": "projected",
+     "what": "Code review hints"
+    },
+    {
+     "amount": 68800000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-29",
+     "stage": 21,
+     "status": "projected",
+     "what": "Credit limit reviews"
+    },
+    {
+     "amount": 66300000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-28",
+     "stage": 21,
+     "status": "projected",
+     "what": "Audit sample picker"
+    },
+    {
+     "amount": 63400000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-47",
+     "stage": 21,
+     "status": "projected",
+     "what": "Promotion planning"
+    },
+    {
+     "amount": 42500000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-25",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cash forecast by site"
+    },
+    {
+     "amount": 30600000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-12",
+     "stage": 21,
+     "status": "projected",
+     "what": "Late check-out offers"
+    },
+    {
+     "amount": 39200000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-14",
+     "stage": 21,
+     "status": "projected",
+     "what": "Menu waste forecast"
+    },
+    {
+     "amount": 94500000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-23",
+     "stage": 21,
+     "status": "projected",
+     "what": "Fraud alert triage"
+    },
+    {
+     "amount": 33600000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-36",
+     "stage": 21,
+     "status": "projected",
+     "what": "Software licence tracking"
+    },
+    {
+     "amount": 15600000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-20",
+     "stage": 21,
+     "status": "projected",
+     "what": "Card fee analysis"
+    },
+    {
+     "amount": 37700000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-37",
+     "stage": 21,
+     "status": "projected",
+     "what": "Test data maker"
+    },
+    {
+     "amount": 59800000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-38",
+     "stage": 21,
+     "status": "projected",
+     "what": "Device repair forecast"
+    },
+    {
+     "amount": 23500000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-27",
+     "stage": 21,
+     "status": "projected",
+     "what": "Refund pattern alerts"
+    },
+    {
+     "amount": 15600000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-09",
+     "stage": 21,
+     "status": "projected",
+     "what": "Room price suggestions"
+    },
+    {
+     "amount": 16500000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-16",
+     "stage": 21,
+     "status": "projected",
+     "what": "Group booking quotes"
+    },
+    {
+     "amount": 74000000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-21",
+     "stage": 21,
+     "status": "projected",
+     "what": "Merchant onboarding checks"
+    },
+    {
+     "amount": 48600000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-43",
+     "stage": 21,
+     "status": "projected",
+     "what": "Product text drafts"
+    },
+    {
+     "amount": 74400000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-26",
+     "stage": 21,
+     "status": "projected",
+     "what": "Statement explanations"
+    },
+    {
+     "amount": 20300000,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-40",
+     "stage": 21,
+     "status": "projected",
+     "what": "Meeting notes"
+    }
+   ],
+   "state": "integrated",
+   "title": "What the funded proposals bring a year",
+   "unit": "money",
+   "value": 1527680000,
+   "why": null
+  },
+  {
+   "added_up": 2231627850,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-05",
+   "label": "synthetic · projected",
+   "note": "At 10% a year, with the price rise.",
+   "of": null,
+   "oldest_days": 1,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": -236861802,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-01",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment access and audit controls"
+    },
+    {
+     "amount": -185489441,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-02",
+     "stage": 21,
+     "status": "projected",
+     "what": "Privacy and retention controls"
+    },
+    {
+     "amount": 214199839,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-03",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment dispute assistant"
+    },
+    {
+     "amount": 149172492,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-05",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest request drafts"
+    },
+    {
+     "amount": 163778298,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-04",
+     "stage": 21,
+     "status": "projected",
+     "what": "Invoice checking"
+    },
+    {
+     "amount": 162811886,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-44",
+     "stage": 21,
+     "status": "projected",
+     "what": "Warehouse slot planning"
+    },
+    {
+     "amount": 53435694,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-19",
+     "stage": 21,
+     "status": "projected",
+     "what": "Loyalty letter drafts"
+    },
+    {
+     "amount": 90081564,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-46",
+     "stage": 21,
+     "status": "projected",
+     "what": "Shelf photo checks"
+    },
+    {
+     "amount": 292874257,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-11",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest review summaries"
+    },
+    {
+     "amount": 48560456,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-34",
+     "stage": 21,
+     "status": "projected",
+     "what": "Outage summaries"
+    },
+    {
+     "amount": 209764857,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-35",
+     "stage": 21,
+     "status": "projected",
+     "what": "Contract search"
+    },
+    {
+     "amount": 71761026,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-32",
+     "stage": 21,
+     "status": "projected",
+     "what": "Code review hints"
+    },
+    {
+     "amount": 100806130,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-29",
+     "stage": 21,
+     "status": "projected",
+     "what": "Credit limit reviews"
+    },
+    {
+     "amount": 126329163,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-28",
+     "stage": 21,
+     "status": "projected",
+     "what": "Audit sample picker"
+    },
+    {
+     "amount": 105335881,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-47",
+     "stage": 21,
+     "status": "projected",
+     "what": "Promotion planning"
+    },
+    {
+     "amount": 36108438,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-25",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cash forecast by site"
+    },
+    {
+     "amount": 55998075,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-12",
+     "stage": 21,
+     "status": "projected",
+     "what": "Late check-out offers"
+    },
+    {
+     "amount": 78598841,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-14",
+     "stage": 21,
+     "status": "projected",
+     "what": "Menu waste forecast"
+    },
+    {
+     "amount": 208229350,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-23",
+     "stage": 21,
+     "status": "projected",
+     "what": "Fraud alert triage"
+    },
+    {
+     "amount": 57370435,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-36",
+     "stage": 21,
+     "status": "projected",
+     "what": "Software licence tracking"
+    },
+    {
+     "amount": -863726,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-20",
+     "stage": 21,
+     "status": "projected",
+     "what": "Card fee analysis"
+    },
+    {
+     "amount": 77912661,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-37",
+     "stage": 21,
+     "status": "projected",
+     "what": "Test data maker"
+    },
+    {
+     "amount": 131689049,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-38",
+     "stage": 21,
+     "status": "projected",
+     "what": "Device repair forecast"
+    },
+    {
+     "amount": 39083489,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-27",
+     "stage": 21,
+     "status": "projected",
+     "what": "Refund pattern alerts"
+    },
+    {
+     "amount": -863726,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-09",
+     "stage": 21,
+     "status": "projected",
+     "what": "Room price suggestions"
+    },
+    {
+     "amount": -12452018,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-16",
+     "stage": 21,
+     "status": "projected",
+     "what": "Group booking quotes"
+    },
+    {
+     "amount": 95518221,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-21",
+     "stage": 21,
+     "status": "projected",
+     "what": "Merchant onboarding checks"
+    },
+    {
+     "amount": 4232237,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-43",
+     "stage": 21,
+     "status": "projected",
+     "what": "Product text drafts"
+    },
+    {
+     "amount": 127034536,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-26",
+     "stage": 21,
+     "status": "projected",
+     "what": "Statement explanations"
+    },
+    {
+     "amount": 31952971,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-40",
+     "stage": 21,
+     "status": "projected",
+     "what": "Meeting notes"
+    },
+    {
+     "amount": -64481283,
+     "evidence": "current",
+     "evidence_id": "EV-210007",
+     "file": "exports/stage-21/evidence.json",
+     "record_id": "FIN-270006",
+     "stage": 21,
+     "status": "projected",
+     "what": "The price rise, over five years"
+    }
+   ],
+   "state": "integrated",
+   "title": "Value of the funded proposals over five years",
+   "unit": "money",
+   "value": 2231627850,
+   "why": null
+  },
+  {
+   "added_up": -17010000,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-06",
+   "label": "synthetic · projected",
+   "note": "One ledger entry of Stage 27, counted once.",
+   "of": null,
+   "oldest_days": 2,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": -17010000,
+     "evidence": "current",
+     "evidence_id": "EV-270003",
+     "file": "exports/stage-27/cost_ledger.json",
+     "record_id": "FIN-270006",
+     "stage": 27,
+     "status": "projected",
+     "what": "Outside AI model, 75% dearer"
+    }
+   ],
+   "state": "integrated",
+   "title": "Price rise of the outside AI model, a year",
+   "unit": "money",
+   "value": -17010000,
+   "why": null
+  },
+  {
+   "added_up": -242000000,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-07",
+   "label": "synthetic · projected",
+   "note": "Its money is not part of the money for change. It counts all users from the first day, which is generous (Stage 21).",
+   "of": null,
+   "oldest_days": 1,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": -550000000,
+     "evidence": "current",
+     "evidence_id": "EV-210001",
+     "file": "exports/stage-21/pilot_bridge.json",
+     "record_id": "plan: cost",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cost of the pilot"
+    },
+    {
+     "amount": 308000000,
+     "evidence": "current",
+     "evidence_id": "EV-210001",
+     "file": "exports/stage-21/pilot_bridge.json",
+     "record_id": "plan: modelled cash",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cash in a model, not verified"
+    }
+   ],
+   "state": "integrated",
+   "title": "Hotel pilot, first year",
+   "unit": "money",
+   "value": -242000000,
+   "why": null
+  },
+  {
+   "added_up": 9173670000,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-08",
+   "label": "synthetic · unverified (assumption)",
+   "note": "Result of the divisions, less the money for change, plus a full year of its benefit. The first year is not the whole story: see the five-year value.",
+   "of": null,
+   "oldest_days": 0,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 11400000000,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-02",
+     "stage": 30,
+     "status": "projected",
+     "what": "Result of the four divisions, before the AI work"
+    },
+    {
+     "amount": -3495000000,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-03",
+     "stage": 30,
+     "status": "projected",
+     "what": "Money for change, after the cut"
+    },
+    {
+     "amount": 1527680000,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-04",
+     "stage": 30,
+     "status": "projected",
+     "what": "What the funded proposals bring a year"
+    },
+    {
+     "amount": -17010000,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-06",
+     "stage": 30,
+     "status": "projected",
+     "what": "Price rise of the outside AI model, a year"
+    },
+    {
+     "amount": -242000000,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-07",
+     "stage": 30,
+     "status": "projected",
+     "what": "Hotel pilot, first year"
+    }
+   ],
+   "state": "integrated",
+   "title": "Outlook for the year, after both shocks",
+   "unit": "money",
+   "value": 9173670000,
+   "why": null
+  },
+  {
+   "added_up": 73000000,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-09",
+   "label": "synthetic · measured",
+   "note": "Made-up invoices. It is not added to the outlook, because the costs of the divisions already include it.",
+   "of": null,
+   "oldest_days": 0,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 48000000,
+     "evidence": "current",
+     "evidence_id": "EV-300101",
+     "file": "config/stage30.json",
+     "record_id": "FIN-300001",
+     "stage": 30,
+     "status": "measured",
+     "what": "phone routing contract, INV-3001 for FY2027"
+    },
+    {
+     "amount": 25000000,
+     "evidence": "current",
+     "evidence_id": "EV-300103",
+     "file": "config/stage30.json",
+     "record_id": "FIN-300003",
+     "stage": 30,
+     "status": "measured",
+     "what": "old test servers, INV-3003 for FY2027"
+    }
+   ],
+   "state": "integrated",
+   "title": "Cost avoided, with an invoice",
+   "unit": "money",
+   "value": 73000000,
+   "why": null
+  },
+  {
+   "added_up": 39,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-10",
+   "label": "synthetic · projected",
+   "note": "From Stage 25's plan for a hiring freeze. The gaps say whether somebody has decided it.",
+   "of": null,
+   "oldest_days": 3,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 39,
+     "evidence": "current",
+     "evidence_id": "EV-250002",
+     "file": "exports/stage-25/capacity_plan.json",
+     "record_id": "PLN-250001",
+     "stage": 25,
+     "status": "projected",
+     "what": "The adopted plan"
+    }
+   ],
+   "state": "integrated",
+   "title": "Seats in the plan at the end of the year",
+   "unit": "count",
+   "value": 39,
+   "why": null
+  },
+  {
+   "added_up": 0,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-11",
+   "label": "synthetic · measured",
+   "note": "Out of the requests that were sent again.",
+   "of": 27,
+   "oldest_days": 1,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 0,
+     "evidence": "current",
+     "evidence_id": "EV-240001",
+     "file": "exports/stage-24/workflow_metrics.json",
+     "record_id": "duplicate_effects",
+     "stage": 24,
+     "status": "measured",
+     "what": "Second refunds after a repeated request"
+    }
+   ],
+   "state": "integrated",
+   "title": "Refunds paid twice",
+   "unit": "of",
+   "value": 0,
+   "why": null
+  },
+  {
+   "added_up": 1,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-12",
+   "label": "synthetic · unverified (assumption)",
+   "note": "The answers of both versions are made up.",
+   "of": 2,
+   "oldest_days": 3,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 0,
+     "evidence": "current",
+     "evidence_id": "EV-290002",
+     "file": "exports/stage-29/release_verdicts.json",
+     "note": "assumption",
+     "record_id": "VRD-290001",
+     "stage": 29,
+     "status": "unverified",
+     "what": "Version 1.1.0: allowed"
+    },
+    {
+     "amount": 1,
+     "evidence": "current",
+     "evidence_id": "EV-290004",
+     "file": "exports/stage-29/release_verdicts.json",
+     "note": "assumption",
+     "record_id": "VRD-290002",
+     "stage": 29,
+     "status": "unverified",
+     "what": "Version 1.2.0: refused"
+    }
+   ],
+   "state": "integrated",
+   "title": "Versions that the review refused",
+   "unit": "of",
+   "value": 1,
+   "why": null
+  },
+  {
+   "added_up": 0,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-13",
+   "label": "synthetic · measured",
+   "note": "Without the mistakes that Stage 26 planted.",
+   "of": 170,
+   "oldest_days": 1,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 0,
+     "evidence": "current",
+     "evidence_id": "EV-260001",
+     "file": "exports/stage-26/parity_results.json",
+     "record_id": "PAR-260001",
+     "stage": 26,
+     "status": "measured",
+     "what": "The new service as it is"
+    },
+    {
+     "amount": 0,
+     "evidence": "current",
+     "evidence_id": "EV-260002",
+     "file": "exports/stage-26/parity_results.json",
+     "record_id": "PAR-260002",
+     "stage": 26,
+     "status": "measured",
+     "what": "The new service as it is"
+    }
+   ],
+   "state": "integrated",
+   "title": "Loyalty records where old and new service differ",
+   "unit": "of",
+   "value": 0,
+   "why": null
+  },
+  {
+   "added_up": 4,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-14",
+   "label": "synthetic · measured",
+   "note": "One for each division.",
+   "of": 4,
+   "oldest_days": 1,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 1,
+     "evidence": "current",
+     "evidence_id": "EV-280001",
+     "file": "exports/stage-28/division_summaries.json",
+     "record_id": "DEC-280001",
+     "stage": 28,
+     "status": "measured",
+     "what": "Financial Services: A refund was paid, and it was short"
+    },
+    {
+     "amount": 1,
+     "evidence": "current",
+     "evidence_id": "EV-280002",
+     "file": "exports/stage-28/division_summaries.json",
+     "record_id": "DEC-280002",
+     "stage": 28,
+     "status": "measured",
+     "what": "Hospitality: A member says their points are missing"
+    },
+    {
+     "amount": 1,
+     "evidence": "current",
+     "evidence_id": "EV-280007",
+     "file": "exports/stage-28/division_summaries.json",
+     "record_id": "DEC-280003",
+     "stage": 28,
+     "status": "measured",
+     "what": "Commerce & Operations: There is less stock than demand"
+    },
+    {
+     "amount": 1,
+     "evidence": "current",
+     "evidence_id": "EV-280005",
+     "file": "exports/stage-28/division_summaries.json",
+     "record_id": "DEC-280004",
+     "stage": 28,
+     "status": "measured",
+     "what": "Enterprise Technology: An invoice does not fit its order"
+    }
+   ],
+   "state": "integrated",
+   "title": "Daily problems worked from start to end",
+   "unit": "of",
+   "value": 4,
+   "why": null
+  },
+  {
+   "added_up": -1892000,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-15",
+   "label": "synthetic · projected",
+   "note": "The product does not carry its fixed costs yet.",
+   "of": null,
+   "oldest_days": 3,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 1386000,
+     "evidence": "current",
+     "evidence_id": "EV-230009",
+     "file": "exports/stage-23/product_economics.json",
+     "record_id": "baseline, selfserve",
+     "stage": 23,
+     "status": "projected",
+     "what": "Usage: contribution after support"
+    },
+    {
+     "amount": 2046000,
+     "evidence": "current",
+     "evidence_id": "EV-230009",
+     "file": "exports/stage-23/product_economics.json",
+     "record_id": "baseline, midmarket",
+     "stage": 23,
+     "status": "projected",
+     "what": "Subscription: contribution after support"
+    },
+    {
+     "amount": 1176000,
+     "evidence": "current",
+     "evidence_id": "EV-230009",
+     "file": "exports/stage-23/product_economics.json",
+     "record_id": "baseline, enterprise",
+     "stage": 23,
+     "status": "projected",
+     "what": "Usage, enterprise terms: contribution after support"
+    },
+    {
+     "amount": -6500000,
+     "evidence": "current",
+     "evidence_id": "EV-230009",
+     "file": "config/baseline.json",
+     "record_id": "monthly_overhead_minor",
+     "stage": 23,
+     "status": "projected",
+     "what": "Fixed costs of the product"
+    }
+   ],
+   "state": "integrated",
+   "title": "Ledgerline, one month after all its costs",
+   "unit": "money",
+   "value": -1892000,
+   "why": null
+  },
+  {
+   "added_up": 11,
+   "dataset_id": "DS-8efbf1f9667e",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "id": "H-16",
+   "label": "synthetic · measured",
+   "note": "Tried on purpose in the runs of Stages 22 and 29.",
+   "of": 11,
+   "oldest_days": 3,
+   "origin": "synthetic",
+   "rows": [
+    {
+     "amount": 5,
+     "evidence": "current",
+     "evidence_id": "EV-220005",
+     "file": "exports/stage-22/evidence.json",
+     "record_id": "EV-220005",
+     "stage": 22,
+     "status": "measured",
+     "what": "Stage 22: steps that must be refused, tried in the run"
+    },
+    {
+     "amount": 6,
+     "evidence": "current",
+     "evidence_id": "EV-290007",
+     "file": "exports/stage-29/evidence.json",
+     "record_id": "EV-290007",
+     "stage": 29,
+     "status": "measured",
+     "what": "Stage 29: steps that must be refused, tried in the run"
+    }
+   ],
+   "state": "integrated",
+   "title": "Forbidden steps that were refused",
+   "unit": "of",
+   "value": 11,
+   "why": null
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 30
+}

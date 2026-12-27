@@ -1,0 +1,12 @@
+{
+ "note": "Seven faults planted in the first sealed set, so that the overlap check has something to find. Positions count from 0.",
+ "faults": [
+  {"position": 14, "from": "development", "copy_of": 21, "how": "exact"},
+  {"position": 27, "from": "development", "copy_of": 33, "how": "near"},
+  {"position": 45, "from": "development", "copy_of": 52, "how": "exact"},
+  {"position": 83, "from": "development", "copy_of": 86, "how": "near"},
+  {"position": 38, "from": "final", "copy_of": 12, "how": "exact"},
+  {"position": 58, "from": "final", "copy_of": 41, "how": "exact"},
+  {"position": 77, "from": "final", "copy_of": 62, "how": "near"}
+ ]
+}

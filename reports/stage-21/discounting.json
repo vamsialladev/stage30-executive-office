@@ -1,0 +1,29 @@
+{
+ "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+ "label": "synthetic · measured",
+ "steady": {
+  "flows_minor": [
+   -100000000,
+   30000000,
+   30000000,
+   30000000,
+   30000000,
+   30000000
+  ],
+  "irr_bp": 1523,
+  "npv_minor": 13723603,
+  "payback_months": 40,
+  "why": null
+ },
+ "two_rates": {
+  "flows_minor": [
+   -10000,
+   23000,
+   -13200
+  ],
+  "irr_bp": null,
+  "npv_at_10_percent": 0,
+  "npv_at_20_percent": 0,
+  "why": "The money changes direction more than once, so there may be more than one rate, and we show none."
+ }
+}

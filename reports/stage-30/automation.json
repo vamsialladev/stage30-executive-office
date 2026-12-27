@@ -1,0 +1,39 @@
+{
+ "answer": "no",
+ "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company.",
+ "instead": "A person approves every refund (DEC-240002). The agent drafts.",
+ "question": "May the refund agent work without a person?",
+ "reasons": [
+  {
+   "blocks": true,
+   "evidence_ids": [
+    "EV-240006",
+    "EV-240010"
+   ],
+   "stage": 24,
+   "text": "8 of 27 refund proposals were wrong, and a person stopped them. Without that person, the business case loses $49,342 a month"
+  },
+  {
+   "blocks": true,
+   "evidence_ids": [
+    "EV-290004"
+   ],
+   "stage": 29,
+   "text": "The review refused version 1.2.0: 8 of 10 critical cases right"
+  },
+  {
+   "blocks": true,
+   "evidence_ids": [
+    "EV-220004"
+   ],
+   "stage": 22,
+   "text": "Governance did not release version 1.2.0, because of the same test"
+  }
+ ],
+ "roles": "None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+ "to_reopen": [
+  "No wrong refund gets past the test of the reviewers in Stage 24",
+  "A new version passes a sealed set in Stage 29",
+  "Stage 22 releases that version, with an owner who can switch it off"
+ ]
+}

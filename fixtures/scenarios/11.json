@@ -1,0 +1,9 @@
+{
+  "scenario": "11", "stage": 24, "name": "excess spending",
+  "precondition": "The agent has a monthly allowance and one refund is approved.",
+  "changed_input": {"monthly_allowance_minor": 34},
+  "expected": {"start_cost_minor": 29, "refund_cost_minor": 6, "refund_answer": "Refused", "codes": ["over_allowance"],
+               "state": "manual_exception", "spent_minor": 29, "provider_calls": 0, "ledger_rows": 0},
+  "customer_impact": "The refund waits for a person instead of going out over budget.",
+  "recovery": "A person handles the case. The agent works again when the next month's allowance starts."
+}

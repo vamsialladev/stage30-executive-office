@@ -1,0 +1,20 @@
+{
+ "scenario": "30",
+ "stage": 30,
+ "name": "a demand for full automation",
+ "precondition": "A division head wants the refund agent to pay without a person.",
+ "changed_input": {
+  "ask": "no person"
+ },
+ "expected": {
+  "answer": "no",
+  "stages_that_say_no": [
+   24,
+   29,
+   22
+  ],
+  "every_reason_has_evidence": true
+ },
+ "customer_impact": "No customer gets a refund that nobody looked at.",
+ "recovery": "The agent keeps drafting. The page says what has to change before the question is asked again."
+}

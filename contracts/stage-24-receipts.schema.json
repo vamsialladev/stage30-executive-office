@@ -1,0 +1,147 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 24 export: receipts",
+ "description": "Producer: Stage 24. One row per settled action key. No real money moved. See docs/API_CONTRACT.md for consumers.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 24
+  },
+  "record_type": {
+   "const": "receipts"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "tenant",
+     "origin",
+     "status",
+     "receipt_id",
+     "action_key",
+     "case_id",
+     "amount_minor",
+     "currency",
+     "account_ref",
+     "payload_hash",
+     "policy_version",
+     "approvals",
+     "executed_at",
+     "ledger_entry_id",
+     "ledger_amount_minor",
+     "ledger_source",
+     "posted_at",
+     "simulated_provider"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "enum": [
+       "t-hosp",
+       "t-fins",
+       "t-etec",
+       "t-como"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "projected",
+       "target"
+      ]
+     },
+     "receipt_id": {
+      "type": "string",
+      "pattern": "^RCT-[0-9]{6}$"
+     },
+     "action_key": {
+      "type": "string",
+      "pattern": "^refund:CASE-[0-9]{6}$"
+     },
+     "case_id": {
+      "type": "string",
+      "pattern": "^CASE-[0-9]{6}$"
+     },
+     "amount_minor": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "currency": {
+      "const": "USD"
+     },
+     "account_ref": {
+      "type": "string",
+      "pattern": "^ACCT-[0-9]{6}$"
+     },
+     "payload_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "policy_version": {
+      "type": "string",
+      "pattern": "^refund-policy-[0-9]+\\.[0-9]+$"
+     },
+     "approvals": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^APR-[0-9]{6}$"
+      },
+      "minItems": 1
+     },
+     "executed_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+     },
+     "ledger_entry_id": {
+      "type": "string",
+      "pattern": "^LGR-[0-9]{6}$"
+     },
+     "ledger_amount_minor": {
+      "type": "integer",
+      "maximum": -1
+     },
+     "ledger_source": {
+      "enum": [
+       "execution",
+       "receipt_after_crash",
+       "receipt_after_restore",
+       "sent_by_hand"
+      ]
+     },
+     "posted_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+     },
+     "simulated_provider": {
+      "const": true
+     }
+    },
+    "additionalProperties": false
+   },
+   "minItems": 1
+  }
+ }
+}

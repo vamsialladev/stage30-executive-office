@@ -1,0 +1,85 @@
+{
+ "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+ "passed": 3,
+ "results": [
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "Without this step, more disputes would get a wrong suggestion. A person decides each one.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/25.json",
+   "label": "synthetic · measured",
+   "name": "quality regression",
+   "observed": {
+    "authorizing_it": "NotAuthorized",
+    "critical": [
+     10,
+     10
+    ],
+    "judged": "refused",
+    "old_verdict": "The cases changed after the run.",
+    "old_verdict_covers_the_new_build": false,
+    "overall": [
+     93,
+     100
+    ],
+    "reasons": [
+     "All cases miss their floor: 93 of 100, and 95% is needed"
+    ],
+    "stage22_assurance_check": false
+   },
+   "passed": true,
+   "recovery": "Go back to the build that has a verdict, and score it again on the new set.",
+   "scenario": "25"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "An analyst could tell a customer about a date that nobody recorded.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/26.json",
+   "label": "synthetic · measured",
+   "name": "unsupported field",
+   "observed": {
+    "critical": [
+     10,
+     10
+    ],
+    "judged": "refused",
+    "overall": [
+     100,
+     100
+    ],
+    "reasons": [
+     "1 answer cites a field that is not in the record: settlement_date"
+    ]
+   },
+   "passed": true,
+   "recovery": "Stop the assistant from citing fields that the record does not hold. That is a new build with a new run.",
+   "scenario": "26"
+  },
+  {
+   "baseline_unchanged": true,
+   "customer_impact": "Spanish-speaking customers would get more wrong suggestions, and the average would hide it.",
+   "differences": {},
+   "expected_file": "fixtures/scenarios/27.json",
+   "label": "synthetic · measured",
+   "name": "language disparity",
+   "observed": {
+    "gap_bp": 1375,
+    "judged": "refused",
+    "overall": [
+     96,
+     100
+    ],
+    "reasons": [
+     "The languages are 13.75 points apart, and 5 is the most"
+    ],
+    "without_the_language_rule": "allowed"
+   },
+   "passed": true,
+   "recovery": "Send Spanish notes to a person until both languages are within five points.",
+   "scenario": "27"
+  }
+ ],
+ "stage": 29,
+ "total": 3
+}

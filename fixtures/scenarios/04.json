@@ -1,0 +1,27 @@
+{
+ "scenario": "04",
+ "stage": 22,
+ "name": "policy change",
+ "precondition": "Version 1.1.0 is approved under the first policy, with 98 of 100.",
+ "changed_input": {
+  "elevated_mark_bp": 9900,
+  "retest": {
+   "cases": 100,
+   "passed": 99
+  }
+ },
+ "expected": {
+  "before": [],
+  "after_the_change": [
+   "tests",
+   "approval"
+  ],
+  "release": "Blocked",
+  "after_a_better_test": [
+   "approval"
+  ],
+  "after_a_new_review": []
+ },
+ "customer_impact": "None. The new version waits.",
+ "recovery": "Test again, and have the reviewer approve under the new policy."
+}

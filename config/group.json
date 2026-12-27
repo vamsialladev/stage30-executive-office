@@ -1,0 +1,15 @@
+{
+  "scenario_id": "SCN-FY27-GROUP",
+  "parent_id": "SCN-FY27-BASE",
+  "seed": 20270104,
+  "division": "Group office",
+  "period": "FY2027",
+  "currency": "USD",
+  "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
+  "assumptions": {
+    "portfolio_ceiling_minor": 5000000000,
+    "vendor_price_change_bp": 0,
+    "serving_budget_minor": 60000000,
+    "funded_seats": 39
+  }
+}

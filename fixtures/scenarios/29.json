@@ -1,0 +1,20 @@
+{
+ "scenario": "29",
+ "stage": 30,
+ "name": "a model is retired",
+ "precondition": "The vendor ends the model that suggests dispute reasons. The payment assistant still uses it.",
+ "changed_input": {
+  "asset_id": "AST-220002"
+ },
+ "expected": {
+  "without_an_owner": "InvalidRequest",
+  "without_a_place_for_the_work": "NotFeasible",
+  "with_both": "allowed",
+  "planned": [
+   "AST-220002"
+  ],
+  "owner": "Payments operations manager (simulated)"
+ },
+ "customer_impact": "A customer waits a little longer, because an analyst picks the reason.",
+ "recovery": "One transition owner, a last day, and a named place for the work."
+}

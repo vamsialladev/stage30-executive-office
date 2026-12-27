@@ -1,0 +1,122 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 29 quality constraints",
+ "description": "What a cheaper route has to keep. Stage 27 may choose only among allowed builds, and the cost never lowers a floor.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 29
+  },
+  "record_type": {
+   "const": "quality_constraints"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "origin",
+     "subject",
+     "rule_version",
+     "rule_hash",
+     "floors_bp",
+     "critical_from_minor",
+     "currency",
+     "allowed_versions",
+     "refused_versions",
+     "to_reopen",
+     "disclosure"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+     },
+     "origin": {
+      "const": "synthetic"
+     },
+     "subject": {
+      "type": "string",
+      "minLength": 1
+     },
+     "rule_version": {
+      "type": "string",
+      "minLength": 1
+     },
+     "rule_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "floors_bp": {
+      "type": "object",
+      "required": [
+       "overall",
+       "critical"
+      ],
+      "properties": {
+       "overall": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 10000
+       },
+       "critical": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 10000
+       }
+      },
+      "additionalProperties": false
+     },
+     "critical_from_minor": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "currency": {
+      "const": "USD"
+     },
+     "allowed_versions": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[0-9]+[.][0-9]+[.][0-9]+$"
+      },
+      "minItems": 0
+     },
+     "refused_versions": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[0-9]+[.][0-9]+[.][0-9]+$"
+      },
+      "minItems": 0
+     },
+     "to_reopen": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 1
+     },
+     "disclosure": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "additionalProperties": false
+   },
+   "minItems": 1
+  }
+ }
+}

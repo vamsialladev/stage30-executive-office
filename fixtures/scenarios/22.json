@@ -1,0 +1,17 @@
+{
+ "scenario": "22",
+ "stage": 28,
+ "name": "stale data",
+ "precondition": "A reviewer has ruled on an appeal. The payment waits for approval.",
+ "changed_input": {
+  "hours_pass": 49
+ },
+ "expected": {
+  "before_refresh": "StaleData",
+  "after_refresh": "allowed",
+  "provider_calls": 0,
+  "readings_kept": 2
+ },
+ "customer_impact": "The payment waits a little, and is never based on old records.",
+ "recovery": "Read the records again, then approve. The old reading is kept."
+}

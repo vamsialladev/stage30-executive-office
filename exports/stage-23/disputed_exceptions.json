@@ -1,0 +1,5711 @@
+{
+ "record_type": "disputed_exceptions",
+ "records": [
+  {
+   "case_id": "CASE-000001",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": true,
+   "events": [
+    {
+     "action_key": "match:CASE-000001:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000001",
+     "payload_hash": "8a00e2ee2cfac67afb7ecde5bbed6d9701ef0a3aecf4d5af2f0cecfb1b6d20a7",
+     "prior_event_id": null,
+     "state": "matched",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000001:challenge",
+     "actor": "u-cust-3",
+     "event_id": "EVT-000475",
+     "payload_hash": "b2c1589fb824d8dd567872d93a220d2215282c4c1c4c4e5b3bf736c2a9a3f861",
+     "prior_event_id": "EVT-000001",
+     "state": "challenged",
+     "ts": "2027-01-04T09:51:00Z",
+     "type": "challenged"
+    },
+    {
+     "action_key": "demo:CASE-000001:ruling",
+     "actor": "u-reviewer-1",
+     "event_id": "EVT-000476",
+     "payload_hash": "3deba8c6efbdbc852e7956e0fe3fc721ed2f3843903753ff706e004e9f862d5f",
+     "prior_event_id": "EVT-000475",
+     "state": "upheld",
+     "ts": "2027-01-04T09:52:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "rule_reference_amount",
+   "route": "auto_matched",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 16697,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVEST FABRICS",
+     "record_id": "BNK-000001",
+     "reference": "INV-261118-086"
+    },
+    {
+     "amount_minor": 16697,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Fabrics Ltd",
+     "record_id": "STL-000079",
+     "reference": "INV-261118-086"
+    }
+   ],
+   "state": "upheld",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 16697
+  },
+  {
+   "case_id": "CASE-000002",
+   "currency": "USD",
+   "customer_id": "CUS-000007",
+   "disputed": true,
+   "events": [
+    {
+     "action_key": "match:CASE-000002:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000002",
+     "payload_hash": "3945b95445c5cdd5992eed3c2fd4ea120dc0644741fe534dfb21a1d3c8d4c4d3",
+     "prior_event_id": null,
+     "state": "matched",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000002:challenge",
+     "actor": "u-cust-7",
+     "event_id": "EVT-000477",
+     "payload_hash": "1d7b307df03a24a5d0a4760f85e7f14f365a3e650d29e73352a7b052d5c3bd65",
+     "prior_event_id": "EVT-000002",
+     "state": "challenged",
+     "ts": "2027-01-04T09:53:00Z",
+     "type": "challenged"
+    },
+    {
+     "action_key": "demo:CASE-000002:escalate",
+     "actor": "u-cust-7",
+     "event_id": "EVT-000478",
+     "payload_hash": "d6a6eda946fd480ffdaa3cdb2f50a743cee171409aec83c6d84b589181a9705f",
+     "prior_event_id": "EVT-000477",
+     "state": "challenged",
+     "ts": "2027-01-04T09:54:00Z",
+     "type": "escalated"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "rule_reference_amount",
+   "route": "auto_matched",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 149000,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "REDWOOD FREIGHT",
+     "record_id": "BNK-000002",
+     "reference": "INV-262834-218"
+    },
+    {
+     "amount_minor": 149000,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Freight Ltd",
+     "record_id": "STL-000001",
+     "reference": "INV-262834-218"
+    }
+   ],
+   "state": "challenged",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 149000
+  },
+  {
+   "case_id": "CASE-000003",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000003:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000003",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 229472,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FALCON HARDWARE",
+     "record_id": "BNK-000003",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 229472
+  },
+  {
+   "case_id": "CASE-000007",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000007:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000007",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 18581,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEACO CONSU",
+     "record_id": "BNK-000007",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 18581
+  },
+  {
+   "case_id": "CASE-000008",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000008:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000008",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 18358,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "LAKESHORE PRODUCE",
+     "record_id": "BNK-000008",
+     "reference": "INV-264927-379"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 18358
+  },
+  {
+   "case_id": "CASE-000014",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000014:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000014",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 19023,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MAPLE PRINTING",
+     "record_id": "BNK-000014",
+     "reference": "INV-265018-386"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 19023
+  },
+  {
+   "case_id": "CASE-000027",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000027:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000027",
+     "payload_hash": "361e5a72a5365d0bed80324247d9995b51e0e988265395bf11fd485783432c30",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000027:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000435",
+     "payload_hash": "029049c58aa56e403074153d853171d1827a3ab047dd59699d67a9f59f24abe3",
+     "prior_event_id": "EVT-000027",
+     "state": "resolved",
+     "ts": "2027-01-04T09:11:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 25834,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HRVST ELCTRC",
+     "record_id": "BNK-000027",
+     "reference": ""
+    },
+    {
+     "amount_minor": 25834,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Electric Inc",
+     "record_id": "STL-000033",
+     "reference": "INV-263939-303"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 25834
+  },
+  {
+   "case_id": "CASE-000030",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000030:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000030",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 28906,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "COBALT TEXTILES",
+     "record_id": "BNK-000030",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 28906
+  },
+  {
+   "case_id": "CASE-000033",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000033:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000033",
+     "payload_hash": "fe6bb53b2cb2a5a2de297360b1a854eba60830c2efeb6931caa4388aea08fd3a",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000033:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000436",
+     "payload_hash": "69b73b23be2ed304f865fed917aa1df1bfe8264340b290567746dbf84562662b",
+     "prior_event_id": "EVT-000033",
+     "state": "resolved",
+     "ts": "2027-01-04T09:12:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 5750,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MPL FBRCS",
+     "record_id": "BNK-000033",
+     "reference": ""
+    },
+    {
+     "amount_minor": 5750,
+     "booked_on": "2027-01-04",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Fabrics Inc",
+     "record_id": "STL-000426",
+     "reference": "INV-264043-311"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 5750
+  },
+  {
+   "case_id": "CASE-000038",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000038:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000038",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 54669,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "RIVERBEND PACKAGING",
+     "record_id": "BNK-000038",
+     "reference": "INV-264537-349"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 54669
+  },
+  {
+   "case_id": "CASE-000041",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000041:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000041",
+     "payload_hash": "61b08b716e378c4306693bbd3c5f75dd777a90a47a1167ff8bf64cf90a9c147b",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000041:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000465",
+     "payload_hash": "d24a4dac6dd639cddf633374ebf70196accee463d2fa277905a83456560bbc7a",
+     "prior_event_id": "EVT-000041",
+     "state": "exception",
+     "ts": "2027-01-04T09:41:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 84883,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "ORCHARD HARDWARE",
+     "record_id": "BNK-000041",
+     "reference": ""
+    },
+    {
+     "amount_minor": 84883,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Software Co",
+     "record_id": "STL-000164",
+     "reference": "INV-265109-393"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 84883
+  },
+  {
+   "case_id": "CASE-000043",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000043:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000043",
+     "payload_hash": "1ec10f35b528ec2f8b907824db6dbd9cec1dd725f6966a20c66dea687bf71f8a",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000043:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000425",
+     "payload_hash": "41ab2f2e574840b8773b355a43ddf9624265cf461febe3d520cb7300fa9697c8",
+     "prior_event_id": "EVT-000043",
+     "state": "resolved",
+     "ts": "2027-01-04T09:01:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 75538,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "RDWD FRGHT",
+     "record_id": "BNK-000043",
+     "reference": ""
+    },
+    {
+     "amount_minor": 75538,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Freight Ltd",
+     "record_id": "STL-000020",
+     "reference": "INV-264394-338B"
+    },
+    {
+     "amount_minor": 75538,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Freight Ltd",
+     "record_id": "STL-000116",
+     "reference": "INV-264394-338A"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 75538
+  },
+  {
+   "case_id": "CASE-000045",
+   "currency": "USD",
+   "customer_id": "CUS-000007",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000045:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000045",
+     "payload_hash": "56fde6a3102003fd181f4b81c3e95be350b067800dba662c5e02b2cd2dab9c48",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000045:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000426",
+     "payload_hash": "c88f5e7e5e1b62580df4a870530ceb3613e2129053d90003792469bca7b974cd",
+     "prior_event_id": "EVT-000045",
+     "state": "resolved",
+     "ts": "2027-01-04T09:02:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 216411,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MAPLE PRINT",
+     "record_id": "BNK-000045",
+     "reference": ""
+    },
+    {
+     "amount_minor": 216411,
+     "booked_on": "2027-01-06",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Printing LLC",
+     "record_id": "STL-000097",
+     "reference": "INV-264498-346A"
+    },
+    {
+     "amount_minor": 216411,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Printing LLC",
+     "record_id": "STL-000166",
+     "reference": "INV-264498-346B"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 216411
+  },
+  {
+   "case_id": "CASE-000051",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000051:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000051",
+     "payload_hash": "6566f25a53b94ed93bd602e96aa437bd219ab7d5005935231efbb4566553a15c",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000051:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000437",
+     "payload_hash": "3e60d0d7f3d0c7adcf13636dd2e772f6c66fceaa919b116158a50054c946498e",
+     "prior_event_id": "EVT-000051",
+     "state": "resolved",
+     "ts": "2027-01-04T09:13:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 51836,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEAC K",
+     "record_id": "BNK-000051",
+     "reference": ""
+    },
+    {
+     "amount_minor": 51836,
+     "booked_on": "2027-01-05",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Kitchens Inc",
+     "record_id": "STL-000030",
+     "reference": "INV-264160-320"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 51836
+  },
+  {
+   "case_id": "CASE-000059",
+   "currency": "USD",
+   "customer_id": "CUS-000007",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000059:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000059",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 121758,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEADOW ELECTRIC",
+     "record_id": "BNK-000059",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 121758
+  },
+  {
+   "case_id": "CASE-000062",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000062:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000062",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 28506,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "PRAIRIE CONSULTING",
+     "record_id": "BNK-000062",
+     "reference": "INV-264888-376"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 28506
+  },
+  {
+   "case_id": "CASE-000065",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000065:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000065",
+     "payload_hash": "75a39697a36713fb6f00aa28d58d9cb00ae84fb138fa3732722f55f496841116",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "twin_payee_in_file",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 13165,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVEST HARDWARE",
+     "record_id": "BNK-000065",
+     "reference": ""
+    },
+    {
+     "amount_minor": 13165,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Hardware LLC",
+     "record_id": "STL-000066",
+     "reference": "INV-265135-395"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 13165
+  },
+  {
+   "case_id": "CASE-000072",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000072:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000072",
+     "payload_hash": "7fd79227a76506cbb053ade1402aa603df04316c54088d1f80c49ac8a34caa78",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000072:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000438",
+     "payload_hash": "404b9381be23dc180533df9b0d551b18c087cb1199b6576d9573dfb884b733cf",
+     "prior_event_id": "EVT-000072",
+     "state": "resolved",
+     "ts": "2027-01-04T09:14:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 63142,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "REDWO FREIG",
+     "record_id": "BNK-000072",
+     "reference": ""
+    },
+    {
+     "amount_minor": 63142,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Freight Ltd",
+     "record_id": "STL-000160",
+     "reference": "INV-263874-298"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 63142
+  },
+  {
+   "case_id": "CASE-000076",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": true,
+   "events": [
+    {
+     "action_key": "match:CASE-000076:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000076",
+     "payload_hash": "7ded4c8168073d8b3a2124b566e8f3c8520e7bb8a5e3b9189024ee15f8dd907f",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000076:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000427",
+     "payload_hash": "a8bda0227d5dcb6b2de86ba4cfa680a6270d90fd131d6f1c38804425c40a7611",
+     "prior_event_id": "EVT-000076",
+     "state": "resolved",
+     "ts": "2027-01-04T09:03:00Z",
+     "type": "review_recorded"
+    },
+    {
+     "action_key": "demo:CASE-000076:challenge",
+     "actor": "u-cust-2",
+     "event_id": "EVT-000469",
+     "payload_hash": "24b8b88a4abf84bf3dddd799f1904b74e820bf320c53cb1c01c5632b9840a827",
+     "prior_event_id": "EVT-000427",
+     "state": "challenged",
+     "ts": "2027-01-04T09:45:00Z",
+     "type": "challenged"
+    },
+    {
+     "action_key": "demo:CASE-000076:ruling",
+     "actor": "u-reviewer-1",
+     "event_id": "EVT-000470",
+     "payload_hash": "9434e5c7103b62c551f744c2100a8ba546f4120f35a2081b1ad014aa5ae66aa0",
+     "prior_event_id": "EVT-000469",
+     "state": "correction_approved",
+     "ts": "2027-01-04T09:46:00Z",
+     "type": "review_recorded"
+    },
+    {
+     "action_key": "demo:CASE-000076:correct",
+     "actor": "u-reviewer-2",
+     "event_id": "EVT-000471",
+     "payload_hash": "c6e373d8638ab1068b7948437fce008f3399efc40f4eb1970215f7f9cd210349",
+     "prior_event_id": "EVT-000470",
+     "state": "corrected",
+     "ts": "2027-01-04T09:47:00Z",
+     "type": "corrected"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 9441,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "EVRGRN CNSLTNG",
+     "record_id": "BNK-000076",
+     "reference": ""
+    },
+    {
+     "amount_minor": 9441,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Evergreen Consulting LLC",
+     "record_id": "STL-000193",
+     "reference": "INV-264472-344B"
+    },
+    {
+     "amount_minor": 9441,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Evergreen Consulting LLC",
+     "record_id": "STL-000304",
+     "reference": "INV-264472-344A"
+    }
+   ],
+   "state": "corrected",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 9441
+  },
+  {
+   "case_id": "CASE-000084",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000084:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000084",
+     "payload_hash": "6ecb7b8d950ce34ed497760ff5cf6583a373ea91ca4062dbfff8095a315cf835",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000084:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000439",
+     "payload_hash": "b4274511a67e13665985b700aa69fff094d089629d834adb99525e222168e697",
+     "prior_event_id": "EVT-000084",
+     "state": "resolved",
+     "ts": "2027-01-04T09:15:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 48130,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "PRAI C",
+     "record_id": "BNK-000084",
+     "reference": ""
+    },
+    {
+     "amount_minor": 48130,
+     "booked_on": "2027-01-07",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Prairie Consulting Inc",
+     "record_id": "STL-000142",
+     "reference": "INV-263848-296"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 48130
+  },
+  {
+   "case_id": "CASE-000090",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000090:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000090",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 20585,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "STERLING FREIGHT",
+     "record_id": "BNK-000090",
+     "reference": "INV-264576-352"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 20585
+  },
+  {
+   "case_id": "CASE-000092",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000092:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000092",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 180195,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "COBAL FREIG",
+     "record_id": "BNK-000092",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 180195
+  },
+  {
+   "case_id": "CASE-000093",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000093:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000093",
+     "payload_hash": "d4fc35c0886654402550699449bb7677562781e7db285cd8816d90b61fff3fa3",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000093:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000440",
+     "payload_hash": "b8f9f5c27877df2baa6a8f7533f34217e3ddeeb30ba47747fc5359effe25c037",
+     "prior_event_id": "EVT-000093",
+     "state": "resolved",
+     "ts": "2027-01-04T09:16:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 62714,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "EVER C",
+     "record_id": "BNK-000093",
+     "reference": ""
+    },
+    {
+     "amount_minor": 62714,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Evergreen Consulting LLC",
+     "record_id": "STL-000416",
+     "reference": "INV-263952-304"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 62714
+  },
+  {
+   "case_id": "CASE-000094",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000094:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000094",
+     "payload_hash": "720fee73f75e3c0f5705a9f429d3a53f16b10fffd0bfa58b483bf56bc433c923",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000094:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000441",
+     "payload_hash": "510ac4c8394b7241f21c1e67480d0ff49eb841c5661d4500e62a648a2dd07e35",
+     "prior_event_id": "EVT-000094",
+     "state": "resolved",
+     "ts": "2027-01-04T09:17:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 8874,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEAC E",
+     "record_id": "BNK-000094",
+     "reference": ""
+    },
+    {
+     "amount_minor": 8874,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Electric Co",
+     "record_id": "STL-000261",
+     "reference": "INV-263744-288"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 8874
+  },
+  {
+   "case_id": "CASE-000095",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000095:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000095",
+     "payload_hash": "d5e02d34f882ef7d77d4d9d900fc03c26538da0f6ff45799fc791283486f629d",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000095:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000442",
+     "payload_hash": "fc410dd0956f6af6acebed2ff09d599cb4d1435a791dbeccb3b8bf4d9db30366",
+     "prior_event_id": "EVT-000095",
+     "state": "resolved",
+     "ts": "2027-01-04T09:18:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 61030,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEAC C",
+     "record_id": "BNK-000095",
+     "reference": ""
+    },
+    {
+     "amount_minor": 61030,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Consulting Ltd",
+     "record_id": "STL-000113",
+     "reference": "INV-264212-324"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 61030
+  },
+  {
+   "case_id": "CASE-000103",
+   "currency": "USD",
+   "customer_id": "CUS-000006",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000103:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000103",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 27933,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "REDWOOD FREIGHT",
+     "record_id": "BNK-000103",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 27933
+  },
+  {
+   "case_id": "CASE-000104",
+   "currency": "USD",
+   "customer_id": "CUS-000006",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000104:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000104",
+     "payload_hash": "3bdd5ea61f231e0e698bd18d0f96b9efc71176451e815ccdf17d2e9dd93a1165",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000104:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000466",
+     "payload_hash": "d24a4dac6dd639cddf633374ebf70196accee463d2fa277905a83456560bbc7a",
+     "prior_event_id": "EVT-000104",
+     "state": "exception",
+     "ts": "2027-01-04T09:42:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 14469,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "CASCADE SUPPLY",
+     "record_id": "BNK-000104",
+     "reference": ""
+    },
+    {
+     "amount_minor": 14469,
+     "booked_on": "2027-01-08",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Freight Inc",
+     "record_id": "STL-000312",
+     "reference": "INV-265122-394"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 14469
+  },
+  {
+   "case_id": "CASE-000105",
+   "currency": "USD",
+   "customer_id": "CUS-000007",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000105:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000105",
+     "payload_hash": "76f67304a40deb44d73a64ad485026b9354b5b2fa32353ea946eb07aaf9d99a0",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000105:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000443",
+     "payload_hash": "6775f22084f9e655cadd98500541805a3267d1544110abe1001388ddf9c51ce6",
+     "prior_event_id": "EVT-000105",
+     "state": "resolved",
+     "ts": "2027-01-04T09:19:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 101580,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "REDW C",
+     "record_id": "BNK-000105",
+     "reference": ""
+    },
+    {
+     "amount_minor": 101580,
+     "booked_on": "2027-01-09",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Consulting Co",
+     "record_id": "STL-000334",
+     "reference": "INV-263796-292"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 101580
+  },
+  {
+   "case_id": "CASE-000114",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000114:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000114",
+     "payload_hash": "ab9e053486ecd88088c26dd358ef145b53671805afb593d599a4708a66c3da82",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000114:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000428",
+     "payload_hash": "99adca31c6e79dda032a4483b4f91f4286dad3006c7409c880629d915729b2db",
+     "prior_event_id": "EVT-000114",
+     "state": "resolved",
+     "ts": "2027-01-04T09:04:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 40820,
+     "booked_on": "2027-01-11",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEACON LOGISTICS",
+     "record_id": "BNK-000114",
+     "reference": ""
+    },
+    {
+     "amount_minor": 40820,
+     "booked_on": "2027-01-10",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Logistics Co",
+     "record_id": "STL-000037",
+     "reference": "INV-264485-345A"
+    },
+    {
+     "amount_minor": 40820,
+     "booked_on": "2027-01-11",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Logistics Co",
+     "record_id": "STL-000062",
+     "reference": "INV-264485-345B"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 40820
+  },
+  {
+   "case_id": "CASE-000128",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000128:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000128",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 12806,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVEST HARDWARE",
+     "record_id": "BNK-000128",
+     "reference": "INV-264615-355"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 12806
+  },
+  {
+   "case_id": "CASE-000132",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000132:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000132",
+     "payload_hash": "b9cec442a26dad627aadb3e0b24600767d7fe70acde61cb4241370d6b02bdb4a",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000132:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000429",
+     "payload_hash": "69e5ebb37b0d8bcbcb3a9f97a61ae96c77732d2424fa88a1b7570d2deeb8bab3",
+     "prior_event_id": "EVT-000132",
+     "state": "resolved",
+     "ts": "2027-01-04T09:05:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 50517,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "IRONWOOD HARDWARE",
+     "record_id": "BNK-000132",
+     "reference": ""
+    },
+    {
+     "amount_minor": 50517,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Ironwood Hardware Inc",
+     "record_id": "STL-000274",
+     "reference": "INV-264329-333B"
+    },
+    {
+     "amount_minor": 50517,
+     "booked_on": "2027-01-11",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Ironwood Hardware Inc",
+     "record_id": "STL-000376",
+     "reference": "INV-264329-333A"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 50517
+  },
+  {
+   "case_id": "CASE-000139",
+   "currency": "USD",
+   "customer_id": "CUS-000006",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000139:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000139",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 9005,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "EVERGREEN CONSULTING",
+     "record_id": "BNK-000139",
+     "reference": "INV-264992-384"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 9005
+  },
+  {
+   "case_id": "CASE-000149",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000149:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000149",
+     "payload_hash": "e243eeff97847ba8b0e035e16e3919c5a0d61e33cd59d3273e34a0394732a64d",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000149:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000430",
+     "payload_hash": "1e54a03f04d2d8401ea175ff96449a89bef528fbdac6e39262e37046b07c3bc8",
+     "prior_event_id": "EVT-000149",
+     "state": "resolved",
+     "ts": "2027-01-04T09:06:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 161243,
+     "booked_on": "2027-01-13",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVE ELECT",
+     "record_id": "BNK-000149",
+     "reference": ""
+    },
+    {
+     "amount_minor": 161243,
+     "booked_on": "2027-01-13",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Electric Inc",
+     "record_id": "STL-000148",
+     "reference": "INV-264459-343B"
+    },
+    {
+     "amount_minor": 161243,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Electric Inc",
+     "record_id": "STL-000196",
+     "reference": "INV-264459-343A"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 161243
+  },
+  {
+   "case_id": "CASE-000154",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": true,
+   "events": [
+    {
+     "action_key": "match:CASE-000154:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000154",
+     "payload_hash": "907f7cd9d216357f93fa6fb0461fc9f6ad00388f7365233cc067daa1dc033bcb",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000154:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000431",
+     "payload_hash": "a3fd84895db5238de5ed1ab96a2214971acf3b1a2323e73ff578d61bfc768282",
+     "prior_event_id": "EVT-000154",
+     "state": "resolved",
+     "ts": "2027-01-04T09:07:00Z",
+     "type": "review_recorded"
+    },
+    {
+     "action_key": "demo:CASE-000154:challenge",
+     "actor": "u-cust-1",
+     "event_id": "EVT-000472",
+     "payload_hash": "241c0fe218a174e8901fa1a345531a9115025d70703d37d89d69f243e890bd58",
+     "prior_event_id": "EVT-000431",
+     "state": "challenged",
+     "ts": "2027-01-04T09:48:00Z",
+     "type": "challenged"
+    },
+    {
+     "action_key": "demo:CASE-000154:ruling",
+     "actor": "u-reviewer-1",
+     "event_id": "EVT-000473",
+     "payload_hash": "94b6f8589b0bc331f346e874ae466a779fe8091c487a1c1cbe01a7e8fe251def",
+     "prior_event_id": "EVT-000472",
+     "state": "correction_approved",
+     "ts": "2027-01-04T09:49:00Z",
+     "type": "review_recorded"
+    },
+    {
+     "action_key": "demo:CASE-000154:correct",
+     "actor": "u-reviewer-2",
+     "event_id": "EVT-000474",
+     "payload_hash": "0f45cfffabf372e882305b1f7caede649125baa129dbfc6d646ec564d46453f6",
+     "prior_event_id": "EVT-000473",
+     "state": "corrected",
+     "ts": "2027-01-04T09:50:00Z",
+     "type": "corrected"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 24496,
+     "booked_on": "2027-01-13",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "COBALT TEXTILES",
+     "record_id": "BNK-000154",
+     "reference": ""
+    },
+    {
+     "amount_minor": 24496,
+     "booked_on": "2027-01-13",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Textiles Inc",
+     "record_id": "STL-000204",
+     "reference": "INV-264446-342B"
+    },
+    {
+     "amount_minor": 24496,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Textiles Inc",
+     "record_id": "STL-000216",
+     "reference": "INV-264446-342A"
+    }
+   ],
+   "state": "corrected",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 24496
+  },
+  {
+   "case_id": "CASE-000155",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000155:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000155",
+     "payload_hash": "c9a92823d418a8e0bd19e48b467e09083dba352e8af3e41186af46aba474a667",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "twin_payee_in_file",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 49272,
+     "booked_on": "2027-01-13",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MAPLE SUPPLY",
+     "record_id": "BNK-000155",
+     "reference": ""
+    },
+    {
+     "amount_minor": 49272,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Supply Inc",
+     "record_id": "STL-000017",
+     "reference": "INV-265148-396"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 49272
+  },
+  {
+   "case_id": "CASE-000162",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000162:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000162",
+     "payload_hash": "c56be07fd72f30c95524f95956eaa314b9cec521cd0fcfdc07177d9267adab0d",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 50310,
+     "booked_on": "2027-01-13",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "EVERGREEN HARDWARE",
+     "record_id": "BNK-000162",
+     "reference": ""
+    },
+    {
+     "amount_minor": 50310,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Evergreen Hardwares Ltd",
+     "record_id": "STL-000173",
+     "reference": "INV-265161-397"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 50310
+  },
+  {
+   "case_id": "CASE-000164",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000164:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000164",
+     "payload_hash": "6eb81783608630228406592d6abb04476f0a4639f44173785fbf0e86fffedb11",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000164:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000444",
+     "payload_hash": "f758c955e15af608a962021ca4fde6385f6ab7dc076b5cac2a31b46ee792cdf7",
+     "prior_event_id": "EVT-000164",
+     "state": "resolved",
+     "ts": "2027-01-04T09:20:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 57994,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "LKSHR PRDC",
+     "record_id": "BNK-000164",
+     "reference": ""
+    },
+    {
+     "amount_minor": 57994,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Lakeshore Produce Co",
+     "record_id": "STL-000237",
+     "reference": "INV-263887-299"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 57994
+  },
+  {
+   "case_id": "CASE-000165",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000165:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000165",
+     "payload_hash": "b31c60e9b2bd743caf86b3489d46527dec7d2de1cc24ddf34785c8c8e2b6b5c0",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "reversal_without_settlement",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": -78641,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEACON SOFTWARE",
+     "record_id": "BNK-000165",
+     "reference": "INV-264823-371"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 78641
+  },
+  {
+   "case_id": "CASE-000172",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000172:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000172",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 4186,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "WILLOW FABRICS",
+     "record_id": "BNK-000172",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 4186
+  },
+  {
+   "case_id": "CASE-000175",
+   "currency": "USD",
+   "customer_id": "CUS-000006",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000175:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000175",
+     "payload_hash": "f7950aff8b7c5eebd98002b1d6435e456b5771a6437b80b03d087f3bdaf076f9",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000175:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000445",
+     "payload_hash": "5634b6109c753f37cc988a7eca07c1b8afd8ff1f86c3c84838293cf70d4167ce",
+     "prior_event_id": "EVT-000175",
+     "state": "resolved",
+     "ts": "2027-01-04T09:21:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 42300,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVE FREIG",
+     "record_id": "BNK-000175",
+     "reference": ""
+    },
+    {
+     "amount_minor": 42300,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Freight Ltd",
+     "record_id": "STL-000044",
+     "reference": "INV-263822-294"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 42300
+  },
+  {
+   "case_id": "CASE-000179",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000179:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000179",
+     "payload_hash": "b832d6233ac5ba083f6b2060e05c8ac724e8093f95451db2f76eb8f6a9ecb0c4",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000179:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000446",
+     "payload_hash": "2fb50677499e0318781091f73a03cd291dffd5b5efcbfd651f8b75a5c09ff51b",
+     "prior_event_id": "EVT-000179",
+     "state": "resolved",
+     "ts": "2027-01-04T09:22:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 66797,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "CASCA SUPPL",
+     "record_id": "BNK-000179",
+     "reference": ""
+    },
+    {
+     "amount_minor": 66797,
+     "booked_on": "2027-01-12",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cascade Supply Co",
+     "record_id": "STL-000333",
+     "reference": "INV-264082-314"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 66797
+  },
+  {
+   "case_id": "CASE-000184",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000184:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000184",
+     "payload_hash": "74a653aa6d72e9bafd7e1aeb48b88a31c9dd6d42fe0b56f131dc6c26540991d6",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000184:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000447",
+     "payload_hash": "dbc48ef83a3505bb63d1c7538829df47679fba35d229aee5207f6502ba4b97a0",
+     "prior_event_id": "EVT-000184",
+     "state": "resolved",
+     "ts": "2027-01-04T09:23:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 22596,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEAD L",
+     "record_id": "BNK-000184",
+     "reference": ""
+    },
+    {
+     "amount_minor": 22596,
+     "booked_on": "2027-01-13",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Logistics LLC",
+     "record_id": "STL-000200",
+     "reference": "INV-263900-300"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 22596
+  },
+  {
+   "case_id": "CASE-000187",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000187:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000187",
+     "payload_hash": "2afc1e54c4edfec595ab262b0d211d30b18034019b805e8d0a0a448c53c388da",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000187:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000432",
+     "payload_hash": "e04d15a634f29de1dde6d9159108b490f52c565bd08ca4f2a7ea6c5e135145ca",
+     "prior_event_id": "EVT-000187",
+     "state": "resolved",
+     "ts": "2027-01-04T09:08:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 26294,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "RVRBND HRDWR",
+     "record_id": "BNK-000187",
+     "reference": ""
+    },
+    {
+     "amount_minor": 26294,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Riverbend Hardware LLC",
+     "record_id": "STL-000203",
+     "reference": "INV-264511-347B"
+    },
+    {
+     "amount_minor": 26294,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Riverbend Hardware LLC",
+     "record_id": "STL-000323",
+     "reference": "INV-264511-347A"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 26294
+  },
+  {
+   "case_id": "CASE-000188",
+   "currency": "USD",
+   "customer_id": "CUS-000007",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000188:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000188",
+     "payload_hash": "e0a14fff9f44cdf61faf8bb91053d055ae7242b2392c787554c1787b000acb1c",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000188:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000448",
+     "payload_hash": "cc768ab986a96cf527ce0f60f09d04859717d96ec64969b82436a87c46aa257b",
+     "prior_event_id": "EVT-000188",
+     "state": "resolved",
+     "ts": "2027-01-04T09:24:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 11939,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BCN SFTWR",
+     "record_id": "BNK-000188",
+     "reference": ""
+    },
+    {
+     "amount_minor": 11939,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Software Ltd",
+     "record_id": "STL-000067",
+     "reference": "INV-263783-291"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 11939
+  },
+  {
+   "case_id": "CASE-000189",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000189:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000189",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 38398,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVEST ELECTRIC",
+     "record_id": "BNK-000189",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 38398
+  },
+  {
+   "case_id": "CASE-000190",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000190:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000190",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 47556,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEACON LOGISTICS",
+     "record_id": "BNK-000190",
+     "reference": "INV-265005-385"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 47556
+  },
+  {
+   "case_id": "CASE-000196",
+   "currency": "USD",
+   "customer_id": "CUS-000008",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000196:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000196",
+     "payload_hash": "d0325582272ccebb803d9e7f38a778e048acdfb1ae761050122d53f42e12b08a",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000196:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000449",
+     "payload_hash": "1c7481452510163e09633be4b8794b18499299431b581543527cb259e746df8f",
+     "prior_event_id": "EVT-000196",
+     "state": "resolved",
+     "ts": "2027-01-04T09:25:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 19835,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000008",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HRVST HRDWR",
+     "record_id": "BNK-000196",
+     "reference": ""
+    },
+    {
+     "amount_minor": 19835,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000008",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Hardware Inc",
+     "record_id": "STL-000252",
+     "reference": "INV-264095-315"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 19835
+  },
+  {
+   "case_id": "CASE-000197",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000197:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000197",
+     "payload_hash": "289daa28177df11f414fa4129e71db8d2d54de4f1190ee12bb328ad013570d86",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000197:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000433",
+     "payload_hash": "c1695ba802fdd29e47fda1dcea6e623e2b2fe73e8b930a9d1901553ffbcca763",
+     "prior_event_id": "EVT-000197",
+     "state": "resolved",
+     "ts": "2027-01-04T09:09:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 21721,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVEST CONSULTING",
+     "record_id": "BNK-000197",
+     "reference": ""
+    },
+    {
+     "amount_minor": 21721,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Consulting Co",
+     "record_id": "STL-000112",
+     "reference": "INV-264524-348B"
+    },
+    {
+     "amount_minor": 21721,
+     "booked_on": "2027-01-14",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Consulting Co",
+     "record_id": "STL-000286",
+     "reference": "INV-264524-348A"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 21721
+  },
+  {
+   "case_id": "CASE-000207",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000207:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000207",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 398445,
+     "booked_on": "2027-01-16",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MAPLE SUPPLY",
+     "record_id": "BNK-000207",
+     "reference": "INV-264628-356"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 398445
+  },
+  {
+   "case_id": "CASE-000209",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000209:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000209",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 30031,
+     "booked_on": "2027-01-16",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "CASCADE SUPPLY",
+     "record_id": "BNK-000209",
+     "reference": "INV-264602-354"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 30031
+  },
+  {
+   "case_id": "CASE-000213",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000213:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000213",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 87450,
+     "booked_on": "2027-01-16",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "EVERG HARDW",
+     "record_id": "BNK-000213",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 87450
+  },
+  {
+   "case_id": "CASE-000216",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000216:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000216",
+     "payload_hash": "f17c229ed7b6d5554d573222997accba3180c3136d1f2f05abdf4df71888eef4",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000216:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000450",
+     "payload_hash": "48a7f680addfcd36fb80fc147b363fcaee370860bc2b35f5713584e642786919",
+     "prior_event_id": "EVT-000216",
+     "state": "resolved",
+     "ts": "2027-01-04T09:26:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 54503,
+     "booked_on": "2027-01-16",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVE FABRI",
+     "record_id": "BNK-000216",
+     "reference": ""
+    },
+    {
+     "amount_minor": 54503,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Fabrics Ltd",
+     "record_id": "STL-000289",
+     "reference": "INV-263718-286"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 54503
+  },
+  {
+   "case_id": "CASE-000228",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000228:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000228",
+     "payload_hash": "1dc43ea9d64a1cda74caf1da9ebae1de6cfe577667d7a1553e4d4b6cea26375e",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000228:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000451",
+     "payload_hash": "bedd36edcc3348a15dd10161b4648bb331cc91f474480ddfe273255dfed6eb43",
+     "prior_event_id": "EVT-000228",
+     "state": "resolved",
+     "ts": "2027-01-04T09:27:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 47473,
+     "booked_on": "2027-01-17",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "IRONW INTER",
+     "record_id": "BNK-000228",
+     "reference": ""
+    },
+    {
+     "amount_minor": 47473,
+     "booked_on": "2027-01-15",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Ironwood Interiors LLC",
+     "record_id": "STL-000051",
+     "reference": "INV-264290-330"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 47473
+  },
+  {
+   "case_id": "CASE-000230",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000230:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000230",
+     "payload_hash": "66fa93b5a19b35f9d9207883d3e94c23ac0142501425df5e4f4d062bdb57ffa6",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000230:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000434",
+     "payload_hash": "665a30177f40621dcd899c915e3276d0ac08520000a2e364878c16d5b81a07f5",
+     "prior_event_id": "EVT-000230",
+     "state": "resolved",
+     "ts": "2027-01-04T09:10:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 6576,
+     "booked_on": "2027-01-17",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FLCN CNSLTNG",
+     "record_id": "BNK-000230",
+     "reference": ""
+    },
+    {
+     "amount_minor": 6576,
+     "booked_on": "2027-01-16",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Falcon Consulting Inc",
+     "record_id": "STL-000003",
+     "reference": "INV-264355-335A"
+    },
+    {
+     "amount_minor": 6576,
+     "booked_on": "2027-01-17",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Falcon Consulting Inc",
+     "record_id": "STL-000089",
+     "reference": "INV-264355-335B"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 6576
+  },
+  {
+   "case_id": "CASE-000234",
+   "currency": "USD",
+   "customer_id": "CUS-000008",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000234:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000234",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 31648,
+     "booked_on": "2027-01-17",
+     "currency": "USD",
+     "customer_id": "CUS-000008",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVEST PRODUCE",
+     "record_id": "BNK-000234",
+     "reference": "INV-264550-350"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 31648
+  },
+  {
+   "case_id": "CASE-000239",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000239:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000239",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 64107,
+     "booked_on": "2027-01-17",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVEST FREIGHT",
+     "record_id": "BNK-000239",
+     "reference": "INV-264862-374"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 64107
+  },
+  {
+   "case_id": "CASE-000244",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000244:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000244",
+     "payload_hash": "81cc2ccf87c1263b821955f1b5cdc98cd78187c7cb40aac57df0c3c3b5798fd7",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000244:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000452",
+     "payload_hash": "739adb3b348823fcd6636f06f3530ef44c22838b40e2c5d1e6f1cad60cf688a5",
+     "prior_event_id": "EVT-000244",
+     "state": "resolved",
+     "ts": "2027-01-04T09:28:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 53664,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEADO ELECT",
+     "record_id": "BNK-000244",
+     "reference": ""
+    },
+    {
+     "amount_minor": 53664,
+     "booked_on": "2027-01-16",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Electric LLC",
+     "record_id": "STL-000050",
+     "reference": "INV-264134-318"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 53664
+  },
+  {
+   "case_id": "CASE-000248",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000248:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000248",
+     "payload_hash": "39dfaf7bd3207676ae0e58a7eddb0ddb5e5704f2f20f7e853c0bf974322cfbba",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000248:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000453",
+     "payload_hash": "970b2f0c3bcc959008ea0fe2a4eb2967499f69b846078a9f063ccc17c636fccf",
+     "prior_event_id": "EVT-000248",
+     "state": "resolved",
+     "ts": "2027-01-04T09:29:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 68094,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MAPL S",
+     "record_id": "BNK-000248",
+     "reference": ""
+    },
+    {
+     "amount_minor": 68094,
+     "booked_on": "2027-01-17",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Supply Co",
+     "record_id": "STL-000172",
+     "reference": "INV-264108-316"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 68094
+  },
+  {
+   "case_id": "CASE-000249",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000249:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000249",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 27342,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEADOW LOGISTICS",
+     "record_id": "BNK-000249",
+     "reference": "INV-264940-380"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 27342
+  },
+  {
+   "case_id": "CASE-000267",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000267:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000267",
+     "payload_hash": "2eb226e94cbbcc46c0388676761c8c6d6460bfcd0a17812589e66a948d775562",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 57480,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "WILLO FABRI",
+     "record_id": "BNK-000267",
+     "reference": ""
+    },
+    {
+     "amount_minor": 57480,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Willow Fabrics Co",
+     "record_id": "STL-000175",
+     "reference": "INV-264381-337A"
+    },
+    {
+     "amount_minor": 57480,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Willow Fabrics Co",
+     "record_id": "STL-000181",
+     "reference": "INV-264381-337B"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 57480
+  },
+  {
+   "case_id": "CASE-000269",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000269:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000269",
+     "payload_hash": "415a016264472fa88200cdec03c85e670976123b78ffd9bfc57961fd04187401",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 78383,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEACON KITCHENS",
+     "record_id": "BNK-000269",
+     "reference": ""
+    },
+    {
+     "amount_minor": 78383,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Kitchenware Inc",
+     "record_id": "STL-000347",
+     "reference": "INV-265200-400"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 78383
+  },
+  {
+   "case_id": "CASE-000273",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000273:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000273",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 39163,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "COBALT KITCHENS",
+     "record_id": "BNK-000273",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 39163
+  },
+  {
+   "case_id": "CASE-000276",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000276:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000276",
+     "payload_hash": "95bfd52b72492acf8a65713b78c702c2867ce1f781d83d4ef0b749d2f9429163",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000276:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000454",
+     "payload_hash": "7687d816e549c02070248758e1e97f002177ee2d9292ab17b94610731bd31743",
+     "prior_event_id": "EVT-000276",
+     "state": "resolved",
+     "ts": "2027-01-04T09:30:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 14107,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "STER F",
+     "record_id": "BNK-000276",
+     "reference": ""
+    },
+    {
+     "amount_minor": 14107,
+     "booked_on": "2027-01-17",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Sterling Freight LLC",
+     "record_id": "STL-000352",
+     "reference": "INV-264056-312"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 14107
+  },
+  {
+   "case_id": "CASE-000277",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000277:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000277",
+     "payload_hash": "125a3de4f95e875b65d54efd238ed225e8368b3c22e8648a8e728fffb57c180e",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000277:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000455",
+     "payload_hash": "6937a5ca95606321ea721e5645d32af04ac735a7b7d3ddeb87f1a2c902f39931",
+     "prior_event_id": "EVT-000277",
+     "state": "resolved",
+     "ts": "2027-01-04T09:31:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 19925,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "CBLT KTCHNS",
+     "record_id": "BNK-000277",
+     "reference": ""
+    },
+    {
+     "amount_minor": 19925,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Kitchens Inc",
+     "record_id": "STL-000414",
+     "reference": "INV-264199-323"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 19925
+  },
+  {
+   "case_id": "CASE-000281",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000281:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000281",
+     "payload_hash": "5cc285a1276019d2ad18caf80613ed7ed5e3c496ee0a949047f2e5b15244071b",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000281:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000467",
+     "payload_hash": "d24a4dac6dd639cddf633374ebf70196accee463d2fa277905a83456560bbc7a",
+     "prior_event_id": "EVT-000281",
+     "state": "exception",
+     "ts": "2027-01-04T09:43:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 51314,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MAPLE FABRICS",
+     "record_id": "BNK-000281",
+     "reference": ""
+    },
+    {
+     "amount_minor": 51314,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Falcon Logistics LLC",
+     "record_id": "STL-000425",
+     "reference": "INV-265083-391"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 51314
+  },
+  {
+   "case_id": "CASE-000282",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000282:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000282",
+     "payload_hash": "7c70b37b4c5c7ff3bcac4464208e653fd8cd01b52f8eac005b2fc13ba16320c9",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000282:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000456",
+     "payload_hash": "45da31439a4661b454206fd1f74f9e5acbe448d1094d1b2ddb8eccc6be14813b",
+     "prior_event_id": "EVT-000282",
+     "state": "resolved",
+     "ts": "2027-01-04T09:32:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 64168,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "RVRBND HRDWR",
+     "record_id": "BNK-000282",
+     "reference": ""
+    },
+    {
+     "amount_minor": 64168,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Riverbend Hardware LLC",
+     "record_id": "STL-000048",
+     "reference": "INV-263991-307"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 64168
+  },
+  {
+   "case_id": "CASE-000284",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000284:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000284",
+     "payload_hash": "9bfcd80eb7cf78f21418cd871c38361dbb064113d067c2a270014e4c9458d0ca",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 16299,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "PRAIRIE CONSULTING",
+     "record_id": "BNK-000284",
+     "reference": ""
+    },
+    {
+     "amount_minor": 16299,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Prairie Consulting Inc",
+     "record_id": "STL-000099",
+     "reference": "INV-264368-336A"
+    },
+    {
+     "amount_minor": 16299,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Prairie Consulting Inc",
+     "record_id": "STL-000138",
+     "reference": "INV-264368-336B"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 16299
+  },
+  {
+   "case_id": "CASE-000285",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000285:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000285",
+     "payload_hash": "41431090be182345e9ef5d29d7263937c66922d44f5e9ee16b1eed9bbd0453d7",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 22122,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVE FREIG",
+     "record_id": "BNK-000285",
+     "reference": ""
+    },
+    {
+     "amount_minor": 22122,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Freight Ltd",
+     "record_id": "STL-000372",
+     "reference": "INV-264342-334B"
+    },
+    {
+     "amount_minor": 22122,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Freight Ltd",
+     "record_id": "STL-000420",
+     "reference": "INV-264342-334A"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 22122
+  },
+  {
+   "case_id": "CASE-000287",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000287:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000287",
+     "payload_hash": "b31c60e9b2bd743caf86b3489d46527dec7d2de1cc24ddf34785c8c8e2b6b5c0",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "reversal_without_settlement",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": -34025,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "NORTHWIND FABRICS",
+     "record_id": "BNK-000287",
+     "reference": "INV-264797-369"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 34025
+  },
+  {
+   "case_id": "CASE-000290",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000290:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000290",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 12310,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "NORTHWIND LOGISTICS",
+     "record_id": "BNK-000290",
+     "reference": "INV-264953-381"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 12310
+  },
+  {
+   "case_id": "CASE-000295",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000295:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000295",
+     "payload_hash": "8cf32b2dc580681779594fe0d3e3ed7f35bc7741a0ec6414e052c7c6e3bd19f9",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000295:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000457",
+     "payload_hash": "7d10937b4b1eef7331f6a6768dc30b469e0824d7202ec9e87d401fa556f45387",
+     "prior_event_id": "EVT-000295",
+     "state": "resolved",
+     "ts": "2027-01-04T09:33:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 74532,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEAC E",
+     "record_id": "BNK-000295",
+     "reference": ""
+    },
+    {
+     "amount_minor": 74532,
+     "booked_on": "2027-01-18",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Electric Co",
+     "record_id": "STL-000290",
+     "reference": "INV-264264-328"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 74532
+  },
+  {
+   "case_id": "CASE-000296",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000296:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000296",
+     "payload_hash": "fdd90a258171c152da6d7cf3386337202b90bfcd59213878049e9cb8abb96d77",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000296:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000458",
+     "payload_hash": "454183f2133805ea615cfeb33fbb48802b36928e6c210cb2e28f98753e552c0a",
+     "prior_event_id": "EVT-000296",
+     "state": "resolved",
+     "ts": "2027-01-04T09:34:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 31852,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVE FABRI",
+     "record_id": "BNK-000296",
+     "reference": ""
+    },
+    {
+     "amount_minor": 31852,
+     "booked_on": "2027-01-19",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Fabrics Ltd",
+     "record_id": "STL-000409",
+     "reference": "INV-264238-326"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 31852
+  },
+  {
+   "case_id": "CASE-000304",
+   "currency": "USD",
+   "customer_id": "CUS-000006",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000304:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000304",
+     "payload_hash": "2a44fa4ba507570bb85638c64078295f96961fd6cfd9bf7579cf48f8e15b2e6d",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000304:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000459",
+     "payload_hash": "7dc6a1f6bca9149a0cee29f4521722f8bc2a7b98c68a65ae595d2745da7697db",
+     "prior_event_id": "EVT-000304",
+     "state": "resolved",
+     "ts": "2027-01-04T09:35:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 38059,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MDW PRDC",
+     "record_id": "BNK-000304",
+     "reference": ""
+    },
+    {
+     "amount_minor": 38059,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Produce LLC",
+     "record_id": "STL-000217",
+     "reference": "INV-264147-319"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 38059
+  },
+  {
+   "case_id": "CASE-000309",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000309:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000309",
+     "payload_hash": "5bd76b0dbe576cf85c4b5ecb274b3a98c57e0837f159a59e83e998e150e90ddd",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000309:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000460",
+     "payload_hash": "a8af055523bf4023a36500a2471182e83cc55e4e2e5728b924989a7d26855c83",
+     "prior_event_id": "EVT-000309",
+     "state": "resolved",
+     "ts": "2027-01-04T09:36:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 11707,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "CSCD SFTWR",
+     "record_id": "BNK-000309",
+     "reference": ""
+    },
+    {
+     "amount_minor": 11707,
+     "booked_on": "2027-01-20",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cascade Software LLC",
+     "record_id": "STL-000088",
+     "reference": "INV-263731-287"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 11707
+  },
+  {
+   "case_id": "CASE-000314",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000314:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000314",
+     "payload_hash": "b31c60e9b2bd743caf86b3489d46527dec7d2de1cc24ddf34785c8c8e2b6b5c0",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "reversal_without_settlement",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": -16883,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "IRONWOOD INTERIORS",
+     "record_id": "BNK-000314",
+     "reference": "INV-264810-370"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 16883
+  },
+  {
+   "case_id": "CASE-000317",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000317:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000317",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 4119,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MAPLE FABRICS",
+     "record_id": "BNK-000317",
+     "reference": "INV-264563-351"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 4119
+  },
+  {
+   "case_id": "CASE-000323",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000323:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000323",
+     "payload_hash": "0a338ddfb8a3e95bb7c69ab7dc70163621d4c0047e8c4ea320829f948f42d578",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000323:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000461",
+     "payload_hash": "2a299ef2c64ab734a013103d1134f52f4acc9f5dfe5ffd482557dc13fc518565",
+     "prior_event_id": "EVT-000323",
+     "state": "resolved",
+     "ts": "2027-01-04T09:37:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 4079,
+     "booked_on": "2027-01-22",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "CSCD SFTWR",
+     "record_id": "BNK-000323",
+     "reference": ""
+    },
+    {
+     "amount_minor": 4079,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cascade Software LLC",
+     "record_id": "STL-000311",
+     "reference": "INV-264251-327"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 4079
+  },
+  {
+   "case_id": "CASE-000325",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000325:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000325",
+     "payload_hash": "82b648069a8932c2bef63714635258130a9fa5d98c65ce73575de15581055d75",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000325:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000462",
+     "payload_hash": "2074421340d4a4f3a02567c1cb8fc9e8fd707cb05ef1b8cb01495ad1c52fb85b",
+     "prior_event_id": "EVT-000325",
+     "state": "resolved",
+     "ts": "2027-01-04T09:38:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 123039,
+     "booked_on": "2027-01-22",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARV C",
+     "record_id": "BNK-000325",
+     "reference": ""
+    },
+    {
+     "amount_minor": 123039,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Consulting Co",
+     "record_id": "STL-000145",
+     "reference": "INV-264004-308"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 123039
+  },
+  {
+   "case_id": "CASE-000328",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000328:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000328",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 13572,
+     "booked_on": "2027-01-22",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEACON KITCHENS",
+     "record_id": "BNK-000328",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 13572
+  },
+  {
+   "case_id": "CASE-000337",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000337:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000337",
+     "payload_hash": "4c9bf87dd92e1c2ff034801e91a01148da92404a004df58d2ad9f2791dee810f",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 59156,
+     "booked_on": "2027-01-22",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEADOW PRODUCE",
+     "record_id": "BNK-000337",
+     "reference": ""
+    },
+    {
+     "amount_minor": 59156,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Produces LLC",
+     "record_id": "STL-000134",
+     "reference": "INV-265187-399"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 59156
+  },
+  {
+   "case_id": "CASE-000338",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000338:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000338",
+     "payload_hash": "5c3008434f08886c6f3b26a911738b42dc90596247ea9ae41d33a2eda9073995",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000338:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000463",
+     "payload_hash": "9a0fd0bda51f0d4ab99d2b2d1bf1f93ef8d7773f63e6403b46d2c42cdcbe268b",
+     "prior_event_id": "EVT-000338",
+     "state": "resolved",
+     "ts": "2027-01-04T09:39:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 7567,
+     "booked_on": "2027-01-22",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "COBAL FREIG",
+     "record_id": "BNK-000338",
+     "reference": ""
+    },
+    {
+     "amount_minor": 7567,
+     "booked_on": "2027-01-21",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Freight LLC",
+     "record_id": "STL-000385",
+     "reference": "INV-264186-322"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 7567
+  },
+  {
+   "case_id": "CASE-000341",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000341:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000341",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 74557,
+     "booked_on": "2027-01-23",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEADO PRODU",
+     "record_id": "BNK-000341",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 74557
+  },
+  {
+   "case_id": "CASE-000345",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000345:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000345",
+     "payload_hash": "b31c60e9b2bd743caf86b3489d46527dec7d2de1cc24ddf34785c8c8e2b6b5c0",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "reversal_without_settlement",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": -38770,
+     "booked_on": "2027-01-23",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "REDWOOD CONSULTING",
+     "record_id": "BNK-000345",
+     "reference": "INV-264836-372"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 38770
+  },
+  {
+   "case_id": "CASE-000350",
+   "currency": "USD",
+   "customer_id": "CUS-000006",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000350:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000350",
+     "payload_hash": "d114a0a5f0775ac2990e4c06d3bb8e2be0cfc26edcea8338ad79ffa78efc3283",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 40274,
+     "booked_on": "2027-01-23",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "LAKESHORE PRODUCE",
+     "record_id": "BNK-000350",
+     "reference": ""
+    },
+    {
+     "amount_minor": 40274,
+     "booked_on": "2027-01-22",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Lakeshore Produce Co",
+     "record_id": "STL-000013",
+     "reference": "INV-264407-339A"
+    },
+    {
+     "amount_minor": 40274,
+     "booked_on": "2027-01-23",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Lakeshore Produce Co",
+     "record_id": "STL-000346",
+     "reference": "INV-264407-339B"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 40274
+  },
+  {
+   "case_id": "CASE-000353",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000353:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000353",
+     "payload_hash": "8fa31067cf88490ba4fbb035c20d007cefba26af456ded106bc8515ff6c6db25",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000353:review",
+     "actor": "u-analyst-1",
+     "event_id": "EVT-000464",
+     "payload_hash": "5a95fa17055fb6c443019fe43677299f45702426514207ce91fc17d23895fd06",
+     "prior_event_id": "EVT-000353",
+     "state": "resolved",
+     "ts": "2027-01-04T09:40:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 23479,
+     "booked_on": "2027-01-23",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FLCN CNSLTNG",
+     "record_id": "BNK-000353",
+     "reference": ""
+    },
+    {
+     "amount_minor": 23479,
+     "booked_on": "2027-01-22",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Falcon Consulting Inc",
+     "record_id": "STL-000412",
+     "reference": "INV-263835-295"
+    }
+   ],
+   "state": "resolved",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 23479
+  },
+  {
+   "case_id": "CASE-000364",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000364:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000364",
+     "payload_hash": "b5d29893a84e2c4910f002ad133cd8e285f22e35578b9b6c714081762088db15",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    },
+    {
+     "action_key": "demo:CASE-000364:review",
+     "actor": "u-analyst-2",
+     "event_id": "EVT-000468",
+     "payload_hash": "d24a4dac6dd639cddf633374ebf70196accee463d2fa277905a83456560bbc7a",
+     "prior_event_id": "EVT-000364",
+     "state": "exception",
+     "ts": "2027-01-04T09:44:00Z",
+     "type": "review_recorded"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 25286,
+     "booked_on": "2027-01-24",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "RIVERBEND HARDWARE",
+     "record_id": "BNK-000364",
+     "reference": ""
+    },
+    {
+     "amount_minor": 25286,
+     "booked_on": "2027-01-23",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Orchard Electric Inc",
+     "record_id": "STL-000313",
+     "reference": "INV-265031-387"
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 25286
+  },
+  {
+   "case_id": "CASE-000375",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000375:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000375",
+     "payload_hash": "3cf2cb6a871b391803c2db31fe0c237187edb067fd0802fdf6f6c0bb689c1059",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 14510,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEADO LOGIS",
+     "record_id": "BNK-000375",
+     "reference": ""
+    },
+    {
+     "amount_minor": 14510,
+     "booked_on": "2027-01-24",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Logistics LLC",
+     "record_id": "STL-000127",
+     "reference": "INV-264420-340A"
+    },
+    {
+     "amount_minor": 14510,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Logistics LLC",
+     "record_id": "STL-000270",
+     "reference": "INV-264420-340B"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 14510
+  },
+  {
+   "case_id": "CASE-000376",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000376:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000376",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 376913,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "EVERGREEN HARDWARE",
+     "record_id": "BNK-000376",
+     "reference": "INV-264641-357"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 376913
+  },
+  {
+   "case_id": "CASE-000377",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000377:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000377",
+     "payload_hash": "790f477f5eae602efd6a78195503ee6a3d75dbee8dfb56bd5bc8e5492bdd45b8",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 135034,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVEST CONSULTING",
+     "record_id": "BNK-000377",
+     "reference": ""
+    },
+    {
+     "amount_minor": 135034,
+     "booked_on": "2027-01-23",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Silverleaf Hardware Co",
+     "record_id": "STL-000098",
+     "reference": "INV-265044-388"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 135034
+  },
+  {
+   "case_id": "CASE-000379",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000379:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000379",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 105168,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "IRONWOOD HARDWARE",
+     "record_id": "BNK-000379",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 105168
+  },
+  {
+   "case_id": "CASE-000380",
+   "currency": "USD",
+   "customer_id": "CUS-000006",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000380:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000380",
+     "payload_hash": "228a022e42c3254bd2131da55da85a5ff8f5c779f1d5e2f763a1ab16207af33e",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 23545,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "STERLING FREIGHT",
+     "record_id": "BNK-000380",
+     "reference": ""
+    },
+    {
+     "amount_minor": 23545,
+     "booked_on": "2027-01-24",
+     "currency": "USD",
+     "customer_id": "CUS-000006",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cascade Electric Ltd",
+     "record_id": "STL-000075",
+     "reference": "INV-265096-392"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 23545
+  },
+  {
+   "case_id": "CASE-000381",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000381:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000381",
+     "payload_hash": "13234e0a2e7e2e75073dcd9660107e21bbe843840176cc37499c9da9fbc82883",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "two_plausible_matches",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 21980,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "NRTHWND LGSTCS",
+     "record_id": "BNK-000381",
+     "reference": ""
+    },
+    {
+     "amount_minor": 21980,
+     "booked_on": "2027-01-24",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Northwind Logistics Inc",
+     "record_id": "STL-000031",
+     "reference": "INV-264433-341A"
+    },
+    {
+     "amount_minor": 21980,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Northwind Logistics Inc",
+     "record_id": "STL-000143",
+     "reference": "INV-264433-341B"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 21980
+  },
+  {
+   "case_id": "CASE-000382",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000382:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000382",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 60379,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "ORCHARD HARDWARE",
+     "record_id": "BNK-000382",
+     "reference": "INV-264589-353"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 60379
+  },
+  {
+   "case_id": "CASE-000390",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000390:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000390",
+     "payload_hash": "57dd8b7587d6e83e1771706d6a6141a863d9b0ca1b181f7c9cb65cd738bdf2ce",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 41216,
+     "booked_on": "2027-01-26",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "COBAL TEXTI",
+     "record_id": "BNK-000390",
+     "reference": ""
+    },
+    {
+     "amount_minor": 41216,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Textiles Inc",
+     "record_id": "STL-000115",
+     "reference": "INV-263926-302"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 41216
+  },
+  {
+   "case_id": "CASE-000393",
+   "currency": "USD",
+   "customer_id": "CUS-000007",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000393:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000393",
+     "payload_hash": "5e4756c88ebc6d2444743fcb534203c73a15f95216f7a45569a4715f38fdb725",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 87312,
+     "booked_on": "2027-01-26",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "RIVERBEND PACKAGING",
+     "record_id": "BNK-000393",
+     "reference": ""
+    },
+    {
+     "amount_minor": 87312,
+     "booked_on": "2027-01-24",
+     "currency": "USD",
+     "customer_id": "CUS-000007",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Cobalt Software Ltd",
+     "record_id": "STL-000220",
+     "reference": "INV-265057-389"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 87312
+  },
+  {
+   "case_id": "CASE-000394",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000394:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000394",
+     "payload_hash": "1c88bf22fffaa34c7cfa31d580282cbb888e45027bd1fff9af3d9bf630789cf5",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 109441,
+     "booked_on": "2027-01-26",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MAPLE PRINT",
+     "record_id": "BNK-000394",
+     "reference": ""
+    },
+    {
+     "amount_minor": 109441,
+     "booked_on": "2027-01-24",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Maple Printing LLC",
+     "record_id": "STL-000125",
+     "reference": "INV-263978-306"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 109441
+  },
+  {
+   "case_id": "CASE-000396",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000396:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000396",
+     "payload_hash": "5a3773f50927cd81e00037d47a69c1c9fdb08113ea47a43e0a65ba4a45ff4093",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 349100,
+     "booked_on": "2027-01-26",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEADOW ELECTRIC",
+     "record_id": "BNK-000396",
+     "reference": ""
+    },
+    {
+     "amount_minor": 349100,
+     "booked_on": "2027-01-25",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Meadow Electrics LLC",
+     "record_id": "STL-000259",
+     "reference": "INV-265174-398"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 349100
+  },
+  {
+   "case_id": "CASE-000398",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000398:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000398",
+     "payload_hash": "e44114d136e3c025a2c7720cc107d82e17cb1c5bde72f01f566400664be14b39",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 56722,
+     "booked_on": "2027-01-26",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BCN SFTWR",
+     "record_id": "BNK-000398",
+     "reference": ""
+    },
+    {
+     "amount_minor": 56722,
+     "booked_on": "2027-01-24",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Beacon Software Ltd",
+     "record_id": "STL-000140",
+     "reference": "INV-264303-331"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 56722
+  },
+  {
+   "case_id": "CASE-000399",
+   "currency": "USD",
+   "customer_id": "CUS-000004",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000399:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000399",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 271463,
+     "booked_on": "2027-01-27",
+     "currency": "USD",
+     "customer_id": "CUS-000004",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEADOW ELECTRIC",
+     "record_id": "BNK-000399",
+     "reference": "INV-264654-358"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 271463
+  },
+  {
+   "case_id": "CASE-000412",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000412:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000412",
+     "payload_hash": "6cb735323e5686757061eeb9ac2759d490ba7c31e0aa413a538b9aa48433fa12",
+     "prior_event_id": null,
+     "state": "exception",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "no_settlement_found",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 27831,
+     "booked_on": "2027-01-27",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "FALCON CONSULTING",
+     "record_id": "BNK-000412",
+     "reference": ""
+    }
+   ],
+   "state": "exception",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 27831
+  },
+  {
+   "case_id": "CASE-000416",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000416:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000416",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 97347,
+     "booked_on": "2027-01-27",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "MEADOW PRODUCE",
+     "record_id": "BNK-000416",
+     "reference": "INV-264667-359"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 97347
+  },
+  {
+   "case_id": "CASE-000418",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000418:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000418",
+     "payload_hash": "f4aa8c7c778d7e5d26d18e6deb7d669a95fa2cfe9399977e060b55b20da55754",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 45769,
+     "booked_on": "2027-01-28",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVEST PRODUCE",
+     "record_id": "BNK-000418",
+     "reference": ""
+    },
+    {
+     "amount_minor": 45769,
+     "booked_on": "2027-01-26",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Ironwood Logistics Inc",
+     "record_id": "STL-000402",
+     "reference": "INV-265070-390"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 45769
+  },
+  {
+   "case_id": "CASE-000419",
+   "currency": "USD",
+   "customer_id": "CUS-000003",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000419:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000419",
+     "payload_hash": "77565c93ca33fc17e47199c67270ce594709483d9878bde80bd0a5be6e765e68",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 42900,
+     "booked_on": "2027-01-28",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "IRONW INTER",
+     "record_id": "BNK-000419",
+     "reference": ""
+    },
+    {
+     "amount_minor": 42900,
+     "booked_on": "2027-01-26",
+     "currency": "USD",
+     "customer_id": "CUS-000003",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Ironwood Interiors LLC",
+     "record_id": "STL-000228",
+     "reference": "INV-263770-290"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 42900
+  },
+  {
+   "case_id": "CASE-000420",
+   "currency": "USD",
+   "customer_id": "CUS-000005",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000420:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000420",
+     "payload_hash": "1674c56d13d9fac34ed1850d49a693b4f3e9d767df1a504b31c4be126f847b6f",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 122268,
+     "booked_on": "2027-01-28",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "HARVE PRODU",
+     "record_id": "BNK-000420",
+     "reference": ""
+    },
+    {
+     "amount_minor": 122268,
+     "booked_on": "2027-01-27",
+     "currency": "USD",
+     "customer_id": "CUS-000005",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Harvest Produce Inc",
+     "record_id": "STL-000227",
+     "reference": "INV-264030-310"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 122268
+  },
+  {
+   "case_id": "CASE-000421",
+   "currency": "USD",
+   "customer_id": "CUS-000002",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000421:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000421",
+     "payload_hash": "5c1960ada0faf33f2a453fc3af4463c50e56f40be633ced7f5f2ecb514b85a3a",
+     "prior_event_id": null,
+     "state": "duplicate_closed",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": false,
+   "origin": "synthetic",
+   "reason": "duplicate_bank_line",
+   "route": "exception",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 105088,
+     "booked_on": "2027-01-28",
+     "currency": "USD",
+     "customer_id": "CUS-000002",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "BEACON KITCHENS",
+     "record_id": "BNK-000421",
+     "reference": "INV-264680-360"
+    }
+   ],
+   "state": "duplicate_closed",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 105088
+  },
+  {
+   "case_id": "CASE-000422",
+   "currency": "USD",
+   "customer_id": "CUS-000001",
+   "disputed": false,
+   "events": [
+    {
+     "action_key": "match:CASE-000422:v1",
+     "actor": "svc-matcher",
+     "event_id": "EVT-000422",
+     "payload_hash": "a20d4beec2eedb0eb97fb2fce4f5c1e778d92ce90014371e77a3b576d1b40ee1",
+     "prior_event_id": null,
+     "state": "in_review",
+     "ts": "2027-01-04T09:00:00Z",
+     "type": "match_decided"
+    }
+   ],
+   "open": true,
+   "origin": "synthetic",
+   "reason": "score_uncertain",
+   "route": "analyst_review",
+   "scenario_id": "SCN-FY27-BASE",
+   "source_records": [
+    {
+     "amount_minor": 87033,
+     "booked_on": "2027-01-28",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "A",
+     "payee": "REDW C",
+     "record_id": "BNK-000422",
+     "reference": ""
+    },
+    {
+     "amount_minor": 87033,
+     "booked_on": "2027-01-26",
+     "currency": "USD",
+     "customer_id": "CUS-000001",
+     "fee_minor": 0,
+     "feed": "B",
+     "payee": "Redwood Consulting Co",
+     "record_id": "STL-000411",
+     "reference": "INV-264316-332"
+    }
+   ],
+   "state": "in_review",
+   "status": "measured",
+   "tenant": "t-fins",
+   "value_minor": 87033
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 23
+}

@@ -1,0 +1,282 @@
+{
+ "record_type": "deferred_work",
+ "records": [
+  {
+   "after_fiscal_year": false,
+   "missing_weeks": {
+    "platform": 2,
+    "qa": 6
+   },
+   "name": "Loyalty migration, wave 1",
+   "objective_id": "OBJ-05",
+   "origin": "synthetic",
+   "owner_seat": "POS-03",
+   "plan_id": "WIF-250001",
+   "planned_quarter": 2,
+   "quarter": 3,
+   "reason": "Moved because it needed 2 more platform engineer-weeks and 6 more QA engineer-weeks",
+   "restart_condition": null,
+   "scenario_id": "SCN-FY27-V989C4205",
+   "stage": 26,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": true,
+   "missing_weeks": {
+    "backend": 6
+   },
+   "name": "Loyalty migration, wave 2",
+   "objective_id": "OBJ-06",
+   "origin": "synthetic",
+   "owner_seat": "POS-03",
+   "plan_id": "WIF-250001",
+   "planned_quarter": 3,
+   "quarter": "after FY2027",
+   "reason": "Moved because it needed 6 more backend engineer-weeks",
+   "restart_condition": "Restart when 6 more backend engineer-weeks are free in one quarter",
+   "scenario_id": "SCN-FY27-V989C4205",
+   "stage": 26,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": true,
+   "missing_weeks": {
+    "ml": 10
+   },
+   "name": "Demand forecasting assistant",
+   "objective_id": "OBJ-07",
+   "origin": "synthetic",
+   "owner_seat": "POS-05",
+   "plan_id": "WIF-250001",
+   "planned_quarter": 3,
+   "quarter": "after FY2027",
+   "reason": "Moved because it needed 10 more machine learning engineer-weeks",
+   "restart_condition": "Restart when 10 more machine learning engineer-weeks are free in one quarter",
+   "scenario_id": "SCN-FY27-V989C4205",
+   "stage": null,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": true,
+   "missing_weeks": {
+    "backend": 6,
+    "platform": 6
+   },
+   "name": "Self-service developer platform",
+   "objective_id": "OBJ-08",
+   "origin": "synthetic",
+   "owner_seat": "POS-01",
+   "plan_id": "WIF-250001",
+   "planned_quarter": 4,
+   "quarter": "after FY2027",
+   "reason": "Moved because it needed 6 more platform engineer-weeks and 6 more backend engineer-weeks",
+   "restart_condition": "Restart when 6 more platform engineer-weeks and 6 more backend engineer-weeks are free in one quarter",
+   "scenario_id": "SCN-FY27-V989C4205",
+   "stage": null,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": false,
+   "missing_weeks": {
+    "platform": 2,
+    "qa": 6
+   },
+   "name": "Loyalty migration, wave 1",
+   "objective_id": "OBJ-05",
+   "origin": "synthetic",
+   "owner_seat": "POS-03",
+   "plan_id": "WIF-250002",
+   "planned_quarter": 2,
+   "quarter": 3,
+   "reason": "Moved because it needed 2 more platform engineer-weeks and 6 more QA engineer-weeks",
+   "restart_condition": null,
+   "scenario_id": "SCN-FY27-V71005E97",
+   "stage": 26,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": false,
+   "missing_weeks": {
+    "backend": 14,
+    "platform": 10,
+    "qa": 6
+   },
+   "name": "Loyalty migration, wave 2",
+   "objective_id": "OBJ-06",
+   "origin": "synthetic",
+   "owner_seat": "POS-03",
+   "plan_id": "WIF-250002",
+   "planned_quarter": 3,
+   "quarter": 4,
+   "reason": "Moved because OBJ-05 was not finished in an earlier quarter; and it needed 10 more platform engineer-weeks and 14 more backend engineer-weeks and 6 more QA engineer-weeks",
+   "restart_condition": null,
+   "scenario_id": "SCN-FY27-V71005E97",
+   "stage": 26,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": true,
+   "missing_weeks": {
+    "data": 8,
+    "ml": 10,
+    "qa": 6
+   },
+   "name": "Demand forecasting assistant",
+   "objective_id": "OBJ-07",
+   "origin": "synthetic",
+   "owner_seat": "POS-05",
+   "plan_id": "WIF-250002",
+   "planned_quarter": 3,
+   "quarter": "after FY2027",
+   "reason": "Moved because it needed 10 more machine learning engineer-weeks and 8 more data engineer-weeks and 6 more QA engineer-weeks",
+   "restart_condition": "Restart when 10 more machine learning engineer-weeks and 8 more data engineer-weeks and 6 more QA engineer-weeks are free in one quarter",
+   "scenario_id": "SCN-FY27-V71005E97",
+   "stage": null,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": true,
+   "missing_weeks": {
+    "backend": 16,
+    "platform": 22
+   },
+   "name": "Self-service developer platform",
+   "objective_id": "OBJ-08",
+   "origin": "synthetic",
+   "owner_seat": "POS-01",
+   "plan_id": "WIF-250002",
+   "planned_quarter": 4,
+   "quarter": "after FY2027",
+   "reason": "Moved because it needed 22 more platform engineer-weeks and 16 more backend engineer-weeks",
+   "restart_condition": "Restart when 22 more platform engineer-weeks and 16 more backend engineer-weeks are free in one quarter",
+   "scenario_id": "SCN-FY27-V71005E97",
+   "stage": null,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": false,
+   "missing_weeks": {
+    "backend": 5
+   },
+   "name": "Loyalty migration, wave 1",
+   "objective_id": "OBJ-05",
+   "origin": "synthetic",
+   "owner_seat": "POS-03",
+   "plan_id": "WIF-250003",
+   "planned_quarter": 2,
+   "quarter": 3,
+   "reason": "Moved because it needed 5 more backend engineer-weeks",
+   "restart_condition": null,
+   "scenario_id": "SCN-FY27-V2528C2A8",
+   "stage": 26,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": false,
+   "missing_weeks": {},
+   "name": "Loyalty migration, wave 2",
+   "objective_id": "OBJ-06",
+   "origin": "synthetic",
+   "owner_seat": "POS-03",
+   "plan_id": "WIF-250003",
+   "planned_quarter": 3,
+   "quarter": 4,
+   "reason": "Moved because OBJ-05 was not finished in an earlier quarter",
+   "restart_condition": null,
+   "scenario_id": "SCN-FY27-V2528C2A8",
+   "stage": 26,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": true,
+   "missing_weeks": {
+    "backend": 4,
+    "platform": 4
+   },
+   "name": "Loyalty migration, wave 1",
+   "objective_id": "OBJ-05",
+   "origin": "synthetic",
+   "owner_seat": "POS-03",
+   "plan_id": "WIF-250004",
+   "planned_quarter": 2,
+   "quarter": "after FY2027",
+   "reason": "Moved because it needed 4 more platform engineer-weeks and 4 more backend engineer-weeks",
+   "restart_condition": "Restart when 4 more platform engineer-weeks and 4 more backend engineer-weeks are free in one quarter",
+   "scenario_id": "SCN-FY27-VABFB24ED",
+   "stage": 26,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": true,
+   "missing_weeks": {
+    "backend": 16,
+    "platform": 2
+   },
+   "name": "Loyalty migration, wave 2",
+   "objective_id": "OBJ-06",
+   "origin": "synthetic",
+   "owner_seat": "POS-03",
+   "plan_id": "WIF-250004",
+   "planned_quarter": 3,
+   "quarter": "after FY2027",
+   "reason": "Moved because OBJ-05 was not finished in an earlier quarter; and it needed 2 more platform engineer-weeks and 16 more backend engineer-weeks",
+   "restart_condition": "Restart when OBJ-05 is finished; and 2 more platform engineer-weeks and 16 more backend engineer-weeks are free in one quarter",
+   "scenario_id": "SCN-FY27-VABFB24ED",
+   "stage": 26,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": true,
+   "missing_weeks": {
+    "ml": 10
+   },
+   "name": "Demand forecasting assistant",
+   "objective_id": "OBJ-07",
+   "origin": "synthetic",
+   "owner_seat": "POS-05",
+   "plan_id": "WIF-250004",
+   "planned_quarter": 3,
+   "quarter": "after FY2027",
+   "reason": "Moved because it needed 10 more machine learning engineer-weeks",
+   "restart_condition": "Restart when 10 more machine learning engineer-weeks are free in one quarter",
+   "scenario_id": "SCN-FY27-VABFB24ED",
+   "stage": null,
+   "status": "projected",
+   "tenant": "t-etec"
+  },
+  {
+   "after_fiscal_year": true,
+   "missing_weeks": {
+    "backend": 16,
+    "platform": 16
+   },
+   "name": "Self-service developer platform",
+   "objective_id": "OBJ-08",
+   "origin": "synthetic",
+   "owner_seat": "POS-02",
+   "plan_id": "WIF-250004",
+   "planned_quarter": 4,
+   "quarter": "after FY2027",
+   "reason": "Moved because it needed 16 more platform engineer-weeks and 16 more backend engineer-weeks",
+   "restart_condition": "Restart when 16 more platform engineer-weeks and 16 more backend engineer-weeks are free in one quarter",
+   "scenario_id": "SCN-FY27-VABFB24ED",
+   "stage": null,
+   "status": "projected",
+   "tenant": "t-etec"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 25
+}

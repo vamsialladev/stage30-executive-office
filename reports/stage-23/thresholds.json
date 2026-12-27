@@ -1,0 +1,92 @@
+[
+ {
+  "arm": "baseline",
+  "auto_bp": 7000,
+  "cases": 424,
+  "chosen": false,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 332
+ },
+ {
+  "arm": "baseline",
+  "auto_bp": 7600,
+  "cases": 424,
+  "chosen": false,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 332
+ },
+ {
+  "arm": "baseline",
+  "auto_bp": 8200,
+  "cases": 424,
+  "chosen": true,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 332
+ },
+ {
+  "arm": "baseline",
+  "auto_bp": 8800,
+  "cases": 424,
+  "chosen": false,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 332
+ },
+ {
+  "arm": "baseline",
+  "auto_bp": 9400,
+  "cases": 424,
+  "chosen": false,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 332
+ },
+ {
+  "arm": "candidate",
+  "auto_bp": 7000,
+  "cases": 424,
+  "chosen": false,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 368
+ },
+ {
+  "arm": "candidate",
+  "auto_bp": 7600,
+  "cases": 424,
+  "chosen": false,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 368
+ },
+ {
+  "arm": "candidate",
+  "auto_bp": 8200,
+  "cases": 424,
+  "chosen": true,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 368
+ },
+ {
+  "arm": "candidate",
+  "auto_bp": 8800,
+  "cases": 424,
+  "chosen": false,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 365
+ },
+ {
+  "arm": "candidate",
+  "auto_bp": 9400,
+  "cases": 424,
+  "chosen": false,
+  "false_matches": 2,
+  "label": "synthetic · measured",
+  "resolved": 338
+ }
+]

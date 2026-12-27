@@ -1,0 +1,125 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 24 export: representative_tasks",
+ "description": "Producer: Stage 24. Disputes with the right answer, for Stage 27's benchmark. See docs/API_CONTRACT.md for consumers.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 24
+  },
+  "record_type": {
+   "const": "representative_tasks"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "tenant",
+     "origin",
+     "status",
+     "task_id",
+     "kind",
+     "case_id",
+     "reason",
+     "amount_minor",
+     "currency",
+     "clause",
+     "agent_answer",
+     "right_answer",
+     "steps",
+     "agent_cost_minor"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "enum": [
+       "t-hosp",
+       "t-fins",
+       "t-etec",
+       "t-como"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "projected",
+       "target"
+      ]
+     },
+     "task_id": {
+      "type": "string",
+      "pattern": "^TSK-[0-9]{6}$"
+     },
+     "kind": {
+      "type": "string",
+      "minLength": 1
+     },
+     "case_id": {
+      "type": "string",
+      "pattern": "^CASE-[0-9]{6}$"
+     },
+     "reason": {
+      "type": "string",
+      "minLength": 1
+     },
+     "amount_minor": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "currency": {
+      "const": "USD"
+     },
+     "clause": {
+      "type": "string",
+      "pattern": "^P[0-9]$"
+     },
+     "agent_answer": {
+      "enum": [
+       "propose_refund",
+       "hand_over"
+      ]
+     },
+     "right_answer": {
+      "enum": [
+       "refund",
+       "no_refund",
+       "hand_over"
+      ]
+     },
+     "steps": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "agent_cost_minor": {
+      "type": "integer",
+      "minimum": 0
+     }
+    },
+    "additionalProperties": false
+   },
+   "minItems": 1
+  }
+ }
+}

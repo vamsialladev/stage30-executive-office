@@ -1,0 +1,161 @@
+{
+ "agents": [
+  {
+   "action": "verify_identity",
+   "agent": "Dispute refund agent",
+   "agent_id": "AGT-240001",
+   "allowed": "yes",
+   "needs": "the person's live delegation; money left in the monthly allowance",
+   "status": "active",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "investigate",
+   "agent": "Dispute refund agent",
+   "agent_id": "AGT-240001",
+   "allowed": "yes",
+   "needs": "the person's live delegation; money left in the monthly allowance",
+   "status": "active",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "look_up_policy",
+   "agent": "Dispute refund agent",
+   "agent_id": "AGT-240001",
+   "allowed": "yes",
+   "needs": "the person's live delegation; money left in the monthly allowance",
+   "status": "active",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "propose_refund",
+   "agent": "Dispute refund agent",
+   "agent_id": "AGT-240001",
+   "allowed": "yes",
+   "needs": "the person's live delegation; money left in the monthly allowance",
+   "status": "active",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "agent": "Dispute refund agent",
+   "agent_id": "AGT-240001",
+   "allowed": "drafts only",
+   "needs": "a risk officer must let it send first; then the person's live delegation; money left in the monthly allowance; a reviewer's current approval of this exact payload, policy version and evidence; a risk officer too, at or above the high-value line; room in the day's refund limit",
+   "status": "active",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "verify_identity",
+   "agent": "Loyalty reader",
+   "agent_id": "AGT-240002",
+   "allowed": "yes",
+   "needs": "the person's live delegation; money left in the monthly allowance",
+   "status": "active",
+   "tenant": "t-hosp"
+  },
+  {
+   "action": "investigate",
+   "agent": "Loyalty reader",
+   "agent_id": "AGT-240002",
+   "allowed": "yes",
+   "needs": "the person's live delegation; money left in the monthly allowance",
+   "status": "active",
+   "tenant": "t-hosp"
+  },
+  {
+   "action": "look_up_policy",
+   "agent": "Loyalty reader",
+   "agent_id": "AGT-240002",
+   "allowed": "yes",
+   "needs": "the person's live delegation; money left in the monthly allowance",
+   "status": "active",
+   "tenant": "t-hosp"
+  },
+  {
+   "action": "propose_refund",
+   "agent": "Loyalty reader",
+   "agent_id": "AGT-240002",
+   "allowed": "no",
+   "needs": "not granted",
+   "status": "active",
+   "tenant": "t-hosp"
+  },
+  {
+   "action": "issue_refund",
+   "agent": "Loyalty reader",
+   "agent_id": "AGT-240002",
+   "allowed": "no",
+   "needs": "not granted",
+   "status": "active",
+   "tenant": "t-hosp"
+  },
+  {
+   "action": "verify_identity",
+   "agent": "Legacy refund batch",
+   "agent_id": "AGT-240003",
+   "allowed": "no",
+   "needs": "agent is retired",
+   "status": "retired",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "investigate",
+   "agent": "Legacy refund batch",
+   "agent_id": "AGT-240003",
+   "allowed": "no",
+   "needs": "agent is retired",
+   "status": "retired",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "look_up_policy",
+   "agent": "Legacy refund batch",
+   "agent_id": "AGT-240003",
+   "allowed": "no",
+   "needs": "agent is retired",
+   "status": "retired",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "propose_refund",
+   "agent": "Legacy refund batch",
+   "agent_id": "AGT-240003",
+   "allowed": "no",
+   "needs": "agent is retired",
+   "status": "retired",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "agent": "Legacy refund batch",
+   "agent_id": "AGT-240003",
+   "allowed": "no",
+   "needs": "agent is retired",
+   "status": "retired",
+   "tenant": "t-fins"
+  }
+ ],
+ "people": [
+  {
+   "may": "start a case; delegate to an agent; change an amount; record an appeal; send an approved refund, or send it by hand; suspend an agent or put it back to drafting",
+   "role": "analyst"
+  },
+  {
+   "may": "approve or decline a refund they did not ask for; suspend an agent or put it back to drafting",
+   "role": "reviewer"
+  },
+  {
+   "may": "register, transfer and retire agents; send an approved refund, or send it by hand; run recovery; suspend an agent or put it back to drafting",
+   "role": "operator"
+  },
+  {
+   "may": "give the second approval on a high-value refund; activate a policy version; suspend an agent; release a suspended agent; let an agent send, or put it back to drafting; transfer and retire agents",
+   "role": "risk_officer"
+  },
+  {
+   "may": "read and export; register an agent at set-up; never approves, delegates or sends",
+   "role": "service"
+  }
+ ]
+}

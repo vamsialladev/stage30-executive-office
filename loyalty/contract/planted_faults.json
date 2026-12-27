@@ -1,0 +1,92 @@
+{
+ "origin": "synthetic",
+ "status": "unverified",
+ "note": "assumption",
+ "rules_version": "1.0",
+ "about": "Lines whose answer must change. Written before either service existed.",
+ "faults": {
+  "half-up": {
+   "batch_120.csv": [
+    21,
+    23,
+    25,
+    33,
+    38,
+    41,
+    42,
+    47,
+    48,
+    49,
+    52,
+    53,
+    75,
+    120
+   ],
+   "hand_worked.csv": [
+    1,
+    4,
+    7,
+    12,
+    13,
+    31,
+    50
+   ],
+   "what": "An exact half is rounded up. One reversal follows its earning, and one redemption goes through"
+  },
+  "replay-posted-twice": {
+   "batch_120.csv": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+   ],
+   "hand_worked.csv": [
+    10,
+    12,
+    13,
+    31
+   ],
+   "what": "An identical repeat of a posted record is posted again"
+  },
+  "early-reversal-dropped": {
+   "batch_120.csv": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "hand_worked.csv": [
+    15,
+    18
+   ],
+   "what": "A reversal that comes before its target is rejected"
+  },
+  "checks-reordered": {
+   "batch_120.csv": [],
+   "hand_worked.csv": [
+    37,
+    38
+   ],
+   "what": "The member is checked last. Only a record with two mistakes shows it"
+  },
+  "overdraft-allowed": {
+   "batch_120.csv": [
+    72,
+    73,
+    74,
+    120
+   ],
+   "hand_worked.csv": [
+    12,
+    14,
+    24,
+    31
+   ],
+   "what": "A redemption does not need enough points"
+  }
+ }
+}

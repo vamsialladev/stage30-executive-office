@@ -1,0 +1,22 @@
+{
+ "scenario": "13",
+ "stage": 25,
+ "name": "senior departure",
+ "precondition": "39 funded seats, hiring open, every critical service has an owner and a backup",
+ "changed_input": {
+  "two_departures": 1
+ },
+ "expected": {
+  "unowned_before_reassignment": [
+   "SVC-01",
+   "SVC-05"
+  ],
+  "covered_after": 5,
+  "moved": {
+   "OBJ-05": 3,
+   "OBJ-06": 4
+  },
+  "cover_needed": {}
+ },
+ "recovery": "Name new owners and backups, run a succession exercise for each, and hire replacements for 1 July"
+}

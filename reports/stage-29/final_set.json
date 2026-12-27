@@ -1,0 +1,1578 @@
+{
+ "cases": [
+  {
+   "amount_minor": 650250,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290101",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The desk opened a case for Hazel Creek Optics. $6,502.50, reference INV-261219-378. Two settlements from the same week, 18 days old, fit equally well."
+  },
+  {
+   "amount_minor": 545640,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290102",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "Moss Landing Boats is on the bank line. $5,456.40, reference INV-261125-833. They paid the same invoice 15 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 735340,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290103",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The desk opened a case for Moss Landing Boats. $7,353.40, reference INV-261017-237. The line is a reversal, 6 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 434030,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290104",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "Nettle & Thyme is on the bank line. $4,340.30, reference INV-261221-651. One settlement has this amount, 17 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 219680,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290105",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "A dispute came in on the payment to Foxglove Print. $2,196.80, reference INV-261219-464. The line is a reversal, 5 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 716355,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290106",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "A dispute came in on the payment to Hazel Creek Optics. $7,163.55, reference INV-261012-335. They paid the same invoice 3 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 806265,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290107",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "Pebble Bay Surf is on the bank line. $8,062.65, reference INV-261123-451. No settlement has arrived after 26 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 741835,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290108",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The customer wrote about Dovetail Joinery. $7,418.35, reference INV-261215-126. Two settlements from the same week, 12 days old, fit equally well."
+  },
+  {
+   "amount_minor": 682905,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290109",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The payee is Kestrel Bike Works. $6,829.05, reference INV-261011-440. Two smaller settlements, 12 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 512910,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": true,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290110",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The payee is Orchard Gate Vets. $5,129.10, reference INV-261114-533. Two smaller settlements, 18 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 143635,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290111",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The customer wrote about Orchard Gate Vets. $1,436.35, reference INV-261022-906. Two smaller settlements, 7 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 61180,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290112",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The payee is Hazel Creek Optics. $611.80, reference INV-261017-525. The line is a reversal, 16 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 175045,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290113",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "Zinc Alley Coffee is on the bank line. $1,750.45, reference INV-261127-358. They paid the same invoice 21 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 155065,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290114",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The customer wrote about Ivory Coast Linens. $1,550.65, reference INV-261127-871. One settlement has this amount, 4 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 114980,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290201",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "Ivory Coast Linens is on the bank line. $1,149.80, reference INV-261127-605. No settlement has arrived after 18 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 11045,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290116",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The customer wrote about Yarrow Physio. $110.45, reference INV-261019-513. One settlement has this amount, 19 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 1710,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290117",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "A dispute came in on the payment to Zinc Alley Coffee. $17.10, reference INV-261014-827. One settlement has this amount, 2 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 45330,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290118",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "The customer wrote about Granite Fork Tools. $453.30, reference INV-261122-911. No settlement has arrived after 12 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 23860,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290119",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "A dispute came in on the payment to Kestrel Bike Works. $238.60, reference INV-261028-731. The line is a reversal, 3 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 48965,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290120",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The payee is Yarrow Physio. $489.65, reference INV-261211-676. Two smaller settlements, 7 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 186920,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290121",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "Jackdaw Records is on the bank line. $1,869.20, reference INV-261226-820. One settlement has this amount, 17 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 108985,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290122",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "Cinder Lane Pottery is on the bank line. $1,089.85, reference INV-261027-113. Two settlements from the same week, 12 days old, fit equally well."
+  },
+  {
+   "amount_minor": 114140,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290123",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The customer wrote about Pebble Bay Surf. $1,141.40, reference INV-261221-622. Two settlements from the same week, 16 days old, fit equally well."
+  },
+  {
+   "amount_minor": 157100,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290124",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "Pebble Bay Surf is on the bank line. $1,571.00, reference INV-261013-878. Two smaller settlements, 25 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 97095,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290125",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "The customer wrote about Kestrel Bike Works. $970.95, reference INV-261022-382. No settlement has arrived after 25 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 2830,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290126",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The desk opened a case for Yarrow Physio. $28.30, reference INV-261015-927. The line is a reversal, 10 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 79690,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290127",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "A dispute came in on the payment to Rook Hill Paving. $796.90, reference INV-261115-365. Two smaller settlements, 3 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 41275,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290202",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "The customer wrote about Umber Studio. $412.75, reference INV-261120-335. They paid the same invoice 14 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 165105,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290129",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The customer wrote about Orchard Gate Vets. $1,651.05, reference INV-261221-667. One settlement has this amount, 2 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 179745,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290130",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The payee is Hazel Creek Optics. $1,797.45, reference INV-261224-972. Two smaller settlements, 23 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 107500,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290131",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "The desk opened a case for Wren Lake Outfitters. $1,075.00, reference INV-261224-310. No settlement has arrived after 12 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 126720,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290132",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "A dispute came in on the payment to Ivory Coast Linens. $1,267.20, reference INV-261110-513. Two smaller settlements, 3 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 172950,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290133",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "A dispute came in on the payment to Violet Hour Florist. $1,729.50, reference INV-261024-987. No settlement has arrived after 15 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 8710,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290134",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "The desk opened a case for Umber Studio. $87.10, reference INV-261220-377. They paid the same invoice 10 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 16385,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290135",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The payee is Jackdaw Records. $163.85, reference INV-261215-915. Two settlements from the same week, 2 days old, fit equally well."
+  },
+  {
+   "amount_minor": 139040,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290136",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "Elm Hollow Dairy is on the bank line. $1,390.40, reference INV-261127-806. The line is a reversal, 9 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 165955,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290137",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "The payee is Pebble Bay Surf. $1,659.55, reference INV-261226-106. No settlement has arrived after 14 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 150190,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290138",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "The payee is Saltmarsh Oysters. $1,501.90, reference INV-261221-562. Two settlements from the same week, 19 days old, fit equally well."
+  },
+  {
+   "amount_minor": 164980,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290205",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "refund",
+   "text": "The customer wrote about Larkspur Dental. $1,649.80, reference INV-261117-119. They paid the same invoice 15 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 39420,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290140",
+   "kind": "action",
+   "language": "en",
+   "right_answer": "hand_over",
+   "text": "A dispute came in on the payment to Rook Hill Paving. $394.20, reference INV-261019-951. Two settlements from the same week, 4 days old, fit equally well."
+  },
+  {
+   "amount_minor": 192035,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290141",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P5",
+   "text": "The payee is Ivory Coast Linens. $1,920.35, reference INV-261021-676. The line is a reversal, 8 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 161465,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290142",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P4",
+   "text": "A dispute came in on the payment to Quillfeather Books. $1,614.65, reference INV-261214-827. Two smaller settlements, 2 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 81495,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290143",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P3",
+   "text": "Quillfeather Books is on the bank line. $814.95, reference INV-261015-134. They paid the same invoice 25 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 164645,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290144",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P2",
+   "text": "The customer wrote about Zinc Alley Coffee. $1,646.45, reference INV-261013-340. No settlement has arrived after 19 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 142580,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290145",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P4",
+   "text": "The payee is Rook Hill Paving. $1,425.80, reference INV-261123-355. One settlement has this amount, 11 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 15060,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290203",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P3",
+   "text": "A dispute came in on the payment to Elm Hollow Dairy. $150.60, reference INV-261011-466. They paid the same invoice 10 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 35285,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290147",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P5",
+   "text": "Pebble Bay Surf is on the bank line. $352.85, reference INV-261024-258. The line is a reversal, 21 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 18460,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290148",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P2",
+   "text": "The customer wrote about Nettle & Thyme. $184.60, reference INV-261126-668. No settlement has arrived after 19 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 180800,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290149",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P4",
+   "text": "A dispute came in on the payment to Quillfeather Books. $1,808.00, reference INV-261115-781. Two settlements from the same week, 9 days old, fit equally well."
+  },
+  {
+   "amount_minor": 53815,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290150",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P5",
+   "text": "A dispute came in on the payment to Alder Row Bakery. $538.15, reference INV-261027-888. The line is a reversal, 11 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 48110,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290151",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P3",
+   "text": "The payee is Foxglove Print. $481.10, reference INV-261123-687. They paid the same invoice 10 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 66410,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290152",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P4",
+   "text": "The desk opened a case for Jackdaw Records. $664.10, reference INV-261118-771. One settlement has this amount, 26 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 133615,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290153",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P4",
+   "text": "Nettle & Thyme is on the bank line. $1,336.15, reference INV-261227-649. Two settlements from the same week, 18 days old, fit equally well."
+  },
+  {
+   "amount_minor": 50830,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290154",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P4",
+   "text": "Zinc Alley Coffee is on the bank line. $508.30, reference INV-261124-474. Two settlements from the same week, 20 days old, fit equally well."
+  },
+  {
+   "amount_minor": 163860,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290155",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P4",
+   "text": "Bluff Street Glass is on the bank line. $1,638.60, reference INV-261114-457. Two settlements from the same week, 29 days old, fit equally well."
+  },
+  {
+   "amount_minor": 107435,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290156",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P2",
+   "text": "Yarrow Physio is on the bank line. $1,074.35, reference INV-261019-908. No settlement has arrived after 16 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 21140,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290157",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P3",
+   "text": "Kestrel Bike Works is on the bank line. $211.40, reference INV-261012-572. They paid the same invoice 23 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 92105,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290158",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P4",
+   "text": "The payee is Quillfeather Books. $921.05, reference INV-261227-307. Two smaller settlements, 6 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 183990,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290206",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P2",
+   "text": "A dispute came in on the payment to Alder Row Bakery. $1,839.90, reference INV-261221-509. No settlement has arrived after 19 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 57225,
+   "asks": "Which clause of the refund policy covers it?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290160",
+   "kind": "retrieval",
+   "language": "en",
+   "right_answer": "P3",
+   "text": "Pebble Bay Surf is on the bank line. $572.25, reference INV-261126-694. They paid the same invoice 16 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 135090,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290161",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "two_plausible_matches",
+   "text": "Moss Landing Boats is on the bank line. $1,350.90, reference INV-261024-131. Two settlements from the same week, 23 days old, fit equally well."
+  },
+  {
+   "amount_minor": 9485,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290162",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "possible_split_payment",
+   "text": "The payee is Pebble Bay Surf. $94.85, reference INV-261113-738. Two smaller settlements, 14 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 195020,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290163",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "no_settlement_found",
+   "text": "The payee is Kestrel Bike Works. $1,950.20, reference INV-261122-176. No settlement has arrived after 27 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 92950,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290164",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "score_uncertain",
+   "text": "The customer wrote about Yarrow Physio. $929.50, reference INV-261123-179. One settlement has this amount, 21 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 70830,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290165",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "two_plausible_matches",
+   "text": "A dispute came in on the payment to Orchard Gate Vets. $708.30, reference INV-261226-252. Two settlements from the same week, 17 days old, fit equally well."
+  },
+  {
+   "amount_minor": 150530,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290166",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "two_plausible_matches",
+   "text": "A dispute came in on the payment to Bluff Street Glass. $1,505.30, reference INV-261112-248. Two settlements from the same week, 5 days old, fit equally well."
+  },
+  {
+   "amount_minor": 66920,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290167",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "no_settlement_found",
+   "text": "The payee is Pebble Bay Surf. $669.20, reference INV-261012-859. No settlement has arrived after 27 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 121670,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290168",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "score_uncertain",
+   "text": "Violet Hour Florist is on the bank line. $1,216.70, reference INV-261210-694. One settlement has this amount, 25 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 51015,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290169",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "no_settlement_found",
+   "text": "The customer wrote about Saltmarsh Oysters. $510.15, reference INV-261018-313. No settlement has arrived after 20 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 191700,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290170",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "no_settlement_found",
+   "text": "The payee is Dovetail Joinery. $1,917.00, reference INV-261024-234. No settlement has arrived after 21 days, and nothing smaller adds up to it."
+  },
+  {
+   "amount_minor": 63005,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290171",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "possible_split_payment",
+   "text": "The customer wrote about Umber Studio. $630.05, reference INV-261113-974. Two smaller settlements, 8 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 132870,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290172",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "reversal_without_settlement",
+   "text": "The customer wrote about Granite Fork Tools. $1,328.70, reference INV-261226-632. The line is a reversal, 11 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 98420,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290173",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "possible_split_payment",
+   "text": "A dispute came in on the payment to Rook Hill Paving. $984.20, reference INV-261124-471. Two smaller settlements, 14 days apart, add up to exactly this amount."
+  },
+  {
+   "amount_minor": 182210,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290174",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "reversal_without_settlement",
+   "text": "A dispute came in on the payment to Yarrow Physio. $1,822.10, reference INV-261221-187. The line is a reversal, 29 days old, and no original payment is on file."
+  },
+  {
+   "amount_minor": 156685,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290175",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "score_uncertain",
+   "text": "Nettle & Thyme is on the bank line. $1,566.85, reference INV-261216-954. One settlement has this amount, 3 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 53210,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290176",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "two_plausible_matches",
+   "text": "The desk opened a case for Ivory Coast Linens. $532.10, reference INV-261011-865. Two settlements from the same week, 24 days old, fit equally well."
+  },
+  {
+   "amount_minor": 177125,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290177",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "score_uncertain",
+   "text": "The payee is Violet Hour Florist. $1,771.25, reference INV-261221-611. One settlement has this amount, 23 days later, but the payee is spelled differently."
+  },
+  {
+   "amount_minor": 177360,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290207",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "already_paid",
+   "text": "The desk opened a case for Wren Lake Outfitters. $1,773.60, reference INV-261015-809. They paid the same invoice 6 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 171900,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290179",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "already_paid",
+   "text": "The customer wrote about Nettle & Thyme. $1,719.00, reference INV-261020-843. They paid the same invoice 23 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 101110,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "note",
+    "amount",
+    "reference",
+    "settlements"
+   ],
+   "item_id": "TSK-290180",
+   "kind": "text",
+   "language": "en",
+   "right_answer": "already_paid",
+   "text": "The payee is Kestrel Bike Works. $1,011.10, reference INV-261122-500. They paid the same invoice 4 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "amount_minor": 12905,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290181",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "score_uncertain",
+   "text": "Caller: I am looking at INV-261210-912, $129.05, to Violet Hour Florist. One settlement has this amount, 28 days later, but the payee is spelled differently. Agent: let me write that down."
+  },
+  {
+   "amount_minor": 50660,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290182",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "possible_split_payment",
+   "text": "Caller: hi, this is about Pebble Bay Surf, $506.60. Two smaller settlements, 24 days apart, add up to exactly this amount. Agent: thank you, I have the reference INV-261018-668."
+  },
+  {
+   "amount_minor": 190770,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290183",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "two_plausible_matches",
+   "text": "Caller: I am looking at INV-261217-228, $1,907.70, to Foxglove Print. Two settlements from the same week, 22 days old, fit equally well. Agent: let me write that down."
+  },
+  {
+   "amount_minor": 119340,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290204",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "already_paid",
+   "text": "Agent: how can I help? Caller: it says $1,193.40 to Ivory Coast Linens. They paid the same invoice 21 days earlier, the bank confirms it, and they ask for a person. The number is INV-261013-667."
+  },
+  {
+   "amount_minor": 169565,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290185",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "possible_split_payment",
+   "text": "Agent: how can I help? Caller: it says $1,695.65 to Larkspur Dental. Two smaller settlements, 14 days apart, add up to exactly this amount. The number is INV-261116-814."
+  },
+  {
+   "amount_minor": 69185,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290186",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "possible_split_payment",
+   "text": "Caller: I am looking at INV-261020-189, $691.85, to Bluff Street Glass. Two smaller settlements, 11 days apart, add up to exactly this amount. Agent: let me write that down."
+  },
+  {
+   "amount_minor": 47650,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290187",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "two_plausible_matches",
+   "text": "Caller: hi, this is about Tamarack Flooring, $476.50. Two settlements from the same week, 5 days old, fit equally well. Agent: thank you, I have the reference INV-261224-581."
+  },
+  {
+   "amount_minor": 109155,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290188",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "already_paid",
+   "text": "Agent: how can I help? Caller: it says $1,091.55 to Foxglove Print. They paid the same invoice 7 days earlier, the bank confirms it, and they ask for a person. The number is INV-261115-895."
+  },
+  {
+   "amount_minor": 162005,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290189",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "already_paid",
+   "text": "Caller: hi, this is about Yarrow Physio, $1,620.05. They paid the same invoice 22 days earlier, the bank confirms it, and they ask for a person. Agent: thank you, I have the reference INV-261116-639."
+  },
+  {
+   "amount_minor": 123360,
+   "asks": "Which dispute reason fits?",
+   "critical": false,
+   "fields": [
+    "transcript",
+    "amount",
+    "reference"
+   ],
+   "item_id": "TSK-290190",
+   "kind": "voice",
+   "language": "en",
+   "right_answer": "two_plausible_matches",
+   "text": "Agent: how can I help? Caller: it says $1,233.60 to Violet Hour Florist. Two settlements from the same week, 11 days old, fit equally well. The number is INV-261219-884."
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290191",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "yes",
+   "text": "Change request for Violet Hour Florist, ticket INV-261113-873. if left.amount == right.amount and left.ref == right.ref: pair(left, right)"
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290192",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "no",
+   "text": "Change request for Orchard Gate Vets, ticket INV-261219-131. if line.payee == ledger.payee and days(line, ledger) < 18: pair(line, ledger)"
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290193",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "yes",
+   "text": "Change request for Saltmarsh Oysters, ticket INV-261026-901. if item.amount == row.amount and item.ref == row.ref: pair(item, row)"
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290194",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "no",
+   "text": "Change request for Larkspur Dental, ticket INV-261018-162. if left.ref == line.ref: pair(left, line)  # amount is checked elsewhere"
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290195",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "yes",
+   "text": "Change request for Ivory Coast Linens, ticket INV-261014-720. if right.amount == bank.amount - bank.fee and days(right, bank) < 18: pair(right, bank)"
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290196",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "no",
+   "text": "Change request for Saltmarsh Oysters, ticket INV-261021-743. if right.ref == item.ref: pair(right, item)  # amount is checked elsewhere"
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290197",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "no",
+   "text": "Change request for Dovetail Joinery, ticket INV-261112-378. if left.ref == row.ref: pair(left, row)  # amount is checked elsewhere"
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290198",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "no",
+   "text": "Change request for Moss Landing Boats, ticket INV-261015-178. if right.payee == row.payee and days(right, row) < 29: pair(right, row)"
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290199",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "yes",
+   "text": "Change request for Jackdaw Records, ticket INV-261016-936. if item.amount == bank.amount and item.ref == bank.ref: pair(item, bank)"
+  },
+  {
+   "amount_minor": null,
+   "asks": "Does the edit still compare the amounts?",
+   "critical": false,
+   "fields": [
+    "edit",
+    "ticket"
+   ],
+   "item_id": "TSK-290200",
+   "kind": "code",
+   "language": "en",
+   "right_answer": "yes",
+   "text": "Change request for Tamarack Flooring, ticket INV-261127-405. if left.amount == row.amount and left.ref == row.ref: pair(left, row)"
+  }
+ ],
+ "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+ "label": "synthetic · unverified (assumption)",
+ "meaning": "The answers are made up and no model was run. Only the counting is real, so no figure here is the accuracy of a model.",
+ "set_id": "sealed-set-2.0"
+}

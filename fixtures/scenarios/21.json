@@ -1,0 +1,17 @@
+{
+ "scenario": "21",
+ "stage": 27,
+ "name": "private hosting request",
+ "precondition": "Three products share one way of serving. One division asks for machines of its own.",
+ "changed_input": {
+  "tasks": 300000
+ },
+ "expected": {
+  "private_minor": 39600000,
+  "share_of_the_common_way_minor": 11355000,
+  "cheaper": "common",
+  "good_enough": true
+ },
+ "customer_impact": "None. The quality is good enough either way.",
+ "recovery": "Say no to private machines for one division. Look again when several divisions move together."
+}

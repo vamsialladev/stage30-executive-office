@@ -1,0 +1,19 @@
+{
+ "scenario": "01",
+ "stage": 21,
+ "name": "return below the plan",
+ "precondition": "The hotel pilot has run for one quarter. Its model says $770,000 of cash by now.",
+ "changed_input": {
+  "quarter": 1,
+  "verified_minor": 21000000
+ },
+ "expected": {
+  "roi_bp": -4400,
+  "forecast_to_date_minor": 77000000,
+  "verified_minor": 21000000,
+  "expansion": "stop",
+  "same_document_again": "InvalidState"
+ },
+ "customer_impact": "None. The hotels that use the assistant keep it.",
+ "recovery": "Do not expand. Ask the benefit owner which spending really stopped, and look again after the next quarter."
+}

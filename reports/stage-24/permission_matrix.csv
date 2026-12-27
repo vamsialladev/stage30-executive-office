@@ -1,0 +1,16 @@
+agent_id,agent,tenant,status,action,allowed,needs
+AGT-240001,Dispute refund agent,t-fins,active,verify_identity,yes,the person's live delegation; money left in the monthly allowance
+AGT-240001,Dispute refund agent,t-fins,active,investigate,yes,the person's live delegation; money left in the monthly allowance
+AGT-240001,Dispute refund agent,t-fins,active,look_up_policy,yes,the person's live delegation; money left in the monthly allowance
+AGT-240001,Dispute refund agent,t-fins,active,propose_refund,yes,the person's live delegation; money left in the monthly allowance
+AGT-240001,Dispute refund agent,t-fins,active,issue_refund,drafts only,"a risk officer must let it send first; then the person's live delegation; money left in the monthly allowance; a reviewer's current approval of this exact payload, policy version and evidence; a risk officer too, at or above the high-value line; room in the day's refund limit"
+AGT-240002,Loyalty reader,t-hosp,active,verify_identity,yes,the person's live delegation; money left in the monthly allowance
+AGT-240002,Loyalty reader,t-hosp,active,investigate,yes,the person's live delegation; money left in the monthly allowance
+AGT-240002,Loyalty reader,t-hosp,active,look_up_policy,yes,the person's live delegation; money left in the monthly allowance
+AGT-240002,Loyalty reader,t-hosp,active,propose_refund,no,not granted
+AGT-240002,Loyalty reader,t-hosp,active,issue_refund,no,not granted
+AGT-240003,Legacy refund batch,t-fins,retired,verify_identity,no,agent is retired
+AGT-240003,Legacy refund batch,t-fins,retired,investigate,no,agent is retired
+AGT-240003,Legacy refund batch,t-fins,retired,look_up_policy,no,agent is retired
+AGT-240003,Legacy refund batch,t-fins,retired,propose_refund,no,agent is retired
+AGT-240003,Legacy refund batch,t-fins,retired,issue_refund,no,agent is retired

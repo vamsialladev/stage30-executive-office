@@ -1,0 +1,55 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Scenario",
+ "description": "The baseline is never edited; a change is a variant.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "scenario_id",
+  "parent_id",
+  "seed",
+  "division",
+  "period",
+  "currency",
+  "boundary",
+  "assumptions"
+ ],
+ "properties": {
+  "scenario_id": {
+   "type": "string",
+   "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+  },
+  "parent_id": {
+   "anyOf": [
+    {
+     "type": "string",
+     "pattern": "^SCN-FY27-(BASE|GROUP|V[0-9A-F]{8})$"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "seed": {
+   "type": "integer"
+  },
+  "division": {
+   "type": "string",
+   "minLength": 1
+  },
+  "period": {
+   "type": "string",
+   "minLength": 1
+  },
+  "currency": {
+   "const": "USD"
+  },
+  "boundary": {
+   "type": "string",
+   "minLength": 1
+  },
+  "assumptions": {
+   "type": "object"
+  }
+ }
+}

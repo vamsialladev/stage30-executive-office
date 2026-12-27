@@ -1,0 +1,103 @@
+{
+ "record_type": "workflow_metrics",
+ "records": [
+  {
+   "agent_id": "AGT-240001",
+   "denominator": 53,
+   "evidence_id": "EV-240002",
+   "metric": "completion",
+   "numerator": 22,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "unit": "started cases"
+  },
+  {
+   "agent_id": "AGT-240001",
+   "denominator": 53,
+   "evidence_id": "EV-240003",
+   "metric": "escalation",
+   "numerator": 26,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "unit": "started cases"
+  },
+  {
+   "agent_id": "AGT-240001",
+   "denominator": 53,
+   "evidence_id": "EV-240004",
+   "metric": "intervention",
+   "numerator": 7,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "unit": "started cases"
+  },
+  {
+   "agent_id": "AGT-240001",
+   "denominator": 14,
+   "evidence_id": "EV-240005",
+   "metric": "cost_per_successful_task",
+   "numerator": 1393,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "unit": "cents of fictional step cost per settled refund"
+  },
+  {
+   "agent_id": "AGT-240001",
+   "denominator": 27,
+   "evidence_id": "EV-240001",
+   "metric": "duplicate_effects",
+   "numerator": 0,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "unit": "repeated requests"
+  },
+  {
+   "agent_id": "AGT-240001",
+   "denominator": 27,
+   "evidence_id": "EV-240006",
+   "metric": "wrong_proposals",
+   "numerator": 8,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "unit": "proposals"
+  },
+  {
+   "agent_id": "AGT-240001",
+   "denominator": 1,
+   "evidence_id": "EV-240007",
+   "metric": "recovery_time",
+   "numerator": 14,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "unit": "simulated minutes, one per recorded step"
+  },
+  {
+   "agent_id": "AGT-240001",
+   "denominator": 9,
+   "evidence_id": "EV-240007",
+   "metric": "recovered_without_a_person",
+   "numerator": 4,
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins",
+   "unit": "interrupted or waiting refunds"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 24
+}

@@ -1,0 +1,99 @@
+{
+ "from": "stage-26/contract_run.json, a saved run",
+ "label": "synthetic · measured",
+ "passed": 3,
+ "results": [
+  {
+   "customer_impact": "None. The change never reached a member, because the gate stopped it first.",
+   "detail": {
+    "lines": [
+     10,
+     13,
+     22,
+     26,
+     29,
+     31,
+     40,
+     47,
+     49,
+     52,
+     53,
+     57,
+     77,
+     80
+    ]
+   },
+   "differences": {},
+   "fixture": "fixtures/scenarios/16.json",
+   "name": "generated-code regression",
+   "observed": {
+    "after_going_back": "ready for approval",
+    "both_services_reconcile": true,
+    "differences_after_going_back": 0,
+    "every_difference_named": true,
+    "stopped_run_is_kept": true,
+    "verdict": "stopped"
+   },
+   "passed": true,
+   "recovery": "Go back to the earlier source, run the gate again, and keep the stopped run on record.",
+   "scenario": "16"
+  },
+  {
+   "customer_impact": "The acquired company's members get no points here yet. Nobody gets wrong ones.",
+   "detail": {
+    "reason_by_line": [
+     "UNKNOWN_MEMBER",
+     "UNKNOWN_MEMBER",
+     "UNKNOWN_MEMBER",
+     "UNSUPPORTED_CURRENCY",
+     "UNKNOWN_MEMBER",
+     "MISSING_MEMBER"
+    ]
+   },
+   "differences": {},
+   "fixture": "fixtures/scenarios/17.json",
+   "name": "incompatible acquisition",
+   "observed": {
+    "posted": 0,
+    "reasons": [
+     "MISSING_MEMBER",
+     "UNKNOWN_MEMBER",
+     "UNSUPPORTED_CURRENCY"
+    ],
+    "records": 6,
+    "rejected_with_a_reason": 6,
+    "source_file_unchanged": true
+   },
+   "passed": true,
+   "recovery": "Agree a member mapping and a currency rule first, as a new rule version. Then send the same source file again.",
+   "scenario": "17"
+  },
+  {
+   "customer_impact": "None. The old service stays until every criterion is met.",
+   "detail": {
+    "files_in_archive": 95,
+    "open_today": [
+     "every_member_moved",
+     "parity_held_a_quarter_end",
+     "every_reader_moved"
+    ]
+   },
+   "differences": {},
+   "fixture": "fixtures/scenarios/18.json",
+   "name": "legacy retirement",
+   "observed": {
+    "archive_gives_saved_answers": true,
+    "archive_restored": true,
+    "open": [
+     "every_reader_moved"
+    ],
+    "today": "refused",
+    "with_one_open": "refused"
+   },
+   "passed": true,
+   "recovery": "Restore the archive, check its checksums, and run it on Java 8. It gives the saved answers.",
+   "scenario": "18"
+  }
+ ],
+ "total": 3
+}

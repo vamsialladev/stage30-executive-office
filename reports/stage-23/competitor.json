@@ -1,0 +1,30 @@
+{
+ "break_even_volume_loss_bp": 4048,
+ "cost_of_matching_minor": 212500,
+ "hold_price": {
+  "attempt_cost_minor": 100000,
+  "attempts": 5000,
+  "contribution_minor": 525000,
+  "contribution_per_success_minor": 123.53,
+  "contribution_per_success_reason": null,
+  "failures": 750,
+  "margin_bp": 6176,
+  "revenue_minor": 850000,
+  "rework_cost_minor": 225000,
+  "successes": 4250
+ },
+ "label": "synthetic · projected",
+ "match_price": {
+  "attempt_cost_minor": 100000,
+  "attempts": 5000,
+  "contribution_minor": 312500,
+  "contribution_per_success_minor": 73.53,
+  "contribution_per_success_reason": null,
+  "failures": 750,
+  "margin_bp": 4902,
+  "revenue_minor": 637500,
+  "rework_cost_minor": 225000,
+  "successes": 4250
+ },
+ "their_price_minor": 150
+}

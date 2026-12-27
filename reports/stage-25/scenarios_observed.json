@@ -1,0 +1,94 @@
+{
+ "passed": 3,
+ "results": [
+  {
+   "differences": {},
+   "evidence": [
+    "reports/stage-25/quarterly_plan.json",
+    "reports/stage-25/budget.json"
+   ],
+   "expected_file": "fixtures/scenarios/13.json",
+   "label": "synthetic · projected",
+   "name": "senior departure",
+   "observed": {
+    "cover_needed": {},
+    "covered_after": 5,
+    "moved": {
+     "OBJ-05": 3,
+     "OBJ-06": 4
+    },
+    "unowned_before_reassignment": [
+     "SVC-01",
+     "SVC-05"
+    ]
+   },
+   "passed": true,
+   "recovery": "Name new owners and backups, run a succession exercise for each, and hire replacements for 1 July",
+   "scenario": "13"
+  },
+  {
+   "differences": {},
+   "evidence": [
+    "reports/stage-25/quarterly_plan.json",
+    "reports/stage-25/budget.json"
+   ],
+   "expected_file": "fixtures/scenarios/14.json",
+   "label": "synthetic · projected",
+   "name": "hiring freeze",
+   "observed": {
+    "moved": {
+     "OBJ-05": 3,
+     "OBJ-06": "after FY2027",
+     "OBJ-07": "after FY2027",
+     "OBJ-08": "after FY2027"
+    },
+    "protected_kept": [
+     "OBJ-01",
+     "OBJ-02",
+     "OBJ-03"
+    ],
+    "standby": {
+     "OBJ-03": {
+      "qa": 2.4
+     }
+    },
+    "year_end_seats": 12
+   },
+   "passed": true,
+   "recovery": "Agree the QA help in advance, deliver work in the listed order, and restart each objective when its missing weeks are back",
+   "scenario": "14"
+  },
+  {
+   "differences": {},
+   "evidence": [
+    "reports/stage-25/quarterly_plan.json",
+    "reports/stage-25/budget.json"
+   ],
+   "expected_file": "fixtures/scenarios/15.json",
+   "label": "synthetic · projected",
+   "name": "training failure",
+   "observed": {
+    "moved": {
+     "OBJ-05": 3,
+     "OBJ-06": "after FY2027",
+     "OBJ-07": "after FY2027",
+     "OBJ-08": "after FY2027"
+    },
+    "objectives_lost_by_the_failure": [
+     "OBJ-06"
+    ],
+    "with_proficiency": {
+     "OBJ-05": 3,
+     "OBJ-06": 4,
+     "OBJ-07": "after FY2027",
+     "OBJ-08": "after FY2027"
+    }
+   },
+   "passed": true,
+   "recovery": "Repeat the assessment, or restart the objective when hiring opens",
+   "scenario": "15"
+  }
+ ],
+ "stage": 25,
+ "total": 3
+}

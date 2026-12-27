@@ -1,0 +1,218 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 26 export: parity results",
+ "description": "Producer: Stage 26. Reader: Stage 30. See docs/API_CONTRACT.md.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 26
+  },
+  "record_type": {
+   "const": "parity_results"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "batch",
+     "both_reconcile",
+     "candidate",
+     "differences",
+     "evidence_id",
+     "files_that_differ",
+     "new",
+     "old",
+     "origin",
+     "planted",
+     "reasons",
+     "recorded_at",
+     "records",
+     "records_that_differ",
+     "release_id",
+     "result_id",
+     "rules_version",
+     "scenario_id",
+     "status",
+     "tenant",
+     "verdict",
+     "what"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "const": "t-etec"
+     },
+     "origin": {
+      "const": "synthetic"
+     },
+     "evidence_id": {
+      "type": "string",
+      "pattern": "^EV-26[0-9]{4}$"
+     },
+     "result_id": {
+      "type": "string",
+      "pattern": "^PAR-[0-9]{6}$"
+     },
+     "release_id": {
+      "type": "string",
+      "pattern": "^REL-[0-9]{6}$"
+     },
+     "candidate": {
+      "type": "string",
+      "minLength": 1
+     },
+     "what": {
+      "type": "string",
+      "minLength": 1
+     },
+     "batch": {
+      "type": "string",
+      "minLength": 1
+     },
+     "rules_version": {
+      "type": "string",
+      "minLength": 1
+     },
+     "verdict": {
+      "enum": [
+       "ready for approval",
+       "stopped"
+      ]
+     },
+     "reasons": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 0
+     },
+     "records": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "records_that_differ": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "files_that_differ": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 0
+     },
+     "both_reconcile": {
+      "type": "boolean"
+     },
+     "old": {
+      "type": "object",
+      "required": [
+       "ignored",
+       "points_posted",
+       "posted",
+       "rejected"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "posted": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "ignored": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "rejected": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "points_posted": {
+        "type": "integer"
+       }
+      }
+     },
+     "new": {
+      "type": "object",
+      "required": [
+       "ignored",
+       "points_posted",
+       "posted",
+       "rejected"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "posted": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "ignored": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "rejected": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "points_posted": {
+        "type": "integer"
+       }
+      }
+     },
+     "differences": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "line",
+        "member_id",
+        "txn_id"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "line": {
+         "type": "integer",
+         "minimum": 1
+        },
+        "txn_id": {
+         "type": "string"
+        },
+        "member_id": {
+         "type": "string"
+        }
+       }
+      },
+      "minItems": 0
+     },
+     "planted": {
+      "type": "boolean"
+     },
+     "status": {
+      "const": "measured"
+     },
+     "recorded_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+     }
+    }
+   },
+   "minItems": 1
+  }
+ }
+}

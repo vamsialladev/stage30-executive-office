@@ -1,0 +1,76 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Financial entry",
+ "description": "Signed integer cents. Forecasts and observations are never summed together.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "entry_id",
+  "benefit_id",
+  "owner",
+  "period",
+  "amount_minor",
+  "currency",
+  "unit",
+  "cost_category",
+  "kind",
+  "evidence_id",
+  "status"
+ ],
+ "properties": {
+  "entry_id": {
+   "type": "string",
+   "pattern": "^FIN-[0-9]{6}$"
+  },
+  "benefit_id": {
+   "anyOf": [
+    {
+     "type": "string",
+     "pattern": "^BEN-[0-9]{6}$"
+    },
+    {
+     "type": "null"
+    }
+   ]
+  },
+  "owner": {
+   "type": "string",
+   "minLength": 1
+  },
+  "period": {
+   "type": "string",
+   "minLength": 1
+  },
+  "amount_minor": {
+   "type": "integer"
+  },
+  "currency": {
+   "const": "USD"
+  },
+  "unit": {
+   "type": "string",
+   "minLength": 1
+  },
+  "cost_category": {
+   "type": "string",
+   "minLength": 1
+  },
+  "kind": {
+   "enum": [
+    "forecast",
+    "observation"
+   ]
+  },
+  "evidence_id": {
+   "type": "string",
+   "pattern": "^EV-[0-9]{6}$"
+  },
+  "status": {
+   "enum": [
+    "measured",
+    "projected",
+    "target"
+   ]
+  }
+ }
+}

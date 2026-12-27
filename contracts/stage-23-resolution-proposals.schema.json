@@ -1,0 +1,124 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Stage 23 export: resolution_proposals",
+ "description": "Producer: Stage 23. See docs/API_CONTRACT.md for consumers.",
+ "schema_version": "1.0",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "record_type",
+  "records"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "stage": {
+   "const": 23
+  },
+  "record_type": {
+   "const": "resolution_proposals"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "scenario_id",
+     "tenant",
+     "origin",
+     "status",
+     "proposal_id",
+     "case_id",
+     "action",
+     "b_ids",
+     "amount_minor",
+     "currency",
+     "proposed_by",
+     "reason",
+     "requires_human_approval",
+     "blocked_approvers"
+    ],
+    "properties": {
+     "scenario_id": {
+      "type": "string",
+      "pattern": "^SCN-FY27-(BASE|V[0-9A-F]{8})$"
+     },
+     "tenant": {
+      "enum": [
+       "t-hosp",
+       "t-fins",
+       "t-etec",
+       "t-como"
+      ]
+     },
+     "origin": {
+      "enum": [
+       "synthetic",
+       "public",
+       "authorized enterprise"
+      ]
+     },
+     "status": {
+      "enum": [
+       "measured",
+       "projected",
+       "target"
+      ]
+     },
+     "proposal_id": {
+      "type": "string",
+      "pattern": "^PRP-[0-9]{6}$"
+     },
+     "case_id": {
+      "type": "string",
+      "pattern": "^CASE-[0-9]{6}$"
+     },
+     "action": {
+      "enum": [
+       "confirm_match",
+       "request_settlement",
+       "await_reviewer"
+      ]
+     },
+     "b_ids": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^STL-[0-9]{6}$"
+      },
+      "minItems": 0
+     },
+     "amount_minor": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "currency": {
+      "const": "USD"
+     },
+     "proposed_by": {
+      "type": "string",
+      "minLength": 1
+     },
+     "reason": {
+      "type": "string",
+      "minLength": 1
+     },
+     "requires_human_approval": {
+      "const": true
+     },
+     "blocked_approvers": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "minItems": 0
+     }
+    }
+   },
+   "minItems": 1
+  }
+ }
+}

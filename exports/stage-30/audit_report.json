@@ -1,0 +1,77 @@
+{
+ "record_type": "audit_report",
+ "records": [
+  {
+   "check": "manifests",
+   "details": [],
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "label": "synthetic · measured",
+   "note": "A self-review by the author's own code. Nobody from outside has checked it.",
+   "origin": "synthetic",
+   "result": "ok",
+   "what": "Every file matches its checksum, with the same period and currency. Stage 25 plans under its own variant of the scenario"
+  },
+  {
+   "check": "lineage",
+   "details": [],
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "label": "synthetic · measured",
+   "note": "A self-review by the author's own code. Nobody from outside has checked it.",
+   "origin": "synthetic",
+   "result": "ok",
+   "what": "Every stage used the files that its neighbours publish today"
+  },
+  {
+   "check": "decisions",
+   "details": [],
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "label": "synthetic · measured",
+   "note": "A self-review by the author's own code. Nobody from outside has checked it.",
+   "origin": "synthetic",
+   "result": "ok",
+   "what": "Every decision has two roles, evidence that counts, a dissent and a way back"
+  },
+  {
+   "check": "price rise",
+   "details": [],
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "label": "synthetic · measured",
+   "note": "A self-review by the author's own code. Nobody from outside has checked it.",
+   "origin": "synthetic",
+   "result": "ok",
+   "what": "The price rise is in the ledger once"
+  },
+  {
+   "check": "scenarios",
+   "details": [],
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "label": "synthetic · measured",
+   "note": "A self-review by the author's own code. Nobody from outside has checked it.",
+   "origin": "synthetic",
+   "result": "ok",
+   "what": "30 scenarios, three for each stage, each with an expected and an observed result"
+  },
+  {
+   "check": "private data",
+   "details": [],
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "label": "synthetic · measured",
+   "note": "A self-review by the author's own code. Nobody from outside has checked it.",
+   "origin": "synthetic",
+   "result": "ok",
+   "what": "No private file name, credential, personal address or invented experience in any export or report"
+  },
+  {
+   "check": "headlines",
+   "details": [],
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "label": "synthetic · measured",
+   "note": "A self-review by the author's own code. Nobody from outside has checked it.",
+   "origin": "synthetic",
+   "result": "ok",
+   "what": "Every headline is the sum of its records"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 30
+}

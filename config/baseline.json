@@ -1,0 +1,21 @@
+{
+  "scenario_id": "SCN-FY27-BASE",
+  "parent_id": null,
+  "seed": 20270104,
+  "division": "Financial Services",
+  "period": "FY2027",
+  "currency": "USD",
+  "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
+  "assumptions": {
+    "cases_per_arm": 5000,
+    "baseline_success_bp": 8500,
+    "candidate_success_bp": 9400,
+    "price_per_success_minor": 200,
+    "baseline_cost_per_attempt_minor": 20,
+    "candidate_cost_per_attempt_minor": 65,
+    "rework_per_failure_minor": 300,
+    "monthly_cases": 60000,
+    "monthly_overhead_minor": 6500000,
+    "minimum_margin_bp": 4000
+  }
+}

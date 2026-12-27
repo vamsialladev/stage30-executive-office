@@ -1,0 +1,69 @@
+{
+ "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company.",
+ "roles": "None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+ "rows": [
+  {
+   "checked": true,
+   "kind": "Public policy",
+   "note": "It is still the final one. A draft of 2.0 came out on 2026-12-09, named Super Intelligence Risk Management Framework, with comments until 2027-02-08. Look again when it is final.",
+   "review_by": "2027-03-25",
+   "seen_on": "2026-12-25",
+   "source": "https://www.nist.gov/itl/si-risk-management-framework/si-ai-rmf-development",
+   "what": "NIST AI Risk Management Framework"
+  },
+  {
+   "checked": false,
+   "kind": "Public policy",
+   "note": "The text is sold and nobody here has bought it, so nobody has read it. The shop of its co-publisher IEC lists edition 1.0 of 2023-12-18.",
+   "review_by": "no date",
+   "seen_on": "never",
+   "source": "no source: the text is sold and nobody here has read it",
+   "what": "ISO/IEC 42001"
+  },
+  {
+   "checked": false,
+   "kind": "Public policy",
+   "note": "The text is sold and nobody here has bought it, so nobody has read it. No official page could be opened either.",
+   "review_by": "no date",
+   "seen_on": "never",
+   "source": "no source: the text is sold and nobody here has read it",
+   "what": "ISO/IEC 23894"
+  },
+  {
+   "checked": true,
+   "kind": "Public policy",
+   "note": "The rules for the high-risk uses listed in Annex III now start on 2027-12-02. The European Commission's display of the amended text was read, not the Official Journal.",
+   "review_by": "2027-03-25",
+   "seen_on": "2026-12-25",
+   "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+   "what": "EU AI Act"
+  },
+  {
+   "checked": true,
+   "kind": "Public policy",
+   "note": "It is not enforceable, and it mainly concerns banks above $30 billion in assets. Generative and agentic AI are outside it. The second approver in this project is a rule of our own, not something the guidance asks for.",
+   "review_by": "2027-03-25",
+   "seen_on": "2026-12-25",
+   "source": "https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm",
+   "what": "Banking guidance on model risk"
+  },
+  {
+   "checked": true,
+   "kind": "Research into products",
+   "note": "First step: fix the large refunds, then a new sealed set. Owner: Group engineering lead (simulated)",
+   "review_by": "2027-04-07",
+   "seen_on": "2027-01-04",
+   "source": "Stage 29, version 1.2.0",
+   "what": "A cheaper model that passes the review"
+  },
+  {
+   "checked": true,
+   "kind": "Research into products",
+   "note": "First step: a quality test on real tasks. Owner: Head of platform (simulated)",
+   "review_by": "2027-04-07",
+   "seen_on": "2027-01-05",
+   "source": "Stage 27, option C",
+   "what": "A small model on our own machines"
+  }
+ ]
+}
