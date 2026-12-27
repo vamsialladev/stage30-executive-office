@@ -59,7 +59,11 @@ def answer_tab(figures: list[fx.Figure]) -> None:
         ]
     )
     st.subheader("The four recommendations")
-    for d in fx.records("decisions"):
+    decisions = fx.records("decisions")
+    replaced = {d["supersedes"] for d in decisions}
+    for d in decisions:
+        if f"{d['decision_id']}@v{d['version']}" in replaced:
+            continue  # an older version stays in the export, and only its replacement is shown
         with st.expander(md(f"{d['question']} {d['recommendation']}")):
             decision(d)
     st.caption(
