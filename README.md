@@ -12,7 +12,7 @@ This is an independent case study. Meridian Global Group is fictional, and all d
 
 **Demo video:** not published yet. To click through the steps yourself, use the [offline walkthrough](docs/stages/30/WALKTHROUGH.md).
 
-**Live app:** not hosted yet. The Results Explorer is a read-only page of the saved results, and every headline figure has a Source button. Its code is in [`explorer/`](explorer/).
+**Live app:** not hosted. The app is a local demo, see [Run locally](#run-locally). The read-only [Results Explorer is live](https://stage30-executive-office-explorer.streamlit.app/) (free hosting: may take about 30 seconds to wake). It shows the saved results, and every headline figure has a Source button. Its code is in [`explorer/`](explorer/).
 The board office app itself is a local demo. Two commands start it, with nothing to install. See [Run locally](#run-locally).
 
 ![The board page: the recommendation, who disagrees, and the three key figures.](docs/stages/30/screenshots/home.png)

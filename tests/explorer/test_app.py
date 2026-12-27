@@ -32,6 +32,8 @@ def test_it_opens_on_the_answer_and_says_what_it_is(page):
     assert [m.value.replace("\\", "") for m in page.metric] == [f.expect for f in fx.load() if f.group == first]
     assert [t.label for t in page.tabs][: len(fx.GROUPS)] == list(fx.GROUPS.values())
     assert page.tabs[-1].label == "Evidence"
+    asked = [e.label for e in page.tabs[0].expander]
+    assert len(asked) == len(set(asked)) == 4  # a replaced version of a recommendation is not shown again
 
 
 def test_every_headline_figure_is_on_the_page_with_its_source(page):
