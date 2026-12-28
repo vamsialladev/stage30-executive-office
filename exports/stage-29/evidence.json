@@ -3,7 +3,7 @@
  "records": [
   {
    "artifact": "reports/stage-29/scorecard.json",
-   "code_version": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "assurance-data-1.0",
    "date": "2027-01-04",
    "denominator": 100,
@@ -26,7 +26,7 @@
   },
   {
    "artifact": "reports/stage-29/scorecard.json",
-   "code_version": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "assurance-data-1.0",
    "date": "2027-01-04",
    "denominator": 10,
@@ -49,7 +49,7 @@
   },
   {
    "artifact": "reports/stage-29/scorecard.json",
-   "code_version": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "assurance-data-1.0",
    "date": "2027-01-04",
    "denominator": 100,
@@ -72,7 +72,7 @@
   },
   {
    "artifact": "reports/stage-29/scorecard.json",
-   "code_version": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "assurance-data-1.0",
    "date": "2027-01-04",
    "denominator": 10,
@@ -95,7 +95,7 @@
   },
   {
    "artifact": "config/stage29.json",
-   "code_version": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "assurance-data-1.0",
    "date": "2027-01-04",
    "denominator": 40,
@@ -118,7 +118,7 @@
   },
   {
    "artifact": "reports/stage-29/story.json",
-   "code_version": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "assurance-data-1.0",
    "date": "2027-01-04",
    "denominator": 100,
@@ -140,7 +140,7 @@
   },
   {
    "artifact": "reports/stage-29/story.json",
-   "code_version": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "assurance-data-1.0",
    "date": "2027-01-04",
    "denominator": 6,

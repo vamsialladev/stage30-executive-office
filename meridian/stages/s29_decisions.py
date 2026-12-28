@@ -14,7 +14,7 @@ from meridian.stages.s29_config import DISCLOSURE, SCORED, config
 DATE, REVIEW = "2027-01-04", "2027-04-07"
 STATUS = ("Recommendation drafted by an AI assistant from a plan that the owner of this project approved on "
           "2026-12-25. "
-          "The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No "
+          "Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No "
           "independent person has reviewed it.")
 ROLES = {"recommender": "the AI assistant that drafted it", "approver": "Model risk officer (simulated)",
          "operator": "Payments operations manager (simulated)", "appeal_owner": "AI governance committee (simulated)",

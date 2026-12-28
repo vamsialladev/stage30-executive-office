@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27: the owner's approval
+
+- The recommendations and design decisions that an AI assistant drafted are approved by Vamsi on 2026-12-27. The texts, the saved decision files and the tests say so. No result and no figure changed.
+- This is the owner's approval. No independent person has reviewed the work.
+
 ## 2026-12-27, Results Explorer only
 
 - The Results Explorer showed the first recommendation twice, because it also listed the version that was replaced. It now shows only the current one. No figure changes.

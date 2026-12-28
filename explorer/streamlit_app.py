@@ -67,7 +67,7 @@ def answer_tab(figures: list[fx.Figure]) -> None:
         with st.expander(md(f"{d['question']} {d['recommendation']}")):
             decision(d)
     st.caption(
-        "Drafted by an AI assistant and pending the owner's review. The board and the people who disagree are "
+        "Drafted by an AI assistant and approved by Vamsi on 2026-12-27. The board and the people who disagree are "
         "simulated. Dates follow a simulated calendar, in 2027."
     )
 

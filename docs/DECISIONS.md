@@ -57,27 +57,27 @@ like a mistake, so the answer lists each entry it skipped and the reason. Time, 
 ## Stage 30, executive office
 
 The owner approved the plan on 2026-12-25. An AI coding assistant (Claude Code) made the choices below while building. They and the four recommendations, DEC-300001 to DEC-300004, are
-**drafted by AI, pending Vamsi's review**.
+**drafted by AI and approved by Vamsi on 2026-12-27**.
 
-**D-140. The board page reads published files and never works out another stage's figure.** *(Drafted by AI, pending Vamsi's review.)* If Stage 21 has not worked out a case, the page says so. Two calculations of one figure would sooner or later differ.
+**D-140. The board page reads published files and never works out another stage's figure.** *(Approved by Vamsi on 2026-12-27.)* If Stage 21 has not worked out a case, the page says so. Two calculations of one figure would sooner or later differ.
 
-**D-141. A total that does not match its records is not shown.** *(Drafted by AI, pending Vamsi's review.)* "Unavailable" is better than a wrong figure, and it is never shown as zero.
+**D-141. A total that does not match its records is not shown.** *(Approved by Vamsi on 2026-12-27.)* "Unavailable" is better than a wrong figure, and it is never shown as zero.
 
-**D-142. "Integrated" and "true" are different words.** *(Drafted by AI, pending Vamsi's review.)* The state says that the records are there and add up. The label beside it says whether they are measured, projected or made up.
+**D-142. "Integrated" and "true" are different words.** *(Approved by Vamsi on 2026-12-27.)* The state says that the records are there and add up. The label beside it says whether they are measured, projected or made up.
 
-**D-143. Nothing is approved on a stand-in.** *(Drafted by AI, pending Vamsi's review.)* While Stage 26 was missing, four files stood in for it, and its line was visible and not up for approval. Its real export replaced them on 2026-12-26. The line is still not up for approval, because the CTO (simulated) has not decided.
+**D-143. Nothing is approved on a stand-in.** *(Approved by Vamsi on 2026-12-27.)* While Stage 26 was missing, four files stood in for it, and its line was visible and not up for approval. Its real export replaced them on 2026-12-26. The line is still not up for approval, because the CTO (simulated) has not decided.
 
-**D-144. The board does not decide for somebody else.** *(Drafted by AI, pending Vamsi's review.)* Three decisions of Stage 25 are still proposed, so the line that rests on one of them is not up for approval. The same is true for a decision that is refused, too old, or without current evidence.
+**D-144. The board does not decide for somebody else.** *(Approved by Vamsi on 2026-12-27.)* Three decisions of Stage 25 are still proposed, so the line that rests on one of them is not up for approval. The same is true for a decision that is refused, too old, or without current evidence.
 
-**D-145. A withdrawn saving makes the whole version out of date.** *(Drafted by AI, pending Vamsi's review.)* The board then has to look again, although the recommendation is the same. That costs a step and keeps every approved page true.
+**D-145. A withdrawn saving makes the whole version out of date.** *(Approved by Vamsi on 2026-12-27.)* The board then has to look again, although the recommendation is the same. That costs a step and keeps every approved page true.
 
-**D-146. Every role sees every gap.** *(Drafted by AI, pending Vamsi's review.)* A role view has fewer headlines and the same list of problems.
+**D-146. Every role sees every gap.** *(Approved by Vamsi on 2026-12-27.)* A role view has fewer headlines and the same list of problems.
 
-**D-147. The one-year outlook never stands alone.** *(Drafted by AI, pending Vamsi's review.)* Stopping all AI spending gives the best single year. The five-year value stands beside it on the page and in the documents.
+**D-147. The one-year outlook never stands alone.** *(Approved by Vamsi on 2026-12-27.)* Stopping all AI spending gives the best single year. The five-year value stands beside it on the page and in the documents.
 
-**D-148. The crisis comes before the purchase, also when the purchase is ready.** *(Drafted by AI, pending Vamsi's review.)* The same people run both. A new crisis pauses work that has started. Three questions stay open after the crisis, and a "no" keeps them open, so the integration still does not start.
+**D-148. The crisis comes before the purchase, also when the purchase is ready.** *(Approved by Vamsi on 2026-12-27.)* The same people run both. A new crisis pauses work that has started. Three questions stay open after the crisis, and a "no" keeps them open, so the integration still does not start.
 
-**D-149. No points for the three ways to get a new team.** *(Drafted by AI, pending Vamsi's review.)* Most answers are not known yet. A score would hide that.
+**D-149. No points for the three ways to get a new team.** *(Approved by Vamsi on 2026-12-27.)* Most answers are not known yet. A score would hide that.
 
 ## About this public copy
 

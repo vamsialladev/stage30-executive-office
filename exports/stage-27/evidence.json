@@ -3,7 +3,7 @@
  "records": [
   {
    "artifact": "reports/stage-27/options.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 60000000,
@@ -25,7 +25,7 @@
   },
   {
    "artifact": "reports/stage-27/options.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 48000000,
@@ -47,7 +47,7 @@
   },
   {
    "artifact": "reports/stage-27/options.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 45420000,
@@ -69,7 +69,7 @@
   },
   {
    "artifact": "reports/stage-27/options.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 10000,
@@ -92,7 +92,7 @@
   },
   {
    "artifact": "reports/stage-27/options.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 10000,
@@ -115,7 +115,7 @@
   },
   {
    "artifact": "reports/stage-27/benchmark.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 132,
@@ -137,7 +137,7 @@
   },
   {
    "artifact": "reports/stage-27/benchmark.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 132,
@@ -159,7 +159,7 @@
   },
   {
    "artifact": "reports/stage-27/benchmark.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 132,
@@ -181,7 +181,7 @@
   },
   {
    "artifact": "reports/stage-27/outage.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 60,
@@ -203,7 +203,7 @@
   },
   {
    "artifact": "reports/stage-27/outage.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 933,
@@ -225,7 +225,7 @@
   },
   {
    "artifact": "reports/stage-27/benchmark.json",
-   "code_version": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "serving-data-1.0+prices-1",
    "date": "2027-01-05",
    "denominator": 132,

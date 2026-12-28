@@ -3,7 +3,7 @@
  "records": [
   {
    "artifact": "config/stage30.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 4,
@@ -26,7 +26,7 @@
   },
   {
    "artifact": "exports/stage-30/headlines.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 1,
@@ -48,7 +48,7 @@
   },
   {
    "artifact": "reports/stage-30/combined_shock.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 8355780000,
@@ -70,7 +70,7 @@
   },
   {
    "artifact": "reports/stage-30/combined_shock.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 3331315348,
@@ -92,7 +92,7 @@
   },
   {
    "artifact": "reports/stage-30/combined_shock.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 1,
@@ -114,7 +114,7 @@
   },
   {
    "artifact": "reports/stage-30/story.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 115000000,
@@ -136,7 +136,7 @@
   },
   {
    "artifact": "reports/stage-30/story.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 3,
@@ -158,7 +158,7 @@
   },
   {
    "artifact": "reports/stage-30/combined_shock.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 9173670000,
@@ -180,7 +180,7 @@
   },
   {
    "artifact": "config/stage30.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 1,
@@ -202,7 +202,7 @@
   },
   {
    "artifact": "config/stage30.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 1,
@@ -224,7 +224,7 @@
   },
   {
    "artifact": "config/stage30.json",
-   "code_version": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "group-figures-1.0",
    "date": "2027-01-07",
    "denominator": 1,
