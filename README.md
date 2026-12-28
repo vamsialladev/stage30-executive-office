@@ -4,7 +4,7 @@
 
 A board has less money for AI, and the outside model costs more. This repository adds up what nine earlier projects published and puts it on one page. **Fund 30 proposals, and know the price: the cut makes this year
 $8.3M better and the next five years $10.4M worse.** Every total opens down to its records. When a saving is withdrawn, the page that used it stops counting. The recommendations were drafted by an AI assistant from a
-plan that the owner approved on 2026-12-25, and they are pending the owner's review.
+plan that the owner approved on 2026-12-25, and were approved by Vamsi on 2026-12-27.
 
 This is an independent case study. Meridian Global Group is fictional, and all data is synthetic. **None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.**
 
@@ -35,7 +35,7 @@ The board office app itself is a local demo. Two commands start it, with nothing
 | CI | eight jobs, once for each pull request and once for `main`: lint, tests and audit on Python 3.11 and 3.12, browser, Results Explorer, container, rebuild of the saved results, links, secret scan |
 | Status | prototype, built and tested on one computer. No independent person has reviewed it. All rights reserved: you may read and fork it on GitHub. See [`LICENSE`](LICENSE) |
 
-Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. The [decisions](docs/DECISIONS.md) say which ones I have reviewed.
+Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. The [decisions](docs/DECISIONS.md) say when I approved them.
 
 ## Problem
 

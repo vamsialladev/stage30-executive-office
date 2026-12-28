@@ -4,7 +4,7 @@
 >
 > **None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.**
 
-**Status: Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.**
+**Status: Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.**
 
 ## Four divisions
 

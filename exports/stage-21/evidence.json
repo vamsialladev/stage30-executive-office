@@ -3,7 +3,7 @@
  "records": [
   {
    "artifact": "reports/stage-21/pilot.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 550000000,
@@ -25,7 +25,7 @@
   },
   {
    "artifact": "reports/stage-21/portfolio.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 50,
@@ -47,7 +47,7 @@
   },
   {
    "artifact": "reports/stage-21/portfolio.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 3500000000,
@@ -69,7 +69,7 @@
   },
   {
    "artifact": "reports/stage-21/portfolio.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 3331315348,
@@ -91,7 +91,7 @@
   },
   {
    "artifact": "reports/stage-21/portfolio.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 6,
@@ -113,7 +113,7 @@
   },
   {
    "artifact": "reports/stage-21/pilot.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 1000000000,
@@ -135,7 +135,7 @@
   },
   {
    "artifact": "reports/stage-21/portfolio.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 2296109133,
@@ -157,7 +157,7 @@
   },
   {
    "artifact": "reports/stage-21/adoption.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 10000,
@@ -180,7 +180,7 @@
   },
   {
    "artifact": "reports/stage-21/pilot.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 1,
@@ -202,7 +202,7 @@
   },
   {
    "artifact": "reports/stage-21/portfolio.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 2296109133,
@@ -224,7 +224,7 @@
   },
   {
    "artifact": "reports/stage-21/portfolio.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 2296109133,
@@ -246,7 +246,7 @@
   },
   {
    "artifact": "reports/stage-21/pilot.json",
-   "code_version": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_version": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
    "date": "2027-01-06",
    "denominator": 550000000,

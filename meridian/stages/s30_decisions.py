@@ -12,8 +12,8 @@ from meridian.stages.s30_inputs import DISCLOSURE, NOT_A_JOB, config
 from meridian.stages.s30_office import ENDS
 
 DATE, REVIEW = "2027-01-07", "2027-04-07"
-STATUS = ("Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is "
-          "pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.")
+STATUS = ("Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi "
+          "on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.")
 ROLES = {"recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)", "approver": "Board chair (simulated)",
          "appeal_owner": "CFO (simulated)", "expiry": ENDS, "review_date": REVIEW, "approval_status": STATUS}
 

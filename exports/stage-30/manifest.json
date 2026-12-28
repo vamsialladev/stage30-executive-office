@@ -1,27 +1,27 @@
 {
  "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
  "code_dirty": false,
- "code_revision": "0064c7ee94a2748d8043f2feb9a7596bb5c65a1d",
+ "code_revision": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
  "currency": "USD",
- "data_version": "group-figures-1.0+ee4d10d8710a",
+ "data_version": "group-figures-1.0+719a3ffbe81b",
  "files": [
   {
    "count": 2,
    "name": "board_pack.json",
    "record_type": "board_pack",
-   "sha256": "fcb5ed3883c57849dcf14654b6e1ea458336c25b4b6abc9dcb09d8d3782342c7"
+   "sha256": "987b62ebc031a48108db47743cca2d78581b9a7e3664c47f19bb010b4c1faf66"
   },
   {
    "count": 16,
    "name": "headlines.json",
    "record_type": "headlines",
-   "sha256": "62d533796c101b6ce987b8f4d14ab3ab981d7c5ac1d4979b97637347a09bae06"
+   "sha256": "e8dbed820641c40f048e13ffd5b3448904015c615659e05d0fec761caf01908e"
   },
   {
    "count": 21,
    "name": "gaps.json",
    "record_type": "gaps",
-   "sha256": "4e931dcad98466f2a8d2eaa7438a6a2d754b2afcb1dea4f217a3ccbd4b1c6ad5"
+   "sha256": "765dd2c1f1eac493f68ba38bd4ffc4f4ed5d8f2383375e642cb0ed37fb8f3b8a"
   },
   {
    "count": 7,
@@ -33,20 +33,20 @@
    "count": 5,
    "name": "decisions.json",
    "record_type": "decisions",
-   "sha256": "d79b17edd31b9b606b509f1dab96133eba1594dae0a1a0c81e563889c8927eb8"
+   "sha256": "16197deb229d59a4d4343f8af6fb104dcafac1fa10e4cffac6f37a9986026ab5"
   },
   {
    "count": 11,
    "name": "evidence.json",
    "record_type": "evidence",
-   "sha256": "57ffa25d44e925e1bd41828e5dc658123980c4cd64c933ff9496c11ca502fc19"
+   "sha256": "a1514297d2357848926bd589881d09ff4548b98d06568df342e1c282dbb4eb4c"
   }
  ],
  "fixture_inputs": [],
  "generated_at": "2027-01-04T09:00:00Z",
  "inputs": [
   {
-   "code_revision": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_revision": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "files": [
     {
      "count": 100,
@@ -66,12 +66,12 @@
     {
      "count": 4,
      "name": "decisions.json",
-     "sha256": "4009cfd7edf74c9721aef4cd7299ba3fdf3c31915af63d38039066760e6049ae"
+     "sha256": "e98c1031818c2e9929d5ecd5c12df1d3c43aa5010f935ec6f1fd568506dd505e"
     },
     {
      "count": 12,
      "name": "evidence.json",
-     "sha256": "018b5b4f639872df2aca9a40c1af227ee3d6a335d4b24ed3b849dba34d83a957"
+     "sha256": "3b37900251e86704b8683a637812e9d502eeb0ed35c0c8d38c2760f253ff8535"
     }
    ],
    "source": "exports/stage-21",
@@ -229,7 +229,7 @@
    "status": "real local export"
   },
   {
-   "code_revision": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_revision": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "files": [
     {
      "count": 6,
@@ -244,12 +244,12 @@
     {
      "count": 4,
      "name": "decisions.json",
-     "sha256": "f8af8190c130d637f5cb6ba68b34ca0d6960a16759c13df555bc9c39fddc20e1"
+     "sha256": "bd3633f8ce4b4b132910e9626dc5a0b5324029a30f6508f7f4ff28462b9166fa"
     },
     {
      "count": 11,
      "name": "evidence.json",
-     "sha256": "f4bea4ef0b3667999491d6b2c01c54753f90b191ffdff6a30edbb76d4431fe9d"
+     "sha256": "47084f9e1f993015728aeeefef514e9cdb306f0f4de4b6c560be3b98186b8afc"
     }
    ],
    "source": "exports/stage-27",
@@ -280,7 +280,7 @@
    "status": "real local export"
   },
   {
-   "code_revision": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "code_revision": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "files": [
     {
      "count": 2,
@@ -295,12 +295,12 @@
     {
      "count": 3,
      "name": "decisions.json",
-     "sha256": "dcda0b52b899823ac5b8afd1506c6d23a907aa6b1ae241360a657e4344c07a70"
+     "sha256": "00f9e5dc0d192a94d09d9c0eeaef3f4c56a0bacd8b6e7ef83261e814f63c4015"
     },
     {
      "count": 7,
      "name": "evidence.json",
-     "sha256": "083b9f11971bed1248d1bda19b56394bdb38af349f9c15206f086e95a916f818"
+     "sha256": "20fb09a910ecb498d3c88147c01a4d0dcb17cbbcf08ccd3d6bda3fd8969283b1"
     }
    ],
    "source": "exports/stage-29",

@@ -1,7 +1,7 @@
 {
  "boundary": "Meridian Global Group consolidated (internal transfers eliminated)",
  "code_dirty": false,
- "code_revision": "2aa24865261446549fa8b307490bea579be006f1",
+ "code_revision": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
  "currency": "USD",
  "data_version": "proposals-1.0+funding-rule-1.0+82ae6b4a+serving-98bca79fa816",
  "files": [
@@ -39,13 +39,13 @@
    "count": 4,
    "name": "decisions.json",
    "record_type": "decisions",
-   "sha256": "4009cfd7edf74c9721aef4cd7299ba3fdf3c31915af63d38039066760e6049ae"
+   "sha256": "e98c1031818c2e9929d5ecd5c12df1d3c43aa5010f935ec6f1fd568506dd505e"
   },
   {
    "count": 12,
    "name": "evidence.json",
    "record_type": "evidence",
-   "sha256": "018b5b4f639872df2aca9a40c1af227ee3d6a335d4b24ed3b849dba34d83a957"
+   "sha256": "3b37900251e86704b8683a637812e9d502eeb0ed35c0c8d38c2760f253ff8535"
   }
  ],
  "fixture_inputs": [],
@@ -65,7 +65,7 @@
    "status": "real local export"
   },
   {
-   "code_revision": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "code_revision": "9d4047222a7d306a890ed7f3b4819d7a4b4db05a",
    "files": [
     {
      "count": 6,

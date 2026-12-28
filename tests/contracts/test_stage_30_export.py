@@ -55,4 +55,4 @@ def test_the_decisions_have_evidence_that_exists(demo30_run):
     assert [d["decision_id"] for d in ds] == ["DEC-300001", "DEC-300001", "DEC-300002", "DEC-300003", "DEC-300004"]
     for d in ds:
         assert set(d["evidence_ids"]) <= have, set(d["evidence_ids"]) - have
-        assert d["dissent"] and NOT_A_JOB in d["disclosure"] and "pending the owner's review" in d["approval_status"]
+        assert d["dissent"] and NOT_A_JOB in d["disclosure"] and "Approved by Vamsi on 2026-12-27" in d["approval_status"]

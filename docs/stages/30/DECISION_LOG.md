@@ -4,14 +4,14 @@
 >
 > **None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.**
 
-**Status: Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.**
+**Status: Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.**
 
 ## Versions of the board page
 
 | Version | State | Dataset | Cost avoided, with an invoice | Integrated |
 |---|---|---|---|---|
-| 1 | replaced | `DS-4abb1217cf57` | $1,150,000 | yes |
-| 2 | approved | `DS-8efbf1f9667e` | $730,000 | yes |
+| 1 | replaced | `DS-1b4891b2d268` | $1,150,000 | yes |
+| 2 | approved | `DS-1205f44204a7` | $730,000 | yes |
 
 ## What was tried and refused
 
@@ -23,7 +23,7 @@
 
 ## DEC-300001, version 1: What should the board fund, pause or retire next year?
 
-**Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.** Page version 1, dataset DS-4abb1217cf57. Savings with an invoice: $1,150,000. The board challenged one of them. Each line rests on the decision of the stage that owns it.
+**Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.** Page version 1, dataset DS-1b4891b2d268. Savings with an invoice: $1,150,000. The board challenged one of them. Each line rests on the decision of the stage that owns it.
 
 | Option | Decision | Why |
 |---|---|---|
@@ -39,7 +39,7 @@
 
 ## DEC-300001, version 2: What should the board fund, pause or retire next year?
 
-**Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.** Page version 2, dataset DS-8efbf1f9667e. Savings with an invoice: $730,000. The CFO withdrew one of $420,000, because its invoice belongs to another year. Not up for approval: 39 seats in Enterprise Technology, from its running budget. The CFO (simulated) has not decided DEC-250001 yet. The retirement of the old loyalty service. Stage 26 says: Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan. The Chief Technology Officer (simulated) has not decided DEC-260003 yet. Each line rests on the decision of the stage that owns it.
+**Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.** Page version 2, dataset DS-1205f44204a7. Savings with an invoice: $730,000. The CFO withdrew one of $420,000, because its invoice belongs to another year. Not up for approval: 39 seats in Enterprise Technology, from its running budget. The CFO (simulated) has not decided DEC-250001 yet. The retirement of the old loyalty service. Stage 26 says: Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan. The Chief Technology Officer (simulated) has not decided DEC-260003 yet. Each line rests on the decision of the stage that owns it.
 
 | Option | Decision | Why |
 |---|---|---|
